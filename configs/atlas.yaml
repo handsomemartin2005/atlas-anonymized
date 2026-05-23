@@ -1,0 +1,8 @@
+paths:
+  released_dataset: data/final_repos_1036.csv
+  cache_root: cache/repositories
+  reports_dir: artifacts/reports
+scoring:
+  high_confidence_threshold: 9
+context:
+  evidence_window_lines: 1200
