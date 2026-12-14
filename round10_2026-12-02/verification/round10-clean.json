@@ -1,0 +1,43 @@
+{
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "commands": [
+    [
+      "reproduce.py"
+    ],
+    [
+      "../../verification/check_numbers.py"
+    ],
+    [
+      "../../verification/validate_round6.py"
+    ],
+    [
+      "../../verification/validate_round8.py"
+    ],
+    [
+      "scripts/round9_cases.py",
+      "--blob-dir",
+      "../../verification/pinned"
+    ]
+  ],
+  "pages": 21,
+  "identical_page_rasters_text_links": true,
+  "source_files_verified": 164,
+  "regenerated_tables": [
+    "role_mode_joint",
+    "round8_creation",
+    "round8_turnover",
+    "round9_cases",
+    "rq1_archived",
+    "rq1_efficiency"
+  ],
+  "submitted_sha256": "7961ded7d30378bf708964f553a1c96de3a48ea5c2eefd1646492497aa2a7898",
+  "rebuilt_sha256": "5d33f611bad185966191ba1122b4b3082175d139b1ae080a5bd427f731b5d7d5",
+  "underfull_hbox": 2,
+  "underfull_vbox": 8
+}

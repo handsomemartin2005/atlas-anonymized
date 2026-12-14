@@ -1,0 +1,42 @@
+{
+  "csv_path": "E:\\pycharm\\atlas\\artifacts\\intermediate\\final_repos.csv",
+  "total_rows": 1036,
+  "headers": [
+    "full_name",
+    "html_url",
+    "language",
+    "stars",
+    "updated_at",
+    "pushed_at",
+    "topics",
+    "score_llm",
+    "score_dl",
+    "dep_hits_llm",
+    "dep_hits_dl",
+    "commit_hits_llm",
+    "commit_hits_dl",
+    "llm_static_hits",
+    "dl_static_hits",
+    "commit_hits",
+    "llm_issue_hits",
+    "dl_issue_hits",
+    "total_scanned",
+    "issue_hit_rate",
+    "fresh",
+    "score",
+    "confidence"
+  ],
+  "picked_cols": {
+    "repo_col": "full_name",
+    "conf_col": "confidence"
+  },
+  "skips": {
+    "no_repo": 0,
+    "high": 972
+  },
+  "kept": 64,
+  "include_conf": [
+    "Low",
+    "Medium"
+  ]
+}

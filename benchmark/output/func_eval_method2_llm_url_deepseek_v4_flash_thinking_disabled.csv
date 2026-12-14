@@ -1,0 +1,47 @@
+﻿URL,full_name,_gt_func_ids,m2_pred_func_ids,m2_reason
+https://github.com/Significant-Gravitas/AutoGPT,Significant-Gravitas/AutoGPT,"[1, 2, 12]",12,仓库名AutoGPT暗示自动化GPT代理，核心功能是自主任务执行和工具调用。
+https://github.com/langflow-ai/langflow,langflow-ai/langflow,"[1, 2, 12]",1|12,仓库名langflow暗示低代码AI工作流，常用于构建Agent和对话应用。
+https://github.com/deepseek-ai/DeepSeek-V3,deepseek-ai/DeepSeek-V3,"[1, 10, 13, 14]",1|13|14,DeepSeek-V3是大型语言模型，主要功能是对话和文本生成，涉及训练和推理加速。
+https://github.com/openai/whisper,openai/whisper,"[7, 10, 13, 14]",7,仓库名whisper是OpenAI的语音识别模型，专门用于ASR。
+https://github.com/ggml-org/llama.cpp,ggml-org/llama.cpp,"[1, 14]",13|14,仓库名包含llama，是知名大模型，cpp后缀表明C++实现，常用于推理和训练加速。
+https://github.com/nomic-ai/gpt4all,nomic-ai/gpt4all,"[1, 14]",1|14,仓库名gpt4all表明是本地运行的大语言模型，支持对话和推理加速。
+https://github.com/browser-use/browser-use,browser-use/browser-use,"[1, 2, 12]",12|15,仓库名browser-use暗示浏览器自动化，可能涉及Agent和网页抓取功能。
+https://github.com/binary-husky/gpt_academic,binary-husky/gpt_academic,"[1, 10, 12]",1|10,仓库名包含gpt和academic，推测与学术相关的文本生成和翻译功能。
+https://github.com/xtekky/gpt4free,xtekky/gpt4free,"[1, 5, 6, 10, 12]",1,仓库名gpt4free暗示与GPT-4相关，可能提供免费对话生成功能。
+https://github.com/All-Hands-AI/OpenHands,All-Hands-AI/OpenHands,"[1, 2, 10, 12]",12,仓库名OpenHands暗示AI代理，用于自动化任务和工具调用。
+https://github.com/openinterpreter/open-interpreter,openinterpreter/open-interpreter,"[1, 2, 3, 4, 10, 12]",12,仓库名open-interpreter暗示这是一个自动化代理工具，用于执行代码和任务。
+https://github.com/meta-llama/llama,meta-llama/llama,"[1, 10, 14]",1|13|14,仓库名'Llama'是Meta的LLM系列，涉及文本生成、训练和推理。
+https://github.com/FoundationAgents/MetaGPT,FoundationAgents/MetaGPT,"[1, 2, 10, 12, 14, 17]",1|12,仓库名MetaGPT暗示多智能体框架，涉及自动化任务和文本生成。
+https://github.com/strnad/CrewAI-Studio,strnad/CrewAI-Studio,[12],12,仓库名包含CrewAI，CrewAI是一个多智能体协作框架，因此推断涉及Agent/自动化/工具调用。
+https://github.com/QwenLM/Qwen2.5-Math,QwenLM/Qwen2.5-Math,"[1, 10, 13, 14]",1|13,Qwen2.5-Math 是阿里通义千问的数学专用大模型，涉及文本生成和训练微调。
+https://github.com/Doriandarko/make-it-heavy,Doriandarko/make-it-heavy,"[1, 10, 12, 14]",,仓库名'make-it-heavy'无明确AI相关关键词，无法推断具体功能。
+https://github.com/cvs-health/uqlm,cvs-health/uqlm,[11],,仓库名uqlm无明确AI相关关键词，无法推断具体功能。
+https://github.com/CASIA-IVA-Lab/AnomalyGPT,CASIA-IVA-Lab/AnomalyGPT,"[1, 4, 13, 14]",4,仓库名AnomalyGPT结合实验室CASIA-IVA-Lab，推测为异常检测相关，属于图像识别/检测领域。
+https://github.com/zstar1003/ragflow-plus,zstar1003/ragflow-plus,"[1, 2, 3, 8, 12, 14, 17]",1|2|12,仓库名包含ragflow，推测为RAG相关项目，涉及检索增强生成，可能包含对话、向量嵌入和Agent功能。
+https://github.com/dmayboroda/minima,dmayboroda/minima,"[1, 2, 3, 12, 17]",,URL和仓库名未提供任何AI相关关键词，无法推断功能。
+https://github.com/langchain-ai/langmem,langchain-ai/langmem,"[1, 2, 12]",12,仓库名langmem暗示与记忆相关，属于langchain生态，可能涉及Agent记忆管理，但不确定具体功能。
+https://github.com/Artrajz/vits-simple-api,Artrajz/vits-simple-api,"[8, 14]",8,仓库名包含vits，VITS是一种语音合成模型，因此推断该仓库涉及语音合成功能。
+https://github.com/OpenBMB/AgentCPM-GUI,OpenBMB/AgentCPM-GUI,"[1, 2, 12, 13, 14]",12,仓库名包含Agent，推测与智能体或自动化相关。
+https://github.com/plasma-umass/ChatDBG,plasma-umass/ChatDBG,"[1, 12, 14]",,仓库名ChatDBG暗示与调试相关，但无法确定具体AI功能，且无明确关键词指向候选集。
+https://github.com/HITsz-TMG/FilmAgent,HITsz-TMG/FilmAgent,"[1, 5, 8, 12]",,仓库名FilmAgent可能涉及电影或代理，但无明确AI功能关键词，无法确定具体功能。
+https://github.com/WangRongsheng/XrayGLM,WangRongsheng/XrayGLM,"[1, 4, 10, 13, 14]",4,仓库名XrayGLM结合Xray（X射线）和GLM，推测与医学影像分析相关，属于图像识别/检测。
+https://github.com/microsoft/prompty,microsoft/prompty,"[1, 12]",1,仓库名prompty暗示与提示词相关，可能用于对话或文本生成。
+https://github.com/modelscope/data-juicer,modelscope/data-juicer,"[3, 10, 11, 12, 13, 17]",13|15,仓库名data-juicer暗示数据处理，结合modelscope生态，可能涉及数据清洗和训练准备。
+https://github.com/msoedov/agentic_security,msoedov/agentic_security,"[11, 12]",11,仓库名包含'security'，推测与安全相关，可能涉及AI安全审核或过滤功能。
+https://github.com/mcp-use/mcp-use,mcp-use/mcp-use,[12],12,仓库名mcp-use暗示与MCP（Model Context Protocol）相关，可能涉及Agent或工具调用功能。
+https://github.com/landing-ai/vision-agent,landing-ai/vision-agent,"[1, 4, 12]",4|12,仓库名包含vision和agent，推测涉及视觉检测和自动化代理功能。
+https://github.com/h2oai/h2ogpt,h2oai/h2ogpt,"[1, 2, 3, 5, 7, 8, 10, 12, 13, 14]",1|13|14,仓库名h2ogpt表明是GPT类对话生成，h2oai提供训练和推理框架。
+https://github.com/getzep/graphiti,getzep/graphiti,"[2, 12]",,仓库名graphiti可能指代图形或知识图谱，但无明确AI功能关键词，无法推断具体AI相关功能。
+https://github.com/farizrahman4u/loopgpt,farizrahman4u/loopgpt,"[1, 12]",12,仓库名包含'loopgpt'，暗示与GPT循环调用相关，可能涉及Agent或自动化工具调用。
+https://github.com/e2b-dev/open-computer-use,e2b-dev/open-computer-use,"[1, 12]",12,仓库名包含'computer use'，暗示自动化操作，可能涉及Agent或工具调用功能。
+https://github.com/ddean2009/MoneyPrinterPlus,ddean2009/MoneyPrinterPlus,"[1, 6, 7, 8, 12]",,URL和仓库名未包含AI相关关键词，无法推断具体功能。
+https://github.com/deepsense-ai/ragbits,deepsense-ai/ragbits,"[2, 3, 4]",1|2,仓库名包含'rag'，通常指检索增强生成，涉及检索和文本生成。
+https://github.com/darrenburns/elia,darrenburns/elia,[1],,仓库名'elia'无明确AI功能关键词，无法推断具体功能。
+https://github.com/codelion/optillm,codelion/optillm,"[1, 12, 14]",14,仓库名optillm暗示优化推理，可能涉及推理加速。
+https://github.com/andrewyng/translation-agent,andrewyng/translation-agent,"[10, 12]",10,仓库名包含translation，推测与翻译功能相关。
+https://github.com/qhjqhj00/MemoRAG,qhjqhj00/MemoRAG,"[1, 2, 12]",1|2,仓库名包含RAG，通常涉及检索增强生成，结合向量嵌入和文本生成。
+https://github.com/2noise/ChatTTS,2noise/ChatTTS,[8],8,仓库名ChatTTS暗示是对话文本转语音，属于语音合成。
+https://github.com/BlinkDL/AI-Writer,BlinkDL/AI-Writer,[1],1,仓库名AI-Writer暗示文本生成功能，可能涉及对话或文章写作。
+https://github.com/CjangCjengh/MoeGoe,CjangCjengh/MoeGoe,"[7, 9]",8,仓库名MoeGoe与语音合成相关，常见于TTS项目。
+https://github.com/OpenDCAI/DataFlow,OpenDCAI/DataFlow,"[1, 3, 10, 12, 13]",,仓库名DataFlow过于通用，无法从URL推断具体AI功能，且无法访问网页内容，因此不确定。
+https://github.com/microsoft/RD-Agent,microsoft/RD-Agent,"[1, 2, 12]",12,仓库名包含Agent，推测为自动化或工具调用相关。

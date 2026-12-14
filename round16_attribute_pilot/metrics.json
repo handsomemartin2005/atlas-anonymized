@@ -1,0 +1,83 @@
+{
+  "attributes": {
+    "function": {
+      "rules": {
+        "tp": 28,
+        "fp": 15,
+        "fn": 23,
+        "micro_f1": 0.5957446808510638
+      },
+      "prediction": {
+        "tp": 34,
+        "fp": 13,
+        "fn": 17,
+        "micro_f1": 0.6938775510204082
+      },
+      "reference_labels": 12,
+      "add_correct": 7,
+      "add_incorrect": 2,
+      "remove_correct": 4,
+      "remove_incorrect": 1
+    },
+    "load": {
+      "rules": {
+        "tp": 14,
+        "fp": 1,
+        "fn": 25,
+        "micro_f1": 0.5185185185185185
+      },
+      "prediction": {
+        "tp": 30,
+        "fp": 3,
+        "fn": 9,
+        "micro_f1": 0.8333333333333334
+      },
+      "reference_labels": 3,
+      "add_correct": 16,
+      "add_incorrect": 2,
+      "remove_correct": 0,
+      "remove_incorrect": 0
+    },
+    "supplier": {
+      "rules": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 34,
+        "micro_f1": 0.34615384615384615
+      },
+      "prediction": {
+        "tp": 18,
+        "fp": 4,
+        "fn": 25,
+        "micro_f1": 0.5538461538461539
+      },
+      "reference_labels": 8,
+      "add_correct": 10,
+      "add_incorrect": 4,
+      "remove_correct": 0,
+      "remove_incorrect": 1
+    }
+  },
+  "site_matches": {
+    "interface": 7,
+    "method": 7,
+    "base_url_form": 7
+  },
+  "tokens": {
+    "attributes": {
+      "prompt_tokens": 233385,
+      "completion_tokens": 3470,
+      "total_tokens": 236855
+    },
+    "site": {
+      "prompt_tokens": 47418,
+      "completion_tokens": 311,
+      "total_tokens": 47729
+    },
+    "all": {
+      "prompt_tokens": 280803,
+      "completion_tokens": 3781,
+      "total_tokens": 284584
+    }
+  }
+}

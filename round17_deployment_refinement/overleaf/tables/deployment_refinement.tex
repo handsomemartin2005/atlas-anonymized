@@ -1,0 +1,17 @@
+\begin{table}[tb]\centering\small
+\caption{Deployment modes on identical file excerpts from 46 pinned repositories. Each repository can have several modes. Counts are relative to the historical deployment labels.}\label{tab:deployment_refinement}
+\begin{tabular}{lrrrrr}
+\toprule
+ & Reference & \multicolumn{2}{c}{Static rules} & \multicolumn{2}{c}{Rules + GPT}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Deployment mode & cases & TP & FP & TP & FP\\
+\midrule
+Configurable backend & 35 & 6 & 0 & 27 & 1\\
+Cloud API & 37 & 16 & 0 & 30 & 0\\
+Separate model runtime & 27 & 15 & 4 & 23 & 6\\
+Bundled model runtime & 6 & 1 & 1 & 0 & 0\\
+\midrule
+All repository--label pairs & 105 & 38 & 5 & 80 & 7\\
+\bottomrule
+\end{tabular}
+\end{table}

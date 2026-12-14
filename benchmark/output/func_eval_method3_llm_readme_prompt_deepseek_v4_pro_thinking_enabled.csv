@@ -1,0 +1,47 @@
+﻿URL,full_name,_gt_func_ids,m3_pred_func_ids,m3_reason,m3_readme_len
+https://github.com/Significant-Gravitas/AutoGPT,Significant-Gravitas/AutoGPT,"[1, 2, 12]",12,AutoGPT 是创建、部署和管理持续 AI 代理的平台，提供 Agent Builder 和 Workflow Management，核心是代理自动化，证据词：'continuous AI agents' 'Agent Builder'。,11957
+https://github.com/langflow-ai/langflow,langflow-ai/langflow,"[1, 2, 12]",2|12,项目聚焦于构建和部署AI驱动的代理与工作流（Agent），并集成向量数据库实现检索增强（vector databases/retrieval），证据词：agents、workflows、retrieval。,4372
+https://github.com/deepseek-ai/DeepSeek-V3,deepseek-ai/DeepSeek-V3,"[1, 10, 13, 14]",1,GitHub仓库为DeepSeek-V3大语言模型，README明确提到“Chat Website & API Platform”和对话功能，专注于文本生成。,21198
+https://github.com/openai/whisper,openai/whisper,"[7, 10, 13, 14]",7|10,"README明确提到语音识别、多语言识别和语音翻译功能，如“general-purpose speech recognition model”“multilingual speech recognition, speech translation”等。",8403
+https://github.com/ggml-org/llama.cpp,ggml-org/llama.cpp,"[1, 14]",1|14,"项目核心为LLM inference in C/C++，提供llama-cli对话生成、llama-server OpenAI兼容API，并支持量化、CUDA等加速技术。证据词：'LLM inference', 'llama-cli', 'llama-server', 'OpenAI-compatible API', 'quantization', 'CUDA kernels'。",30952
+https://github.com/nomic-ai/gpt4all,nomic-ai/gpt4all,"[1, 14]",1|14,README明确说明运行大型语言模型(LLMs)，示例展示model.generate进行文本生成；底层基于llama.cpp实现，支持本地高效推理，无需API或GPU。,6061
+https://github.com/browser-use/browser-use,browser-use/browser-use,"[1, 2, 12]",12,项目名browser-use，README标题“Enable AI to control your browser”，核心类Agent，通过LLM驱动浏览器自动化任务，属于Agent/工具调用。,10034
+https://github.com/binary-husky/gpt_academic,binary-husky/gpt_academic,"[1, 10, 12]",1|3|8|10,项目以GPT等大语言模型为核心（对话/文本生成），支持Qwen、GLM等；集成Doc2x实现PDF论文翻译与解析（文档解析/OCR、翻译）；内置SoVits语音克隆模块（语音合成/语音生成）。,20803
+https://github.com/xtekky/gpt4free,xtekky/gpt4free,"[1, 5, 6, 10, 12]",1|5,README强调LLM聚合和OpenAI兼容API，含'Synchronous text example'；另有'Image generation example'证据。,18355
+https://github.com/All-Hands-AI/OpenHands,All-Hands-AI/OpenHands,"[1, 2, 10, 12]",12,OpenHands 是 AI 驱动的软件开发代理平台，明确提到 agents 可以修改代码、运行命令、浏览网页、调用 API，属于典型的 Agent/自动化/工具调用功能。,10231
+https://github.com/openinterpreter/open-interpreter,openinterpreter/open-interpreter,"[1, 2, 3, 4, 10, 12]",1|12,README 明确提到“ChatGPT-like interface in your terminal”和“lets LLMs run code”，支持对话交互并自动执行代码/控制浏览器等工具，符合Agent与文本生成特征。,15085
+https://github.com/meta-llama/llama,meta-llama/llama,"[1, 10, 14]",1,README 明确表示这是一个加载 Llama 2 语言模型并运行推理的最小示例，核心是文本生成能力，证据词：'load Llama 2 models and run inference'、'language models'。,8814
+https://github.com/FoundationAgents/MetaGPT,FoundationAgents/MetaGPT,"[1, 2, 10, 12, 14, 17]",12,"仓库为多智能体框架，可分配不同角色给GPT以协作完成复杂任务，如输出用户故事、需求、API等。证据词：""Multi-Agent Framework""、""Assign different roles to GPTs to form a collaborative entity""、""LLM-based roles""。",8315
+https://github.com/strnad/CrewAI-Studio,strnad/CrewAI-Studio,[12],1|2|12|15,README 明确提到 'CrewAI'（代理/自动化框架）、'LLM providers supported'（对话/文本生成）、'knowledge sources' 与 'embeddings'（检索/向量嵌入）、以及 'custom tools' 含 'enhanced web scraper'（网页抓取/清洗）。,6511
+https://github.com/QwenLM/Qwen2.5-Math,QwenLM/Qwen2.5-Math,"[1, 10, 13, 14]",1,README 显示 Qwen2.5-Math 是基于 Transformer 的数学 LLM，通过 CoT/TIR 生成解题文本，示例使用 AutoModelForCausalLM 对话聊天。,13810
+https://github.com/Doriandarko/make-it-heavy,Doriandarko/make-it-heavy,"[1, 10, 12, 14]",1|12,README明确提到多智能体系统(multi-agent system)、智能合成(intelligent synthesis)、工具集成(tool integration)，通过OpenRouter API生成分析回答，属于对话文本生成和Agent自动化工具调用。,10541
+https://github.com/cvs-health/uqlm,cvs-health/uqlm,[11],11,库专注于LLM幻觉检测，提供多种不确定性量化评分器（如Black-Box Scorers、White-Box Scorers），证据词包括“hallucination detection”、“uncertainty quantification”。,14162
+https://github.com/CASIA-IVA-Lab/AnomalyGPT,CASIA-IVA-Lab/AnomalyGPT,"[1, 4, 13, 14]",4|13,README明确指出'Industrial Anomaly Detection'和'detecting anomalies in industrial images'，并提供定位结果，属于图像识别/检测；同时包含'Train Your Own AnomalyGPT'部分，涉及模型训练与微调。,12268
+https://github.com/zstar1003/ragflow-plus,zstar1003/ragflow-plus,"[1, 2, 3, 8, 12, 14, 17]",3,README明确提及使用MinerU替代DeepDoc算法进行文件解析增强，并支持图片解析，体现文档解析功能。,3022
+https://github.com/dmayboroda/minima,dmayboroda/minima,"[1, 2, 3, 12, 17]",1|2|3|12|17,"支持多种文档索引(.pdf, .xls, .docx)，使用句子转换器嵌入与Qdrant向量检索，集成Ollama LLM生成答案，提供reranker重排序，并支持MCP工具调用。",6207
+https://github.com/langchain-ai/langmem,langchain-ai/langmem,"[1, 2, 12]",1|2|12,使用 LLM 驱动 Agent 进行对话（'create_react_agent'），通过向量嵌入（'openai:text-embedding-3-small'）实现记忆检索，并提供内存管理工具（'create_manage_memory_tool'）供 Agent 调用。,5135
+https://github.com/Artrajz/vits-simple-api,Artrajz/vits-simple-api,"[8, 14]",8,README明确提到VITS text-to-speech、voice conversion及GPT-SoVITS等功能，属于语音合成/生成范畴。,33667
+https://github.com/OpenBMB/AgentCPM-GUI,OpenBMB/AgentCPM-GUI,"[1, 2, 12, 13, 14]",,ERROR: JSONDecodeError: Expecting value: line 1 column 1 (char 0),16602
+https://github.com/plasma-umass/ChatDBG,plasma-umass/ChatDBG,"[1, 12, 14]",1|12,"ChatDBG 是 AI 调试助手，可对话式提问并自动控制调试器执行根因分析，证据词：'engage in a dialog', 'take the wheel and steer', 'root cause analysis'",11016
+https://github.com/HITsz-TMG/FilmAgent,HITsz-TMG/FilmAgent,"[1, 5, 8, 12]",12,项目是多智能体协作框架，模拟导演、编剧等角色实现端到端电影自动化，证据词包括“multi-agent collaborative system”“end-to-end film automation”“simulates key crew roles”。,10352
+https://github.com/WangRongsheng/XrayGLM,WangRongsheng/XrayGLM,"[1, 4, 10, 13, 14]",1|4|13,医学影像诊断（图像识别/检测）、多轮交互对话（对话/文本生成）以及基于VisualGLM-6B的微调训练（训练/微调/蒸馏）是核心功能，证据词：'医学影像诊断'、'多轮交互对话'、'微调训练'。,9626
+https://github.com/microsoft/prompty,microsoft/prompty,"[1, 12]",1|12,Prompty是LLM提示的资产格式与VSCode扩展，支持快速运行、模型配置（OpenAI等），并与Langchain、Semantic Kernel等编排框架集成，服务于文本生成和代理工作流。证据词：LLM prompts、quick run、orchestrator integration。,3610
+https://github.com/modelscope/data-juicer,modelscope/data-juicer,"[3, 10, 11, 12, 13, 17]",,README描述的是一个用于基础模型的数据处理系统，主要功能为多模态数据清洗、合成和分析，未明确体现候选集中的对话生成、检索、识别等AI功能标签，无直接证据词。,21326
+https://github.com/msoedov/agentic_security,msoedov/agentic_security,"[11, 12]",11,README 明确提到“jailbreaks”、“fuzzing”及“multimodal attacks”，旨在保护 AI 系统免受威胁，属于安全/审核/过滤范畴。,17034
+https://github.com/mcp-use/mcp-use,mcp-use/mcp-use,[12],12,库名mcp-use明确用于创建MCP客户端和代理，连接LLM与工具，证据词：'Create MCP Clients and Agents'、'connect any LLM to any MCP server'、'agents that have tool access'。,32979
+https://github.com/landing-ai/vision-agent,landing-ai/vision-agent,"[1, 4, 12]",12,VisionAgent 根据提示和图像自动选择视觉模型并生成代码，使用语言模型生成响应，符合 Agent/自动化/工具调用特征。证据词：VisionAgent、automatically picks、outputs code。,11092
+https://github.com/h2oai/h2ogpt,h2oai/h2ogpt,"[1, 2, 3, 5, 7, 8, 10, 12, 13, 14]",1|2|3|4|5|7|8|12|14,支持chat功能；使用Chroma/FAISS向量数据库进行文档检索；利用DocTR进行高级OCR；集成Vision Models；实现Stable Diffusion图像生成；集成Whisper语音识别和TTS语音合成；提供Function tool calling与AutoGen Agent；支持vLLM等推理服务器。,14564
+https://github.com/getzep/graphiti,getzep/graphiti,"[2, 12]",2|12,"Graphiti 明确用于构建知识图谱以支持 AI Agent，提供语义/关键词/图搜索（证据词：'semantic, keyword, and graph-based search'），并作为 Agent 记忆和上下文检索平台（证据词：'AI agents', 'Graph RAG', 'MCP server'）",24895
+https://github.com/farizrahman4u/loopgpt,farizrahman4u/loopgpt,"[1, 12]",1|12,"基于Auto-GPT的模块化代理框架，使用GPT模型进行对话生成，并支持代理自主规划与工具调用。证据词：'Auto-GPT', 'Agent', 'agent.cli()'。",11242
+https://github.com/e2b-dev/open-computer-use,e2b-dev/open-computer-use,"[1, 12]",12,"项目是控制远程 Linux 桌面的代理，通过 LLM 操作键盘、鼠标和 shell 命令，证据词：'Operates the computer via the keyboard, mouse, and shell commands'、'agent'、'providers.py'。",3768
+https://github.com/ddean2009/MoneyPrinterPlus,ddean2009/MoneyPrinterPlus,"[1, 6, 7, 8, 12]",7|8|12,README 明确集成“本地chatTTS模型”和“GPT-SoVITS”用于语音合成，集成“fasterWhisper”实现语音识别，并支持“自动把视频发布到抖音、快手、小红书、视频号”，体现自动化工具调用。,18789
+https://github.com/deepsense-ai/ragbits,deepsense-ai/ragbits,"[2, 3, 4]",1|2|3|12,README 中明确支持 '100+ LLMs' 和 'Chat UI'（对话生成），'vector store'（检索嵌入），'Ingest 20+ formats' 和 'Docling'（文档解析），'Multi-agent coordination' 和 'A2A protocol'（Agent 自动化）。,13204
+https://github.com/darrenburns/elia,darrenburns/elia,[1],1,"项目是终端聊天界面，与大型语言模型交互，支持ChatGPT、Claude等，提供对话功能。证据词：'interacting with large language models'、'Chat with Claude 3, ChatGPT'、'elia -i'。",5352
+https://github.com/codelion/optillm,codelion/optillm,"[1, 12, 14]",,ERROR: JSONDecodeError: Expecting value: line 1 column 1 (char 0),42416
+https://github.com/andrewyng/translation-agent,andrewyng/translation-agent,"[10, 12]",10|12,该仓库实现了一个翻译代理，利用LLM进行反射式机器翻译，核心功能为翻译，同时采用Agent工作流实现反思和优化。证据词：'Translation Agent'、'reflection agentic workflow'、'translate'。,6872
+https://github.com/qhjqhj00/MemoRAG,qhjqhj00/MemoRAG,"[1, 2, 12]",1|2|13|14,"项目为RAG框架，明确涉及检索增强与生成（'RAG framework', 'retrieval', 'response generation'）；提供训练脚本与数据集（'training scripts and training dataset'）；缓存机制加速上下文预填充（'caching speeds up context pre-filling up to 30x'）。",25497
+https://github.com/2noise/ChatTTS,2noise/ChatTTS,[8],8,明确为对话场景的文本转语音模型，证据词包括“generative speech model”、“text-to-speech”、“speech synthesis”,11605
+https://github.com/BlinkDL/AI-Writer,BlinkDL/AI-Writer,[1],1,仓库主要功能为AI写小说，基于RWKV模型进行文本续写；证据词：“AI 写小说”“续写”“生成文字”。,5162
+https://github.com/CjangCjengh/MoeGoe,CjangCjengh/MoeGoe,"[7, 9]",8,README 明确展示文本到语音 (TTS) 功能，用户输入文本并生成 wav 文件，证据词：“Text to speech”、“TTS or VC? (t/v):t”、“Successfully saved!”,1363
+https://github.com/OpenDCAI/DataFlow,OpenDCAI/DataFlow,"[1, 3, 10, 12, 13]",3|10|12|13,"明确提到从PDF等噪声源解析数据（parse from PDF），进行预训练和微调（Pre-training, Supervised Fine-tuning），包含DataFlow-agent动态组装流水线，以及从纯文本中挖掘问答对（Mine question-answer pairs）。",14304
+https://github.com/microsoft/RD-Agent,microsoft/RD-Agent,"[1, 2, 12]",12,RD-Agent是一个机器学习工程代理，在MLE-bench基准上表现最佳，证据词：'Machine Learning Engineering Agent'、'agent on MLE-bench'、'GPT-4.1',31385

@@ -1,0 +1,97 @@
+{
+  "pages": 14,
+  "tables": 11,
+  "figures": 6,
+  "labels": [
+    [
+      "fig:overview",
+      "1",
+      "2"
+    ],
+    [
+      "tab:ai_keywords",
+      "1",
+      "3"
+    ],
+    [
+      "tab:dec-screening",
+      "2",
+      "3"
+    ],
+    [
+      "tab:dec-implementation",
+      "3",
+      "3"
+    ],
+    [
+      "fig:screen",
+      "2",
+      "4"
+    ],
+    [
+      "tab:constructs",
+      "4",
+      "5"
+    ],
+    [
+      "tab:rq1_current",
+      "5",
+      "5"
+    ],
+    [
+      "tab:rq1_archived",
+      "6",
+      "6"
+    ],
+    [
+      "fig:roles",
+      "3",
+      "7"
+    ],
+    [
+      "tab:role_mode_joint",
+      "7",
+      "7"
+    ],
+    [
+      "fig:suppliers",
+      "4",
+      "8"
+    ],
+    [
+      "tab:strategy_modes",
+      "8",
+      "8"
+    ],
+    [
+      "tab:rq4_history",
+      "9",
+      "9"
+    ],
+    [
+      "fig:histmodes",
+      "5",
+      "10"
+    ],
+    [
+      "fig:hhi",
+      "6",
+      "11"
+    ],
+    [
+      "tab:rq2_languages",
+      "10",
+      "14"
+    ],
+    [
+      "tab:rq5_governance",
+      "11",
+      "14"
+    ]
+  ],
+  "unchanged_recomputed_inputs_and_outputs": 79,
+  "archive_entries": 123,
+  "all_pages_pixel_equal": true,
+  "pdf_sha256": "b867b4613bb014bea26e067579a1b4b4a185019dd724ce1e62972ee30a3be5f9",
+  "zip_sha256": "ee6c8bb6b83796621ed7147d9b78856b125980836ba9322f153e2b684af5c4d0"
+}

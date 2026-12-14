@@ -1,0 +1,13 @@
+stratum,language,selected,observed,new_path_positive,truncated,files
+excluded,Python,8,8,0,0,53
+excluded,Java,8,8,0,0,75
+excluded,C++,8,8,0,1,57
+no_file,Python,8,8,5,0,59
+no_file,Java,8,8,0,0,59
+no_file,C++,8,8,0,0,55
+no_marker,Python,8,8,3,0,55
+no_marker,Java,8,8,1,0,88
+no_marker,C++,8,8,0,0,51
+positive,Python,8,8,3,0,51
+positive,Java,8,8,4,0,92
+positive,C++,5,5,1,0,53

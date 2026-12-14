@@ -1,0 +1,252 @@
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/overview.png}
+    \caption{Overall workflow of \sysname.}
+    \label{fig:overview}
+\end{figure}
+
+\sysname comprises three modules:
+\textbf{(1) Repository Mining \& Curation} (\S\ref{subsec:repo_mining}),
+\textbf{(2) Component Mapping \& Functional Labeling} (\S\ref{subsec:component_mapping}),
+and \textbf{(3) Load-Mode Inference \& Integration} (\S\ref{subsec:load_mode}),
+as illustrated in Fig.~\ref{fig:overview}.
+It first collects active, high-quality GitHub repositories and identifies AI-integrated projects through keyword analysis and confidence scoring to construct a reliable candidate set.
+It then detects AI components from code and documentation cues, maps them into a unified functional taxonomy, and produces an annotated repository corpus.
+Finally, 
+    \sysname infers component loading and execution modes from multiple evidence sources, resolves inconsistencies, and integrates the results into unified annotations that support subsequent trend and evolution analyses.
+
+\subsection{Repository Mining \& Curation}
+\label{subsec:repo_mining}
+
+\subsubsection{Repository Harvesting}
+
+To systematically analyze the utilization and evolution of AI components in open-source software, we first collect and curate a large-scale set of candidate repositories that potentially incorporate AI-related functionalities.
+GitHub provides an appropriate environment for this purpose because it hosts a large and active ecosystem of open-source projects spanning major AI technology stacks and their downstream applications.
+Accordingly, we collect repositories and their metadata from GitHub to identify and trace projects that incorporate AI components.
+
+Specifically, the repository harvesting process follows three principles.
+
+\begin{itemize}
+    \item \textbf{Language Constraint:}
+    We retain only repositories whose primary language is \textit{Python}, \textit{C++}, or \textit{Java}.
+    This choice is based on the fact that contemporary AI-enhanced repositories are largely concentrated in a few dominant programming ecosystems, each corresponding to a different layer of the AI software stack.
+    Python is widely used for machine learning research, model prototyping, and framework invocation.
+    C/C++ commonly underpins computation backends, inference runtimes, and hardware-accelerated implementations.
+    Java remains important in production-oriented AI-enabled systems, including backend services, Android applications, and classic machine-learning toolkits.
+    Focusing on these three languages allows us to cover the major environments in which AI components are developed, optimized, and deployed.
+
+    \item \textbf{Activity Constraint:}
+    We require repositories to have at least 1000 GitHub stars and to have been updated within the past three years.
+    This criterion filters out inactive, deprecated, or low-impact repositories and improves the representativeness of the final dataset.
+
+    \item \textbf{AI Keyword Matching:}
+    Potential AI-related repositories are identified through keyword-based filtering over project names and descriptions.
+    Inclusion keywords target representative model families, frameworks, and AI service providers that characterize modern AI component ecosystems.
+    Exclusion keywords remove repositories that mainly serve educational, demonstrative, or resource-aggregation purposes.
+    This two-stage matching improves coverage of functional AI projects while reducing noise from non-code materials.
+\end{itemize}
+
+The complete keyword list is provided in Table~\ref{tab:ai_keywords}.
+% \input{Tables/AI_KEYWORDS_TABLE}
+
+During data collection, these constraints are applied directly through the GitHub REST API so that only repositories satisfying the selection criteria are retrieved.
+For each retained repository, we collect metadata including repository name, URL, primary language, star count, license type, last-update timestamp, topic tags, and matched AI-related keywords.
+All harvested records are stored in \texttt{JSON Lines (.jsonl)} format, forming a structured dataset for the subsequent AI signal extraction stage.
+
+\subsubsection{AI Signal Extraction}
+
+Building upon the initial filtering stage, \sysname further performs fine-grained verification on candidate repositories to determine whether they genuinely integrate AI components.
+This stage adopts a bidirectional evidence analysis strategy that combines forward evidence and backward validation to assess the existence and strength of AI-related signals.
+
+In the \textbf{forward evidence analysis} stage, the framework extracts direct evidence of AI component integration from source code artifacts and dependency information.
+It scans dependency and configuration files, such as \textit{requirements.txt} and \textit{pyproject.toml}, as well as recent commit messages, and matches them against a predefined AI-related keyword set.
+Matches found in dependency files are treated as strong evidence, and each match contributes $+1$ point.
+Matches found in commit messages are treated as weak evidence, and each match contributes $+0.5$ points.
+All matches are deduplicated and aggregated to compute a repository-level confidence score, producing detailed evidence records and a weighted summary.
+
+In the \textbf{backward validation} stage, the framework verifies the reliability of forward evidence by incorporating community interaction signals.
+Within a three-year time window, it retrieves issues for each repository and scans issue titles and bodies using the same keyword set.
+It then counts the number of AI-related issues and the total number of scanned entries to compute a hit ratio, which reflects the frequency of AI-related discussion in the repository community.
+
+By combining these complementary evidence sources, \sysname filters out noisy candidates while preserving high-confidence repositories, ultimately producing a candidate set with repository-level scores and aggregated evidence summaries.
+
+\subsubsection{Confidence Ranking}
+
+To convert multi-source evidence into actionable selection decisions, we design a unified confidence assessment that jointly quantifies four dimensions for each repository:
+\emph{static evidence} (dependencies and configuration),
+\emph{dynamic evidence} (commit history),
+\emph{interactive evidence} (issues), and
+\emph{freshness} (recent activity).
+The design emphasizes static evidence as the core signal while using development trajectory and interaction context as complementary cues.
+
+\textbf{Scoring model.}
+Let $H_s$, $H_c$, and $H_i$ denote the de-duplicated keyword hit counts from dependency files, commits, and issues, respectively.
+Let $R_i \in [0,1]$ denote the ratio of AI-related issue hits, and let $\mathrm{Fr} \in \{0,1\}$ indicate whether the repository was updated in the recent time window.
+The overall score is defined as
+\[
+\mathrm{Score}
+= 3\,\mathbf{1}[H_s>0]
++ 2\,\min(H_s,3)
++ \min(H_c,2)
++ 3\,\min(H_i,5)
++ 2\,R_i
++ \mathrm{Fr}.
+\]
+
+The first term grants a base reward when static evidence exists, reflecting its reliability.
+The truncated terms implemented by $\min(\cdot)$ cap each evidence type to prevent score inflation caused by repeated matches inherent in pattern-based detection.
+Dynamic and interactive evidence are assigned moderate weights to mitigate the impact of incidental or noisy signals.
+
+\textbf{Confidence tiers.}
+For downstream selection and interpretation, repositories are stratified into three tiers:
+\[
+\mathrm{Confidence}=
+\begin{cases}
+\text{High},   & (H_s>0 \land H_i\ge 3)\ \lor\ \mathrm{Score}\ge 9,\\[2pt]
+\text{Medium}, & H_s>0 \land (H_i\ge 1 \lor \mathrm{Score}\ge 6),\\[2pt]
+\text{Low},    & \text{otherwise}.
+\end{cases}
+\]
+
+Boundary cases near the decision threshold, particularly those with conflicting evidence across sources, are subjected to manual review to ensure labeling reliability. All candidates are ranked by their $\mathrm{Score}$ and assigned a confidence label. Low-confidence entries are discarded, while all high-confidence repositories and a subset of medium-confidence repositories are retained to construct the confidence-filtered repository set.
+
+
+\textbf{LLM-based Review.}
+After confidence ranking, repositories with \emph{Low} or \emph{Medium} confidence undergo an additional semantic reassessment.
+For each such candidate, the corresponding README file is retrieved and fed into a large language model (LLM) to determine whether the repository genuinely involves LLM or deep learning components.
+The model returns a structured output comprising (i) a binary indicator of AI relevance, (ii) a revised confidence suggestion, and (iii) a concise rationale that cites supporting evidence, such as framework names, API references, or dependency indicators.
+
+This stage serves two purposes.
+First, it recovers AI-related repositories that may have been under-scored due to sparse or missing structural evidence.
+Second, it verifies the semantic consistency between project descriptions and the quantitative confidence ranking.
+Repositories confirmed as AI-related by the LLM are promoted to the \emph{High} tier, while others retain their original confidence labels.
+Overall, this reassessment improves recall while preserving interpretability.
+
+\subsection{Component Mapping \& Functional Labeling}
+\label{subsec:component_mapping}
+
+\subsubsection{Component Mapping}
+
+We consolidate keyword-based evidence into two major categories: \emph{DL components} and \emph{LLM components}.
+These two groups exhibit distinct dependency patterns, invocation paradigms, and load modes; therefore, we report them separately to better reflect ecosystem structure.
+
+The mapping process is anchored to a canonical component dictionary, where each canonical component is associated with a set of aliases, abbreviations, and package names.
+Prior to matching, all candidate terms are normalized to lowercase and undergo denoising and deduplication.
+For ambiguous terms, we adopt a context-constrained conservative strategy, whereby a match is considered valid only when it appears in dependency declarations, import statements, or other relevant technical contexts.
+Each matched signal is mapped to exactly one component, while multiple components may co-exist within the same repository.
+High-frequency unmatched terms are retained to support the iterative expansion of the mapping dictionary.
+
+
+\subsubsection{Functional Labeling}
+
+We ground the functional taxonomy in the OpenAI Platform API reference and align it with the \textit{NIST AI Use Taxonomy (NIST AI 200-1)}~\cite{NIST2024_AI2001} through synonym consolidation and scope harmonization.
+To better cover open-source software scenarios, we additionally introduce categories not explicitly emphasized in the OpenAI documentation~\cite{OpenAI_API_Reference}, such as network traffic analysis and logging, recommendation and ranking, and document parsing, OCR, and table extraction.
+
+After fixing the taxonomy, we perform standardized text extraction and function matching for each repository.
+The README is normalized into searchable plain text and matched against an extensible function lexicon.
+Each function is associated with a set of case-insensitive regular expressions or keyword patterns.
+Direct matches in repository text serve as \emph{strong evidence}, whereas component-to-function attribution contributes a small bonus as \emph{weak evidence}.
+Function scores are aggregated and ranked.
+When competing function scores are close, multiple labels are retained to reflect composite repository use cases.
+
+\subsubsection{LLM-Assisted Boundary Review}
+
+To further reduce false positives caused by weak or context-free keyword matches, we introduce an LLM-assisted review stage that targets only \emph{low-hit functions}.
+Specifically, functions whose hit count does not exceed a predefined threshold (default: 4) are sent for semantic verification.
+For each repository, the flattened README is used as the primary evidence source, and a GitHub README fallback is employed when necessary.
+
+The LLM returns a constrained JSON output containing only valid functions from our taxonomy, together with a short justification citing one to three evidence terms.
+We then compare the LLM-derived function set with the keyword-derived function scores.
+Missing high-confidence functions trigger a caution flag, while low-hit functions may be removed if the LLM does not provide supporting evidence.
+This boundary-focused review stabilizes the labeling pipeline without changing the main scoring mechanism.
+
+% \input{Tables/LLM_BOUNDARY_VERIFICATION}
+
+\input{Tables/CONFIDENCE_RANKING_SCORING_RULES}
+
+\subsection{Load-Mode Inference \& Integration}
+\label{subsec:load_mode}
+
+\subsubsection{Load-Mode Inference}
+
+In real-world repositories, AI component load modes are often not explicitly declared in dependency manifests or README files, and a single project may support both local inference and cloud APIs.
+Moreover, relevant call sites can be scattered across different modules, which makes naïve regex-based matching unreliable.
+Accordingly, we treat \emph{code-level signals} as first-order evidence because source code is closest to runtime behavior, provider-agnostic, and amenable to static analysis without requiring network access or a complete build environment.
+
+We abstract the decision space into four non-mutually-exclusive labels:
+\begin{itemize}
+    \item \textbf{Bundled:} Model weights or other directly loadable AI assets are shipped with the project itself, allowing the system to perform inference without requiring users to separately deploy or specify external model resources.
+    \item \textbf{Local runtime:} Inference is executed locally, but the required model weights or runtimes are not bundled with the project and instead must be separately installed, deployed, downloaded, or configured by the user.
+    \item \textbf{Cloud API:} Inference is delegated to remotely hosted AI services through SDKs, APIs, or REST endpoints, rather than being executed by locally loaded models.
+    \item \textbf{User-configurable:} The project does not enforce a single fixed AI backend, but exposes configuration files, command-line options, or adapter interfaces through which users can choose among local models, cloud APIs, or multiple alternative providers.
+\end{itemize}
+
+We formulate code-side detection as a pattern-recognition problem.
+The framework performs static scanning and windowed matching over Python files, identifying strong co-occurrences in which a call site appears together with key parameters or literals, while isolated vendor names or environment variables are treated as weak cues.
+Before matching, paths and text are normalized by lowercasing, denoising, deduplicating, and filtering weak-context directories such as \texttt{tests/} and \texttt{examples/}.
+Repeated hits within the same file are capped to avoid echo amplification.
+The resulting repository-level scores are aggregated across the four load modes, and candidate labels with representative evidence snippets are produced.
+
+For borderline cases, where multiple load modes receive comparable support, evidence is sparse, or rule-based signals remain ambiguous, we additionally invoke a constrained LLM-based code reviewer on the same evidence files.
+The reviewer analyzes comment-stripped snippets and returns load-mode predictions with  scores and cited evidence spans.
+Its output is used as an auxiliary second opinion for adjudication rather than as an automatic override of the rule-based result.
+
+\subsubsection{Load-Mode Conflict Resolution}
+
+After the code-side initial pass, conflicting conclusions about the primary load mode are common.
+A repository may contain both local and cloud pathways, multi-provider adapters may make user-configurable logic pervasive, and source code alone may not reveal whether model weights are bundled or downloaded at runtime.
+To reduce ambiguity, we introduce an LLM-assisted reviewer operating on the same evidence files.
+The reviewer is constrained to the four-label schema and returns predictions together with confidence scores and cited code spans.
+
+This module performs conflict resolution by integrating three evidence sources:
+rule-based code signals,
+LLM reviewer judgments,
+and repository-level artifacts such as README files and dependency or build files.
+README files provide user-facing explicit claims, while dependency and build files reveal runtime backends and delivery forms.
+In this stage, the role of the LLM is restricted to clarifying ambiguous code-level patterns, whereas README and dependency metadata provide the user-facing and deployment-oriented view.
+
+We define a conflict as a situation in which available evidence supports incompatible assignments of the primary load mode. Representative cases include repositories whose README declares cloud inference while code and dependency artifacts indicate a local backend, as well as repositories that advertise offline usability despite dependency patterns suggesting first-run model downloads.
+
+Conflict resolution is governed by four fixed rules:
+\begin{enumerate}
+    \item Explicit README statements are treated as hard evidence.
+    \item Bundled is assigned only when hard conditions are satisfied, such as the presence of actual weight files (e.g., \texttt{.pt}, \texttt{.onnx}, \texttt{.safetensors}, \texttt{.gguf}) or unambiguous bundled or offline claims; otherwise, the case is downgraded to Local runtime.
+    \item Family-aware tie-breakers are applied: LLM-oriented projects favor Cloud API, whereas DL-oriented projects favor Local runtime.
+    \item Once the primary mode has been adjudicated, User-configurable is additionally assigned when the project explicitly exposes configurable interfaces, command-line options, or backend settings that enable users to choose among local models, cloud APIs, or multiple providers.
+\end{enumerate}
+
+This conflict-resolution step improves the separation between Bundled and Local runtime, reduces false positives introduced by boilerplate adapter code, and yields more consistent and interpretable load-mode assignments in multi-backend projects.
+
+\subsubsection{Cross-Validation \& Aggregation}
+
+After the initial code pass and the conflict resolution stage, we consolidate load-mode labels across all evidence sources.
+Concretely, we unify three outputs—the main rule-based decision with its evidence text, the enhancement from README and dependency files, and the enhancement from source code—into a long table keyed by repository and mode.
+We parse the evidence to extract all mode tags, merge them into each repository's candidate set, and apply strict deduplication by repository and mode to avoid double counting.
+
+This step integrates previously scattered load-mode signals into a unified repository-level representation. By jointly considering code evidence, README statements, dependency files, and build artifacts, it establishes a coherent characterization of how each repository realizes AI backends. From this representation, we further derive repository-level patterns such as only local, only API, and hybrid for downstream structural analysis, while retaining the original load-mode categories of Bundled, Local runtime, Cloud API, and User-configurable. This alignment preserves genuine cloud-local hybridity, reduces single-source bias, and maintains a traceable evidence trail for subsequent structural and temporal analyses.
+
+\medskip
+\noindent\textbf{Formalization.}
+Let $\mathcal{M}=\{C,L,B,U\}$ denote the set of load modes and let
+$S=\{\textit{main},\textit{local},\textit{code}\}$ denote the evidence sources.
+For repository $r$ and source $s \in S$, let $E_s(r)\subseteq\mathcal{M}$ be the set of modes extracted from that source.
+We define the unified mode set and membership indicator as
+\[
+U(r)=\bigcup_{s\in S} E_s(r), \qquad
+z_{r,m}=\mathbf{1}[m\in U(r)], \; m\in\mathcal{M}.
+\]
+
+Based on $z_{r,m}\in\{0,1\}$, we derive the following type views:
+\[
+\begin{aligned}
+\mathrm{hybrid}(r) &= z_{r,L}z_{r,C},\\
+\mathrm{only\text{-}local}(r) &= z_{r,L}(1-z_{r,C}),\\
+\mathrm{only\text{-}api}(r) &= (1-z_{r,L})z_{r,C}.
+\end{aligned}
+\]
+
+\noindent\emph{Abbrev.}
+$C$ = Cloud API,
+$L$ = Local runtime,
+$B$ = Bundled,
+$U$ = User-configurable (overlay label).

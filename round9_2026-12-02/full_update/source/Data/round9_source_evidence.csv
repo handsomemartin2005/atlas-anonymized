@@ -1,0 +1,284 @@
+witness,repo_id,repository,commit,path,blob,first,last,excerpt,source_url
+anthropic_dependency,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,requirements.txt,b3f57e4aa85cb73f3e7d1d3305968d26ceffcb62,7,7,anthropic==0.39.0,https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/requirements.txt#L7-L7
+openai_dependency,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,requirements.txt,b3f57e4aa85cb73f3e7d1d3305968d26ceffcb62,71,71,openai==1.55.1,https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/requirements.txt#L71-L71
+google_dependency,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,requirements.txt,b3f57e4aa85cb73f3e7d1d3305968d26ceffcb62,134,134,google-generativeai,https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/requirements.txt#L134-L134
+sdk_imports,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,1,5,"import openai
+import time, tiktoken
+from openai import OpenAI
+import os, anthropic, json
+import google.generativeai as genai",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L1-L5
+yaml_input,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,667,667,"    with open(yaml_file_loc, 'r') as file: agentlab_data = yaml.safe_load(file)",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L667-L667
+model_setting,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,680,681,"    if 'llm-backend' in agentlab_data: parser.llm_backend = agentlab_data[""llm-backend""]
+    else: parser.llm_backend = ""o3-mini""",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L680-L681
+read_setting,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,719,719,    llm_backend = args.llm_backend,https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L719-L719
+phase_mapping,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,774,782,"    agent_models = {
+        ""literature review"":      llm_backend,
+        ""plan formulation"":       llm_backend,
+        ""data preparation"":       llm_backend,
+        ""running experiments"":    llm_backend,
+        ""report writing"":         llm_backend,
+        ""results interpretation"": llm_backend,
+        ""paper refinement"":       llm_backend,
+    }",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L774-L782
+pass_mapping,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,848,848,"                agent_model_backbone=agent_models,",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L848-L848
+store_phase_models,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,76,78,"        elif type(agent_model_backbone) == dict:
+            # todo: check if valid
+            self.phase_models = agent_model_backbone",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L76-L78
+select_phase,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,152,154,"                if type(self.phase_models) == dict:
+                    if subtask in self.phase_models:
+                        self.set_model(self.phase_models[subtask])",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L152-L154
+assign_model,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,102,104,"    def set_model(self, model):
+        self.set_agent_attr(""model"", model)
+        self.reviewers.model = model",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L102-L104
+agent_model,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,ai_lab_repo.py,d8e7c1e6d74d3af85e67a8d93acc9972270d1962,122,126,"        setattr(self.phd, attr, obj)
+        setattr(self.postdoc, attr, obj)
+        setattr(self.professor, attr, obj)
+        setattr(self.ml_engineer, attr, obj)
+        setattr(self.sw_engineer, attr, obj)",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/ai_lab_repo.py#L122-L126
+agent_inference,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,agents.py,4d7759e44aa3e018710be2d2370e1316cb8da6bc,247,247,"    def inference(self, research_topic, phase, step, feedback="""", temp=None):",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/agents.py#L247-L247
+agent_call,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,agents.py,4d7759e44aa3e018710be2d2370e1316cb8da6bc,260,260,"        model_resp = query_model(model_str=self.model, system_prompt=sys_prompt, prompt=prompt, temp=temp, openai_api_key=self.openai_api_key)",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/agents.py#L260-L260
+signature_guard,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,35,40,"def query_model(model_str, prompt, system_prompt, openai_api_key=None, gemini_api_key=None,  anthropic_api_key=None, tries=5, timeout=5.0, temp=None, print_cost=True, version=""1.5""):
+    preloaded_api = os.getenv('OPENAI_API_KEY')
+    if openai_api_key is None and preloaded_api is not None:
+        openai_api_key = preloaded_api
+    if openai_api_key is None and anthropic_api_key is None:
+        raise Exception(""No API key provided in query_model function"")",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L35-L40
+key_setup,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,41,47,"    if openai_api_key is not None:
+        openai.api_key = openai_api_key
+        os.environ[""OPENAI_API_KEY""] = openai_api_key
+    if anthropic_api_key is not None:
+        os.environ[""ANTHROPIC_API_KEY""] = anthropic_api_key
+    if gemini_api_key is not None:
+        os.environ[""GEMINI_API_KEY""] = gemini_api_key",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L41-L47
+gpt_selector,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,50,51,"            if model_str == ""gpt-4o-mini"" or model_str == ""gpt4omini"" or model_str == ""gpt-4omini"" or model_str == ""gpt4o-mini"":
+                model_str = ""gpt-4o-mini""",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L50-L51
+legacy_api,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,55,59,"                if version == ""0.28"":
+                    if temp is None:
+                        completion = openai.ChatCompletion.create(
+                            model=f""{model_str}"",  # engine = ""deployment_name"".
+                            messages=messages",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L55-L59
+gpt_call,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,66,74,"                else:
+                    client = OpenAI()
+                    if temp is None:
+                        completion = client.chat.completions.create(
+                            model=""gpt-4o-mini-2024-07-18"", messages=messages, )
+                    else:
+                        completion = client.chat.completions.create(
+                            model=""gpt-4o-mini-2024-07-18"", messages=messages, temperature=temp)
+                answer = completion.choices[0].message.content",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L66-L74
+gemini_call,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,76,83,"            elif model_str == ""gemini-2.0-pro"":
+                genai.configure(api_key=gemini_api_key)
+                model = genai.GenerativeModel(model_name=""gemini-2.0-pro-exp-02-05"", system_instruction=system_prompt)
+                answer = model.generate_content(prompt).text
+            elif model_str == ""gemini-1.5-pro"":
+                genai.configure(api_key=gemini_api_key)
+                model = genai.GenerativeModel(model_name=""gemini-1.5-pro"", system_instruction=system_prompt)
+                answer = model.generate_content(prompt).text",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L76-L83
+claude_call,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,97,103,"            elif model_str == ""claude-3.5-sonnet"":
+                client = anthropic.Anthropic(api_key=os.environ[""ANTHROPIC_API_KEY""])
+                message = client.messages.create(
+                    model=""claude-3-5-sonnet-latest"",
+                    system=system_prompt,
+                    messages=[{""role"": ""user"", ""content"": prompt}])
+                answer = json.loads(message.to_json())[""content""][0][""text""]",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L97-L103
+deepseek_selector,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,128,129,"            elif model_str == ""deepseek-chat"":
+                model_str = ""deepseek-chat""",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L128-L129
+deepseek_call,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,133,143,"                if version == ""0.28"":
+                    raise Exception(""Please upgrade your OpenAI version to use DeepSeek client"")
+                else:
+                    deepseek_client = OpenAI(
+                        api_key=os.getenv('DEEPSEEK_API_KEY'),
+                        base_url=""https://api.deepseek.com/v1""
+                    )
+                    if temp is None:
+                        completion = deepseek_client.chat.completions.create(
+                            model=""deepseek-chat"",
+                            messages=messages)",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L133-L143
+deepseek_result,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,149,149,                answer = completion.choices[0].message.content,https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L149-L149
+return_or_retry,913598542,SamuelSchmidgall/AgentLaboratory,d9017d90e329112d2a80b7712f37ee9094d2cd27,inference.py,c2ccd5f9dcf107bec8eaaa8c2fde211c96860c67,206,211,"            return answer
+        except Exception as e:
+            print(""Inference Exception:"", e)
+            time.sleep(timeout)
+            continue
+    raise Exception(""Max retries: timeout"")",https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L206-L211
+client_packages,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,requirements.txt,900606667bb5abe86e98dcf4a2b0559a67f033dd,12,13,"openai>=1.0,<2.0
+google-genai>=1.0,<2.0",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/requirements.txt#L12-L13
+bianxie_host,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,100,102,"BIANXIE_BASE_URL = ""https://api.bianxie.ai/v1""
+
+PUBLIC_PROVIDER_CHOICES = (""openrouter"", ""bianxie"", ""custom"", ""gemini"", ""openai_response"")",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L100-L102
+custom_url,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,106,108,"def _custom_base_url_default() -> Optional[str]:
+    value = os.environ.get(""AUTOFIGURE_CUSTOM_BASE_URL"")
+    return value.strip() if value and value.strip() else None",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L106-L108
+openrouter_default,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,133,136,"PROVIDER_CONFIGS = {
+    ""openrouter"": {
+        ""base_url"": ""https://openrouter.ai/api/v1"",
+        ""default_image_model"": ""google/gemini-3.1-flash-image-preview"",",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L133-L136
+compatible_defaults,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,139,145,"    ""bianxie"": {
+        ""base_url"": BIANXIE_BASE_URL,
+        ""default_image_model"": ""gpt-image-2"",
+        ""default_svg_model"": ""gemini-3.1-pro-preview"",
+    },
+    ""custom"": {
+        ""base_url"": _custom_base_url_default(),",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L139-L145
+native_defaults,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,149,157,"    ""gemini"": {
+        ""base_url"": ""https://generativelanguage.googleapis.com/v1beta"",
+        ""default_image_model"": ""gemini-3.1-flash-image-preview"",
+        ""default_svg_model"": ""gemini-3.1-pro-preview"",
+    },
+    ""openai_response"": {
+        ""base_url"": ""https://api.openai.com/v1"",
+        ""default_image_model"": ""gpt-image-2"",
+        ""default_svg_model"": ""gpt-5.5"",",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L149-L157
+text_interface,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,196,204,"def call_llm_text(
+    prompt: str,
+    api_key: str,
+    model: str,
+    base_url: str,
+    provider: ProviderType,
+    max_tokens: int = 16000,
+    temperature: float = 0.7,
+) -> Optional[str]:",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L196-L204
+dispatch,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,221,228,"    provider = _normalize_provider_name(provider)
+    if provider in (""bianxie"", ""custom""):
+        return _call_openai_compatible_text(prompt, api_key, model, base_url, max_tokens, temperature)
+    if provider == ""gemini"":
+        return _call_gemini_text(prompt, api_key, model, max_tokens, temperature)
+    if provider == ""openai_response"":
+        return _call_openai_response_text(prompt, api_key, model, base_url, max_tokens, temperature)
+    return _call_openrouter_text(prompt, api_key, model, base_url, max_tokens, temperature)",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L221-L228
+chat_call,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,335,342,"        from openai import OpenAI
+
+        client = OpenAI(base_url=base_url, api_key=api_key)
+
+        completion = client.chat.completions.create(
+            model=model,
+            messages=[{""role"": ""user"", ""content"": prompt}],
+            max_tokens=max_tokens,",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L335-L342
+responses_call,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,500,506,"        from openai import OpenAI
+
+        client = OpenAI(base_url=base_url, api_key=api_key, timeout=300)
+        response = client.responses.create(
+            model=model,
+            input=[{""role"": ""user"", ""content"": [{""type"": ""input_text"", ""text"": prompt}]}],
+            max_output_tokens=max_tokens,",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L500-L506
+gemini_client,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,1063,1071,"def _get_gemini_client(api_key: str):
+    """"""获取 Gemini 客户端（延迟导入，避免非 Gemini 场景强依赖）""""""
+    try:
+        from google import genai
+    except ImportError as e:
+        raise ImportError(
+            ""未安装 google-genai，请执行: pip install google-genai""
+        ) from e
+    return genai.Client(api_key=api_key)",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L1063-L1071
+native_call,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,1153,1158,"    try:
+        client = _get_gemini_client(api_key)
+        response = client.models.generate_content(
+            model=model,
+            contents=prompt,
+            config=_build_gemini_text_config(max_tokens=max_tokens, temperature=temperature),",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L1153-L1158
+http_path,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,641,648,"def _get_openrouter_api_url(base_url: str) -> str:
+    """"""获取 OpenRouter API URL""""""
+    if not base_url.endswith('/chat/completions'):
+        if base_url.endswith('/'):
+            return base_url + 'chat/completions'
+        else:
+            return base_url + '/chat/completions'
+    return base_url",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L641-L648
+http_url,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,747,749,"    """"""使用 requests 调用 OpenRouter 文本接口""""""
+    api_url = _get_openrouter_api_url(base_url)
+    headers = _get_openrouter_headers(api_key)",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L747-L749
+http_call,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,759,759,"    response = requests.post(api_url, headers=headers, json=payload, timeout=300)",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L759-L759
+text_caller,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,2577,2583,"            content = call_llm_text(
+                prompt=prompt,
+                api_key=api_key,
+                model=model,
+                base_url=base_url,
+                provider=provider,
+                max_tokens=16000,",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L2577-L2583
+url_selection,1149127835,ResearAI/AutoFigure-Edit,9382aad466eb367aea6dc1c7108ece8c1920cf53,autofigure2.py,9597e8ad29f1fdad2b1b336cb30d62dc4e885672,3250,3262,"    # 获取默认配置
+    config = PROVIDER_CONFIGS[provider]
+    if image_provider is None:
+        image_provider = ""openai"" if provider == ""openai_response"" else provider
+    image_config = IMAGE_PROVIDER_CONFIGS[image_provider]
+
+    if base_url is None:
+        base_url = config[""base_url""]
+    if provider == ""custom"" and not base_url:
+        raise ValueError(
+            ""Custom provider requires --base_url or AUTOFIGURE_CUSTOM_BASE_URL. ""
+            ""Use the OpenAI-compatible /v1 root URL, for example https://your-provider.example/v1.""
+        )",https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L3250-L3262
+installation_extras,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,pyproject.toml,76a80ce03114b779f4831b69fdbd88daa40087f2,95,102,"llm-anthropic = [""anthropic""]
+# litellm>=1.100.4 fixes CVE-2026-114612.
+llm-litellm = [
+  ""litellm>=1.100.4"",
+  # Not used directly: litellm uses it for num_retries option
+  ""tenacity""]
+llm-ollama = [""openai""]  # Uses Ollama's OpenAI-compatible API
+llm-openai = [""openai""]",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/pyproject.toml#L95-L102
+local_defaults,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,34,38,"# Ollama is reached through its OpenAI-compatible API, which expects a key and ignores it.
+_OLLAMA_DEFAULT_BASE_URL = ""http://localhost:11434/v1""
+_OLLAMA_PLACEHOLDER_API_KEY = ""ollama""
+# LiteLLM's Ollama providers run locally and need no key.
+_LITELLM_KEYLESS_PREFIXES = (""ollama/"", ""ollama_chat/"")",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L34-L38
+module_map,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,49,54,"_PROVIDER_MODULES: dict[LLMProvider, str] = {
+    LLMProvider.LITELLM: ""litellm"",
+    LLMProvider.ANTHROPIC: ""anthropic"",
+    LLMProvider.OPENAI: ""openai"",
+    LLMProvider.OLLAMA: ""openai"",
+}",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L49-L54
+provider_config,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,75,79,"        if not provider_str:
+            raise ValueError(""[llm_reporter] provider is not set"")
+        try:
+            provider = LLMProvider(provider_str)
+        except ValueError:",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L75-L79
+endpoint_config,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,95,100,"        api_key = config.get(""llm_reporter"", ""api_key"", """").strip() or None
+        base_url = config.get(""llm_reporter"", ""base_url"", """").strip() or None
+        if provider is LLMProvider.OLLAMA:
+            api_key = api_key or _OLLAMA_PLACEHOLDER_API_KEY
+            base_url = base_url or _OLLAMA_DEFAULT_BASE_URL
+        elif api_key is None and not (provider is LLMProvider.LITELLM and model.startswith(_LITELLM_KEYLESS_PREFIXES)):",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L95-L100
+reporter_factory,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,151,159,"def _build_reporter(config: LLMConfig) -> Callable[[str], str]:
+    """"""Factory: return a provider-agnostic ``(prompt) -> report`` callable.
+
+    The SDK is imported and its client built once, here. The returned
+    callable blocks for the whole HTTP round-trip: run it in a worker thread.
+    """"""
+    sdk = _import_provider(config.provider)
+
+    match config.provider:",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L151-L159
+framework_call,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,160,169,"        case LLMProvider.LITELLM:
+            _keep_litellm_off_the_terminal(sdk)
+
+            def _call(prompt: str) -> str:
+                r = sdk.completion(
+                    model=config.model,
+                    messages=[{""role"": ""user"", ""content"": prompt}],
+                    api_key=config.api_key,
+                    base_url=config.base_url,
+                    max_completion_tokens=config.max_tokens,",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L160-L169
+anthropic_call,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,176,185,"        case LLMProvider.ANTHROPIC:
+            client = sdk.Anthropic(
+                api_key=config.api_key,
+                base_url=config.base_url,
+                timeout=_LLM_REPORTER_TIMEOUT,
+                max_retries=_LLM_MAX_RETRIES,
+            )
+
+            def _call(prompt: str) -> str:
+                r = client.messages.create(",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L176-L185
+shared_chat,2909429,nicolargo/glances,9c8548e8f14c91d928784b2c1897e11c6ff47cf5,glances/plugins/llm_reporter/llm_reporter.py,21319015cb44a4e4d3dafb80c83c6e1672621e6a,193,207,"        case LLMProvider.OPENAI | LLMProvider.OLLAMA:
+            client = sdk.OpenAI(
+                api_key=config.api_key,
+                base_url=config.base_url,
+                max_retries=_LLM_MAX_RETRIES,
+                timeout=_LLM_REPORTER_TIMEOUT,
+            )
+            # OpenAI takes max_completion_tokens, Ollama max_tokens.
+            token_limit = ""max_tokens"" if config.provider is LLMProvider.OLLAMA else ""max_completion_tokens""
+
+            def _call(prompt: str) -> str:
+                r = client.chat.completions.create(
+                    model=config.model,
+                    messages=[{""role"": ""user"", ""content"": prompt}],
+                    **{token_limit: config.max_tokens},",https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L193-L207

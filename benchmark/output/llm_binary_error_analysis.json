@@ -1,0 +1,599 @@
+{
+  "metrics": {
+    "m1": {
+      "n": 200,
+      "tp": 46,
+      "tn": 137,
+      "fp": 13,
+      "fn": 4,
+      "precision": 0.7796610169491526,
+      "recall": 0.92,
+      "f1": 0.8440366972477065,
+      "accuracy": 0.915
+    },
+    "m2": {
+      "n": 200,
+      "tp": 44,
+      "tn": 123,
+      "fp": 27,
+      "fn": 6,
+      "precision": 0.6197183098591549,
+      "recall": 0.88,
+      "f1": 0.7272727272727273,
+      "accuracy": 0.835
+    },
+    "m3": {
+      "n": 200,
+      "tp": 45,
+      "tn": 144,
+      "fp": 6,
+      "fn": 5,
+      "precision": 0.8823529411764706,
+      "recall": 0.9,
+      "f1": 0.8910891089108911,
+      "accuracy": 0.945
+    },
+    "m3_enabled": {
+      "n": 200,
+      "tp": 43,
+      "tn": 133,
+      "fp": 17,
+      "fn": 7,
+      "precision": 0.7166666666666667,
+      "recall": 0.86,
+      "f1": 0.7818181818181819,
+      "accuracy": 0.88
+    }
+  },
+  "m3fp": [
+    {
+      "idx": "92",
+      "repo": "hoochanlon/hamulete",
+      "gt": 0,
+      "pred": 1,
+      "reason": "README 明确提及 ChatGPT 镜像站、AI 问答示例，并链接到 ChatGPT-Next-Web 项目，表明包含 LLM 组件。",
+      "m1_pred": "1",
+      "m1_reason": "ChatGPT",
+      "m2_pred": "1",
+      "m2_reason": "仓库包含基于 ChatGPT 等大语言模型的 AI 问答 Jupyter notebook 示例，并收集 ChatGPT 镜像站资源，表明集成了 LLM 调用。"
+    },
+    {
+      "idx": "127",
+      "repo": "deepseek-ai/DeepSeek-V3.2-Exp",
+      "gt": 0,
+      "pred": 1,
+      "reason": "no_readme; 仓库名明确包含DeepSeek，属于知名大语言模型系列，且组织名deepseek-ai直接表明LLM组件。",
+      "m1_pred": "1",
+      "m1_reason": "DeepSeek;deepseek",
+      "m2_pred": "1",
+      "m2_reason": "仓库为DeepSeek-V3.2-Exp，是DeepSeek系列大语言模型的实验版本，明确包含LLM组件。证据：DeepSeek-V3.2-Exp命名、DeepSeek AI组织、LLM模型。"
+    },
+    {
+      "idx": "142",
+      "repo": "CBIhalsen/PolyglotPDF",
+      "gt": 0,
+      "pred": 1,
+      "reason": "README 明确提到使用 LLM 进行翻译，并推荐 Doubao、Qwen、DeepSeek v3、GPT-4o-mini 等模型作为翻译 API，且展示了 LLM 翻译 HTML 内容的示例。",
+      "m1_pred": "1",
+      "m1_reason": "Claude;DeepSeek;Deepseek;GPT-4;LLM;Qwen;deepseek;gpt4",
+      "m2_pred": "1",
+      "m2_reason": "集成LLM翻译API，推荐使用Doubao、Qwen、DeepSeek v3、GPT-4o-mini等模型进行PDF内容翻译。"
+    },
+    {
+      "idx": "152",
+      "repo": "CodePhiliaX/Chat2DB",
+      "gt": 0,
+      "pred": 1,
+      "reason": "README明确提到集成ChatGPT能力，支持AI驱动的智能SQL生成和报表生成，属于LLM组件。",
+      "m1_pred": "1",
+      "m1_reason": "ChatGPT",
+      "m2_pred": "1",
+      "m2_reason": "仓库集成ChatGPT，提供AI驱动的智能SQL生成与报表，明确包含LLM组件。证据词：集成ChatGPT、AI-driven intelligent SQL、ChatGPT capabilities。"
+    },
+    {
+      "idx": "172",
+      "repo": "Dicklesworthstone/swiss_army_llama",
+      "gt": 0,
+      "pred": 1,
+      "reason": "README明确提到使用llama_cpp集成多种LLM，提供文本补全和嵌入端点，并支持Whisper转录，是LLM服务化工具。",
+      "m1_pred": "1",
+      "m1_reason": "LLM;LLMs;Llama;OpenAI",
+      "m2_pred": "1",
+      "m2_reason": "项目通过FastAPI提供LLM推理端点，使用llama_cpp集成多种LLM进行文本补全和嵌入，包含语义搜索和RAG相关功能。"
+    },
+    {
+      "idx": "200",
+      "repo": "duixcom/Duix-Mobile",
+      "gt": 0,
+      "pred": 1,
+      "reason": "README明确支持集成自定义或第三方大语言模型(LLM)，用于构建实时交互AI虚拟人，并提及LLM、ASR、TTS组件。",
+      "m1_pred": "1",
+      "m1_reason": "LLM",
+      "m2_pred": "1",
+      "m2_reason": "SDK明确支持集成第三方大语言模型(LLM)以实现AI虚拟人对话功能"
+    }
+  ],
+  "m3fn": [
+    {
+      "idx": "4",
+      "repo": "openai/whisper",
+      "gt": 1,
+      "pred": 0,
+      "reason": "Whisper 是通用语音识别模型，基于 Transformer 序列到序列架构，用于语音转文本、翻译和语言识别，未涉及大语言模型组件。",
+      "m1_pred": "1",
+      "m1_reason": "OpenAI;openai",
+      "m2_pred": "0",
+      "m2_reason": "Whisper 是通用语音识别模型，使用 Transformer 做序列到序列的语音任务，不是大语言模型，也不包含 LLM 集成、调用或评测。证据词：speech recognition model、Transformer sequence-to-sequence、multitask training format。"
+    },
+    {
+      "idx": "10",
+      "repo": "ansible/ansible",
+      "gt": 1,
+      "pred": 0,
+      "reason": "README 仅描述 IT 自动化、配置管理、部署等，无任何 LLM 组件或相关关键词。",
+      "m1_pred": "1",
+      "m1_reason": "agents",
+      "m2_pred": "0",
+      "m2_reason": "Ansible 是 IT 自动化工具，功能为配置管理和部署编排，无 LLM 集成或调用。"
+    },
+    {
+      "idx": "25",
+      "repo": "Artrajz/vits-simple-api",
+      "gt": 1,
+      "pred": 0,
+      "reason": "仓库是VITS语音合成API服务，集成GPT-SoVITS等TTS模型，但未实现或调用大语言模型组件，仅用于语音合成。",
+      "m1_pred": "1",
+      "m1_reason": "GPT-",
+      "m2_pred": "1",
+      "m2_reason": "仓库集成GPT-SoVITS，使用GPT作为LLM组件进行语音合成"
+    },
+    {
+      "idx": "46",
+      "repo": "2noise/ChatTTS",
+      "gt": 1,
+      "pred": 0,
+      "reason": "ChatTTS 是对话场景的文本转语音模型，README 提到“designed specifically for dialogue scenarios such as LLM assistant”，但仅作为应用场景说明，仓库本身不实现或集成 LLM 组件。",
+      "m1_pred": "1",
+      "m1_reason": "LLM",
+      "m2_pred": "0",
+      "m2_reason": "ChatTTS是一个文本转语音模型，专为对话场景设计，提及用于LLM助手等场景，但自身不包含、集成或调用任何LLM组件。"
+    },
+    {
+      "idx": "48",
+      "repo": "CjangCjengh/MoeGoe",
+      "gt": 1,
+      "pred": 0,
+      "reason": "仓库是VITS语音合成/转换工具，涉及TTS、VC、HuBERT等传统语音模型，未出现LLM组件。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "0",
+      "m2_reason": "仓库实现VITS文本转语音和语音转换工具，专注于语音合成，未见大语言模型组件。证据：VITS、TTS、Voice Conversion。"
+    }
+  ],
+  "m3FailBaselineSuccess_m1": [
+    {
+      "idx": "4",
+      "repo": "openai/whisper",
+      "gt": 1,
+      "pred": 0,
+      "reason": "Whisper 是通用语音识别模型，基于 Transformer 序列到序列架构，用于语音转文本、翻译和语言识别，未涉及大语言模型组件。",
+      "m1_pred": "1",
+      "m1_reason": "OpenAI;openai",
+      "m2_pred": "0",
+      "m2_reason": "Whisper 是通用语音识别模型，使用 Transformer 做序列到序列的语音任务，不是大语言模型，也不包含 LLM 集成、调用或评测。证据词：speech recognition model、Transformer sequence-to-sequence、multitask training format。"
+    },
+    {
+      "idx": "10",
+      "repo": "ansible/ansible",
+      "gt": 1,
+      "pred": 0,
+      "reason": "README 仅描述 IT 自动化、配置管理、部署等，无任何 LLM 组件或相关关键词。",
+      "m1_pred": "1",
+      "m1_reason": "agents",
+      "m2_pred": "0",
+      "m2_reason": "Ansible 是 IT 自动化工具，功能为配置管理和部署编排，无 LLM 集成或调用。"
+    },
+    {
+      "idx": "25",
+      "repo": "Artrajz/vits-simple-api",
+      "gt": 1,
+      "pred": 0,
+      "reason": "仓库是VITS语音合成API服务，集成GPT-SoVITS等TTS模型，但未实现或调用大语言模型组件，仅用于语音合成。",
+      "m1_pred": "1",
+      "m1_reason": "GPT-",
+      "m2_pred": "1",
+      "m2_reason": "仓库集成GPT-SoVITS，使用GPT作为LLM组件进行语音合成"
+    },
+    {
+      "idx": "46",
+      "repo": "2noise/ChatTTS",
+      "gt": 1,
+      "pred": 0,
+      "reason": "ChatTTS 是对话场景的文本转语音模型，README 提到“designed specifically for dialogue scenarios such as LLM assistant”，但仅作为应用场景说明，仓库本身不实现或集成 LLM 组件。",
+      "m1_pred": "1",
+      "m1_reason": "LLM",
+      "m2_pred": "0",
+      "m2_reason": "ChatTTS是一个文本转语音模型，专为对话场景设计，提及用于LLM助手等场景，但自身不包含、集成或调用任何LLM组件。"
+    }
+  ],
+  "m3FailBaselineSuccess_m2": [
+    {
+      "idx": "25",
+      "repo": "Artrajz/vits-simple-api",
+      "gt": 1,
+      "pred": 0,
+      "reason": "仓库是VITS语音合成API服务，集成GPT-SoVITS等TTS模型，但未实现或调用大语言模型组件，仅用于语音合成。",
+      "m1_pred": "1",
+      "m1_reason": "GPT-",
+      "m2_pred": "1",
+      "m2_reason": "仓库集成GPT-SoVITS，使用GPT作为LLM组件进行语音合成"
+    }
+  ],
+  "baseFailAtlasSuccess_m1": [
+    {
+      "idx": "22",
+      "repo": "zstar1003/ragflow-plus",
+      "gt": 1,
+      "pred": 1,
+      "reason": "基于Ragflow二次开发，Ragflow是RAG/LLM框架；支持模型回答时输出图文，涉及LLM调用；文档撰写模式暗示LLM交互。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "基于Ragflow的RAG系统，集成LLM进行知识库问答和文档撰写，调用模型生成图文输出。"
+    },
+    {
+      "idx": "39",
+      "repo": "ddean2009/MoneyPrinterPlus",
+      "gt": 1,
+      "pred": 1,
+      "reason": "README明确提到使用AI大模型技术生成短视频，并支持本地Ollama大模型、GPT-SoVITS等LLM组件。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "使用AI大模型技术生成短视频，支持本地Ollama大模型，集成GPT-SoVITS等LLM组件。"
+    },
+    {
+      "idx": "43",
+      "repo": "chonkie-inc/chonkie",
+      "gt": 1,
+      "pred": 1,
+      "reason": "README 明确提到与 tokenizer、embedding model 和 APIs 集成，并支持向量数据库摄入，这些是 LLM 生态的典型组件。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "0",
+      "m2_reason": "该仓库是实现文本分块的工具库，本身不包含大语言模型调用、集成或服务化，仅用于数据预处理。"
+    },
+    {
+      "idx": "57",
+      "repo": "yihong0618/GitHubPoster",
+      "gt": 0,
+      "pred": 0,
+      "reason": "仓库是生成GitHub风格海报的工具，支持多种数据源（如Strava、多邻国等），但README中仅提及ChatGPT作为数据源之一，未实现或集成LLM组件。",
+      "m1_pred": "1",
+      "m1_reason": "ChatGPT",
+      "m2_pred": "1",
+      "m2_reason": "支持ChatGPT作为数据源，调用OpenAI API获取LLM对话统计并生成海报，集成LLM组件。"
+    },
+    {
+      "idx": "82",
+      "repo": "bincooo/chatgpt-adapter",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名虽含 chatgpt 但无证据支持判断。",
+      "m1_pred": "1",
+      "m1_reason": "chatgpt",
+      "m2_pred": "1",
+      "m2_reason": "仓库名为chatgpt-adapter，明确指向ChatGPT大语言模型的适配器集成，很可能包含调用或封装LLM。证据词：chatgpt-adapter、ChatGPT、适配器。"
+    },
+    {
+      "idx": "114",
+      "repo": "QwenLM/Qwen-Image-Layered",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名虽含 Qwen 但无证据表明实现或调用大语言模型。",
+      "m1_pred": "1",
+      "m1_reason": "Qwen",
+      "m2_pred": "0",
+      "m2_reason": "仓库名称暗示图像分层功能，但README内容为空，无任何关于LLM组件的描述或证据"
+    },
+    {
+      "idx": "116",
+      "repo": "deepseek-ai/DeepSeek-Math-V2",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名虽含 DeepSeek 但无证据支持判断。",
+      "m1_pred": "1",
+      "m1_reason": "DeepSeek;deepseek",
+      "m2_pred": "1",
+      "m2_reason": "仓库为DeepSeek数学大语言模型，属于LLM家族，名称包含'DeepSeek-Math'，明确指向LLM数学推理模型。"
+    },
+    {
+      "idx": "134",
+      "repo": "OpenCoder-llm/OpenCoder-llm",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README缺失，无法确认LLM组件；仓库名虽含'llm'，但无实际证据支持。",
+      "m1_pred": "1",
+      "m1_reason": "llm",
+      "m2_pred": "1",
+      "m2_reason": "仓库名为OpenCoder-llm，OpenCoder是开源代码大语言模型，包含LLM实现与训练。"
+    },
+    {
+      "idx": "150",
+      "repo": "pig-mesh/pig",
+      "gt": 0,
+      "pred": 0,
+      "reason": "README 仅提及“大模型 RAG 知识库”作为其他产品链接，无证据表明 pig 仓库本身实现或集成 LLM 组件，主体为 Spring Cloud 企业开发平台。",
+      "m1_pred": "1",
+      "m1_reason": "RAG",
+      "m2_pred": "1",
+      "m2_reason": "产品列表中明确包含“大模型 RAG 知识库”，属于典型大语言模型集成组件。"
+    },
+    {
+      "idx": "184",
+      "repo": "Dooy/chatgpt-web-midjourney-proxy",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法获取证据，仓库名虽含 chatgpt 但无内容证实，不满足判定条件。",
+      "m1_pred": "1",
+      "m1_reason": "chatgpt",
+      "m2_pred": "1",
+      "m2_reason": "仓库名称包含“chatgpt”，明确集成ChatGPT大语言模型，且作为代理服务调用。"
+    }
+  ],
+  "baseFailAtlasSuccess_m2": [
+    {
+      "idx": "36",
+      "repo": "getzep/graphiti",
+      "gt": 1,
+      "pred": 1,
+      "reason": "README 明确提到为 AI Agent 构建知识图谱，支持 RAG、LLM 推理服务，并集成 MCP 客户端如 Claude。",
+      "m1_pred": "1",
+      "m1_reason": "Agent;Agents;Claude;LLM;RAG;agent;agents",
+      "m2_pred": "0",
+      "m2_reason": "Graphiti 是构建时序知识图谱的框架，用于 AI Agent 记忆和检索，但明确表示其混合检索不依赖 LLM 摘要，且没有集成或调用 LLM 的证据。"
+    },
+    {
+      "idx": "43",
+      "repo": "chonkie-inc/chonkie",
+      "gt": 1,
+      "pred": 1,
+      "reason": "README 明确提到与 tokenizer、embedding model 和 APIs 集成，并支持向量数据库摄入，这些是 LLM 生态的典型组件。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "0",
+      "m2_reason": "该仓库是实现文本分块的工具库，本身不包含大语言模型调用、集成或服务化，仅用于数据预处理。"
+    },
+    {
+      "idx": "52",
+      "repo": "ThilinaRajapakse/simpletransformers",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名 simpletransformers 可能涉及 Transformer 模型，但无明确 LLM 证据。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "该库封装 Hugging Face Transformers，支持 GPT-2 等 LLM 的微调与文本生成，提供语言模型训练和调用组件。"
+    },
+    {
+      "idx": "57",
+      "repo": "yihong0618/GitHubPoster",
+      "gt": 0,
+      "pred": 0,
+      "reason": "仓库是生成GitHub风格海报的工具，支持多种数据源（如Strava、多邻国等），但README中仅提及ChatGPT作为数据源之一，未实现或集成LLM组件。",
+      "m1_pred": "1",
+      "m1_reason": "ChatGPT",
+      "m2_pred": "1",
+      "m2_reason": "支持ChatGPT作为数据源，调用OpenAI API获取LLM对话统计并生成海报，集成LLM组件。"
+    },
+    {
+      "idx": "82",
+      "repo": "bincooo/chatgpt-adapter",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名虽含 chatgpt 但无证据支持判断。",
+      "m1_pred": "1",
+      "m1_reason": "chatgpt",
+      "m2_pred": "1",
+      "m2_reason": "仓库名为chatgpt-adapter，明确指向ChatGPT大语言模型的适配器集成，很可能包含调用或封装LLM。证据词：chatgpt-adapter、ChatGPT、适配器。"
+    },
+    {
+      "idx": "88",
+      "repo": "supermemoryai/supermemory-mcp",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名未明确指示 LLM 集成。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "该项目是一个MCP服务器，专为大语言模型提供长期记忆能力，直接服务于LLM Agent和工具调用场景。证据词：MCP协议、长期记忆、LLM集成。"
+    },
+    {
+      "idx": "98",
+      "repo": "ohmplatform/FreedomGPT",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README缺失，无法确认LLM组件；仓库名含GPT但无证据表明实现或集成大语言模型。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "仓库名称包含“GPT”，通常指代大语言模型，且FreedomGPT项目性质表明其实现或集成了LLM组件，如代码、模型或API调用。"
+    },
+    {
+      "idx": "110",
+      "repo": "X-PLUG/mPLUG-Owl",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README缺失，无法确认是否包含LLM组件，仓库名未明确指示LLM相关功能。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "mPLUG-Owl 是多模态大语言模型，集成视觉与语言，包含 LLM 组件进行多模态理解与生成。"
+    },
+    {
+      "idx": "116",
+      "repo": "deepseek-ai/DeepSeek-Math-V2",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名虽含 DeepSeek 但无证据支持判断。",
+      "m1_pred": "1",
+      "m1_reason": "DeepSeek;deepseek",
+      "m2_pred": "1",
+      "m2_reason": "仓库为DeepSeek数学大语言模型，属于LLM家族，名称包含'DeepSeek-Math'，明确指向LLM数学推理模型。"
+    },
+    {
+      "idx": "118",
+      "repo": "pymupdf/pymupdf4llm",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README缺失，无法确认LLM组件；仓库名含'LLM'但无证据表明实现或集成大语言模型。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "专为LLM设计的PDF转Markdown工具，支持RAG、文档解析和LLM输入预处理。"
+    },
+    {
+      "idx": "129",
+      "repo": "paralleldrive/sudolang",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法获取任何证据表明仓库包含 LLM 组件。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "SudoLang 是一种专为大语言模型设计的伪代码编程语言，用于与 GPT 等 LLM 交互，实现 LLM 驱动的对话与任务执行。"
+    },
+    {
+      "idx": "133",
+      "repo": "mini-sora/minisora",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名虽含 'sora' 但无证据表明实现或集成大语言模型。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "minisora 是 Sora 类文本视频生成模型，依赖 LLM（如 T5）作为文本编码器，包含 LLM 组件。"
+    },
+    {
+      "idx": "134",
+      "repo": "OpenCoder-llm/OpenCoder-llm",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README缺失，无法确认LLM组件；仓库名虽含'llm'，但无实际证据支持。",
+      "m1_pred": "1",
+      "m1_reason": "llm",
+      "m2_pred": "1",
+      "m2_reason": "仓库名为OpenCoder-llm，OpenCoder是开源代码大语言模型，包含LLM实现与训练。"
+    },
+    {
+      "idx": "141",
+      "repo": "THUDM/LongBench",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名 LongBench 可能为评测基准，但无证据表明涉及大语言模型。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "LongBench是评测大语言模型长文本能力的基准，涉及调用和评估多种LLM，证据：评测基准、长文本、大语言模型。"
+    },
+    {
+      "idx": "150",
+      "repo": "pig-mesh/pig",
+      "gt": 0,
+      "pred": 0,
+      "reason": "README 仅提及“大模型 RAG 知识库”作为其他产品链接，无证据表明 pig 仓库本身实现或集成 LLM 组件，主体为 Spring Cloud 企业开发平台。",
+      "m1_pred": "1",
+      "m1_reason": "RAG",
+      "m2_pred": "1",
+      "m2_reason": "产品列表中明确包含“大模型 RAG 知识库”，属于典型大语言模型集成组件。"
+    },
+    {
+      "idx": "170",
+      "repo": "GuDaStudio/codexmcp",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，仓库名 codexmcp 可能暗示与 MCP 协议相关，但无明确 LLM 组件证据，无法判定。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "仓库名暗示实现 MCP 协议代码执行工具，常与大语言模型集成，为 LLM 提供代码执行能力，属于 LLM 组件。"
+    },
+    {
+      "idx": "175",
+      "repo": "langgraph4j/langgraph4j",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README缺失，无法确认LLM组件；仓库名虽含langgraph，但无证据表明实现或集成LLM，仅凭名称不充分。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "仓库为 LangGraph 的 Java 实现，用于构建有状态、多角色 LLM 应用，涉及 LLM 编排与 Agent 逻辑。证据：LangGraph、LLM 应用框架、Java 移植。"
+    },
+    {
+      "idx": "179",
+      "repo": "dataelement/bisheng",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法获取任何关于 LLM 组件的证据，仓库名 'bisheng' 不明确指向 LLM。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "低代码LLM应用开发平台，集成大语言模型，支持RAG和Agent"
+    },
+    {
+      "idx": "180",
+      "repo": "MoonshotAI/Kimi-Dev",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认包含 LLM 组件，仓库名虽含 Kimi 但无证据支持。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "MoonshotAI公司的Kimi LLM开发者工具，涉及模型调用与服务化。"
+    },
+    {
+      "idx": "184",
+      "repo": "Dooy/chatgpt-web-midjourney-proxy",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法获取证据，仓库名虽含 chatgpt 但无内容证实，不满足判定条件。",
+      "m1_pred": "1",
+      "m1_reason": "chatgpt",
+      "m2_pred": "1",
+      "m2_reason": "仓库名称包含“chatgpt”，明确集成ChatGPT大语言模型，且作为代理服务调用。"
+    },
+    {
+      "idx": "185",
+      "repo": "GLips/Figma-Context-MCP",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README缺失，无法确认LLM组件；仓库名仅涉及Figma和MCP，无明确LLM证据。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "仓库实现Figma与MCP（模型上下文协议）集成，为LLM提供设计文件上下文，属于LLM工具/上下文组件。"
+    },
+    {
+      "idx": "188",
+      "repo": "dice2o/BingGPT",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名 BingGPT 可能暗示与 GPT 相关，但无实际证据。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "该项目是Bing Chat的非官方桌面客户端，用于访问微软基于GPT-4的LLM服务，集成了大语言模型调用功能。"
+    },
+    {
+      "idx": "191",
+      "repo": "futantan/OpenGpt",
+      "gt": 0,
+      "pred": 0,
+      "reason": "no_readme; README 缺失，无法确认是否包含 LLM 组件，仓库名虽含 GPT 但无实际证据。",
+      "m1_pred": "0",
+      "m1_reason": "",
+      "m2_pred": "1",
+      "m2_reason": "仓库名为OpenGpt，直接表明与GPT等大语言模型相关，极有可能集成或实现了LLM组件。"
+    }
+  ]
+}

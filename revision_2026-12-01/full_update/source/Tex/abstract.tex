@@ -1,0 +1,7 @@
+\textbf{Background.} A README can mention an LLM, its provider, or a short string embedded in an ordinary word. These signals have different implications for measuring LLM integration in open-source software.
+
+\noindent\textbf{Method.} We applied the static stages of \sysname to a December 2026 snapshot of \ScreenTotal{} popular public repositories in three GitHub language searches. We compared README screens, checked package declarations and imports, and traced the corresponding paths through repository history. We scored the released rules on refreshed benchmark commits and separately recalculated the archived model results against the fixed reference.
+
+\noindent\textbf{Results.} Requiring boundaries on three short terms reduced the README screen from \ScreenReadmeHits{} to \BoundTotal{} repositories. Named declarations or imports appeared in \ImplAny{} of \ScreenExtended{} candidates. Of those \ImplAny{}, 1,096 already had a marker in the same paths on 31 May 2026. OpenAI indicators appeared in 486 repositories across all sampled artifact types and in 190 when restricted to manifests and source. On 197 accessible benchmark repositories, the December rule run achieved 98.0\% recall and 38.9\% precision against the fixed binary labels.
+
+\noindent\textbf{Conclusions.} Estimates depend strongly on the vocabulary, artifact type and sampling depth. Versioned file evidence makes those choices visible and permits longitudinal comparison within an explicitly defined cohort.

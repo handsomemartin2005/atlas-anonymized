@@ -1,0 +1,36 @@
+\begin{table*}[t]
+\centering
+\caption{Results of LLM component load-mode identification and supplier recognition.}
+\label{tab:rq1_load_supplier}
+
+\begin{tabular}{l ccccc ccccc}
+\toprule[1.5pt]
+
+& \multicolumn{5}{c}{Load-Mode Identification}
+& \multicolumn{5}{c}{LLM Supplier Recognition} \\
+
+\cmidrule(lr){2-6}
+\cmidrule(lr){7-11}
+
+Method 
+& \#Dt & \#Cf & P & R & F1
+& \#Dt & \#Cf & P & R & F1 \\
+
+\midrule[1.5pt]
+
+\tool{RuleRegEx} 
+& 45 & 37 & 82.22 & 35.24 & 49.33
+& 62 & 51 & 82.26 & 47.66 & 60.36 \\
+
+\tool{VanillaLLM} 
+& 73 & 61 & 83.56 & 58.10 & 68.54
+& 86 & 46 & 53.49 & 42.99 & 47.67 \\
+
+\sysname 
+& 88 & 82 & \underline{93.18} & \underline{78.10} & \underline{84.97}
+& 77 & 66 & \underline{85.71} & \underline{61.68} & \underline{71.74} \\
+
+\bottomrule[1.5pt]
+\end{tabular}
+
+\end{table*}

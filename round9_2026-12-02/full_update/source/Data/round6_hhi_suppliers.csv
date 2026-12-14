@@ -1,0 +1,297 @@
+population,date,supplier,pairs
+all December cohort,2022-03-31,openai,2
+all December cohort,2022-06-30,openai,3
+all December cohort,2022-09-30,openai,4
+all December cohort,2022-12-31,openai,7
+all December cohort,2023-03-31,openai,18
+all December cohort,2023-06-30,google_gemini,1
+all December cohort,2023-06-30,openai,30
+all December cohort,2023-09-30,google_gemini,1
+all December cohort,2023-09-30,openai,35
+all December cohort,2023-12-31,amazon_bedrock,2
+all December cohort,2023-12-31,anthropic,1
+all December cohort,2023-12-31,google_gemini,1
+all December cohort,2023-12-31,openai,43
+all December cohort,2024-03-31,amazon_bedrock,4
+all December cohort,2024-03-31,anthropic,2
+all December cohort,2024-03-31,google_gemini,3
+all December cohort,2024-03-31,openai,47
+all December cohort,2024-06-30,amazon_bedrock,6
+all December cohort,2024-06-30,anthropic,3
+all December cohort,2024-06-30,google_gemini,4
+all December cohort,2024-06-30,mistral,1
+all December cohort,2024-06-30,openai,56
+all December cohort,2024-09-30,amazon_bedrock,6
+all December cohort,2024-09-30,anthropic,5
+all December cohort,2024-09-30,google_gemini,9
+all December cohort,2024-09-30,mistral,1
+all December cohort,2024-09-30,openai,65
+all December cohort,2024-12-31,amazon_bedrock,8
+all December cohort,2024-12-31,anthropic,9
+all December cohort,2024-12-31,google_gemini,10
+all December cohort,2024-12-31,mistral,1
+all December cohort,2024-12-31,openai,75
+all December cohort,2025-03-31,amazon_bedrock,15
+all December cohort,2025-03-31,anthropic,14
+all December cohort,2025-03-31,deepseek,2
+all December cohort,2025-03-31,google_gemini,14
+all December cohort,2025-03-31,mistral,1
+all December cohort,2025-03-31,openai,85
+all December cohort,2025-06-30,amazon_bedrock,22
+all December cohort,2025-06-30,anthropic,16
+all December cohort,2025-06-30,deepseek,4
+all December cohort,2025-06-30,google_gemini,14
+all December cohort,2025-06-30,mistral,2
+all December cohort,2025-06-30,openai,91
+all December cohort,2025-09-30,amazon_bedrock,25
+all December cohort,2025-09-30,anthropic,16
+all December cohort,2025-09-30,deepseek,3
+all December cohort,2025-09-30,google_gemini,16
+all December cohort,2025-09-30,mistral,1
+all December cohort,2025-09-30,openai,98
+all December cohort,2025-12-31,amazon_bedrock,27
+all December cohort,2025-12-31,anthropic,16
+all December cohort,2025-12-31,deepseek,4
+all December cohort,2025-12-31,google_gemini,19
+all December cohort,2025-12-31,mistral,1
+all December cohort,2025-12-31,openai,106
+all December cohort,2026-03-31,amazon_bedrock,37
+all December cohort,2026-03-31,anthropic,17
+all December cohort,2026-03-31,deepseek,4
+all December cohort,2026-03-31,google_gemini,22
+all December cohort,2026-03-31,mistral,1
+all December cohort,2026-03-31,openai,110
+all December cohort,2026-03-31,perplexity,1
+all December cohort,2026-05-31,amazon_bedrock,44
+all December cohort,2026-05-31,anthropic,21
+all December cohort,2026-05-31,deepseek,5
+all December cohort,2026-05-31,google_gemini,25
+all December cohort,2026-05-31,mistral,1
+all December cohort,2026-05-31,openai,116
+all December cohort,2026-05-31,perplexity,1
+all December cohort,2026-06-30,amazon_bedrock,48
+all December cohort,2026-06-30,anthropic,23
+all December cohort,2026-06-30,deepseek,4
+all December cohort,2026-06-30,google_gemini,27
+all December cohort,2026-06-30,mistral,1
+all December cohort,2026-06-30,openai,118
+all December cohort,2026-06-30,perplexity,1
+all December cohort,2026-09-30,amazon_bedrock,52
+all December cohort,2026-09-30,anthropic,23
+all December cohort,2026-09-30,deepseek,5
+all December cohort,2026-09-30,google_gemini,26
+all December cohort,2026-09-30,mistral,2
+all December cohort,2026-09-30,openai,123
+all December cohort,2026-09-30,perplexity,1
+all December cohort,2026-12-01,amazon_bedrock,55
+all December cohort,2026-12-01,anthropic,24
+all December cohort,2026-12-01,deepseek,5
+all December cohort,2026-12-01,google_gemini,28
+all December cohort,2026-12-01,mistral,2
+all December cohort,2026-12-01,openai,124
+all December cohort,2026-12-01,perplexity,1
+reachable at year-end endpoints,2023-12-31,amazon_bedrock,2
+reachable at year-end endpoints,2023-12-31,anthropic,1
+reachable at year-end endpoints,2023-12-31,google_gemini,1
+reachable at year-end endpoints,2023-12-31,openai,43
+reachable at year-end endpoints,2024-03-31,amazon_bedrock,4
+reachable at year-end endpoints,2024-03-31,anthropic,1
+reachable at year-end endpoints,2024-03-31,google_gemini,1
+reachable at year-end endpoints,2024-03-31,openai,44
+reachable at year-end endpoints,2024-06-30,amazon_bedrock,5
+reachable at year-end endpoints,2024-06-30,anthropic,1
+reachable at year-end endpoints,2024-06-30,google_gemini,1
+reachable at year-end endpoints,2024-06-30,mistral,1
+reachable at year-end endpoints,2024-06-30,openai,45
+reachable at year-end endpoints,2024-09-30,amazon_bedrock,5
+reachable at year-end endpoints,2024-09-30,anthropic,2
+reachable at year-end endpoints,2024-09-30,google_gemini,1
+reachable at year-end endpoints,2024-09-30,mistral,1
+reachable at year-end endpoints,2024-09-30,openai,47
+reachable at year-end endpoints,2024-12-31,amazon_bedrock,5
+reachable at year-end endpoints,2024-12-31,anthropic,2
+reachable at year-end endpoints,2024-12-31,google_gemini,1
+reachable at year-end endpoints,2024-12-31,mistral,1
+reachable at year-end endpoints,2024-12-31,openai,49
+reachable at year-end endpoints,2025-03-31,amazon_bedrock,8
+reachable at year-end endpoints,2025-03-31,anthropic,3
+reachable at year-end endpoints,2025-03-31,google_gemini,2
+reachable at year-end endpoints,2025-03-31,mistral,1
+reachable at year-end endpoints,2025-03-31,openai,50
+reachable at year-end endpoints,2025-06-30,amazon_bedrock,9
+reachable at year-end endpoints,2025-06-30,anthropic,3
+reachable at year-end endpoints,2025-06-30,google_gemini,2
+reachable at year-end endpoints,2025-06-30,mistral,1
+reachable at year-end endpoints,2025-06-30,openai,51
+reachable at year-end endpoints,2025-09-30,amazon_bedrock,8
+reachable at year-end endpoints,2025-09-30,anthropic,3
+reachable at year-end endpoints,2025-09-30,google_gemini,3
+reachable at year-end endpoints,2025-09-30,mistral,1
+reachable at year-end endpoints,2025-09-30,openai,53
+reachable at year-end endpoints,2025-12-31,amazon_bedrock,9
+reachable at year-end endpoints,2025-12-31,anthropic,3
+reachable at year-end endpoints,2025-12-31,google_gemini,4
+reachable at year-end endpoints,2025-12-31,mistral,1
+reachable at year-end endpoints,2025-12-31,openai,53
+reachable at year-end endpoints,2026-03-31,amazon_bedrock,11
+reachable at year-end endpoints,2026-03-31,anthropic,3
+reachable at year-end endpoints,2026-03-31,google_gemini,4
+reachable at year-end endpoints,2026-03-31,mistral,1
+reachable at year-end endpoints,2026-03-31,openai,53
+reachable at year-end endpoints,2026-06-30,amazon_bedrock,12
+reachable at year-end endpoints,2026-06-30,anthropic,4
+reachable at year-end endpoints,2026-06-30,google_gemini,4
+reachable at year-end endpoints,2026-06-30,mistral,1
+reachable at year-end endpoints,2026-06-30,openai,54
+reachable at year-end endpoints,2026-09-30,amazon_bedrock,11
+reachable at year-end endpoints,2026-09-30,anthropic,4
+reachable at year-end endpoints,2026-09-30,google_gemini,4
+reachable at year-end endpoints,2026-09-30,mistral,1
+reachable at year-end endpoints,2026-09-30,openai,55
+reachable at year-end endpoints,2026-12-01,amazon_bedrock,14
+reachable at year-end endpoints,2026-12-01,anthropic,4
+reachable at year-end endpoints,2026-12-01,google_gemini,4
+reachable at year-end endpoints,2026-12-01,mistral,1
+reachable at year-end endpoints,2026-12-01,openai,55
+supplier-positive at year-end endpoints,2023-12-31,amazon_bedrock,2
+supplier-positive at year-end endpoints,2023-12-31,anthropic,1
+supplier-positive at year-end endpoints,2023-12-31,google_gemini,1
+supplier-positive at year-end endpoints,2023-12-31,openai,41
+supplier-positive at year-end endpoints,2024-03-31,amazon_bedrock,2
+supplier-positive at year-end endpoints,2024-03-31,anthropic,1
+supplier-positive at year-end endpoints,2024-03-31,google_gemini,1
+supplier-positive at year-end endpoints,2024-03-31,openai,41
+supplier-positive at year-end endpoints,2024-06-30,amazon_bedrock,2
+supplier-positive at year-end endpoints,2024-06-30,anthropic,1
+supplier-positive at year-end endpoints,2024-06-30,google_gemini,1
+supplier-positive at year-end endpoints,2024-06-30,mistral,1
+supplier-positive at year-end endpoints,2024-06-30,openai,41
+supplier-positive at year-end endpoints,2024-09-30,amazon_bedrock,2
+supplier-positive at year-end endpoints,2024-09-30,anthropic,1
+supplier-positive at year-end endpoints,2024-09-30,google_gemini,1
+supplier-positive at year-end endpoints,2024-09-30,mistral,1
+supplier-positive at year-end endpoints,2024-09-30,openai,41
+supplier-positive at year-end endpoints,2024-12-31,amazon_bedrock,2
+supplier-positive at year-end endpoints,2024-12-31,anthropic,1
+supplier-positive at year-end endpoints,2024-12-31,google_gemini,1
+supplier-positive at year-end endpoints,2024-12-31,mistral,1
+supplier-positive at year-end endpoints,2024-12-31,openai,41
+supplier-positive at year-end endpoints,2025-03-31,amazon_bedrock,2
+supplier-positive at year-end endpoints,2025-03-31,anthropic,1
+supplier-positive at year-end endpoints,2025-03-31,google_gemini,2
+supplier-positive at year-end endpoints,2025-03-31,mistral,1
+supplier-positive at year-end endpoints,2025-03-31,openai,41
+supplier-positive at year-end endpoints,2025-06-30,amazon_bedrock,2
+supplier-positive at year-end endpoints,2025-06-30,anthropic,1
+supplier-positive at year-end endpoints,2025-06-30,google_gemini,2
+supplier-positive at year-end endpoints,2025-06-30,mistral,1
+supplier-positive at year-end endpoints,2025-06-30,openai,41
+supplier-positive at year-end endpoints,2025-09-30,amazon_bedrock,2
+supplier-positive at year-end endpoints,2025-09-30,anthropic,1
+supplier-positive at year-end endpoints,2025-09-30,google_gemini,2
+supplier-positive at year-end endpoints,2025-09-30,mistral,1
+supplier-positive at year-end endpoints,2025-09-30,openai,41
+supplier-positive at year-end endpoints,2025-12-31,amazon_bedrock,2
+supplier-positive at year-end endpoints,2025-12-31,anthropic,1
+supplier-positive at year-end endpoints,2025-12-31,google_gemini,2
+supplier-positive at year-end endpoints,2025-12-31,mistral,1
+supplier-positive at year-end endpoints,2025-12-31,openai,41
+supplier-positive at year-end endpoints,2026-03-31,amazon_bedrock,2
+supplier-positive at year-end endpoints,2026-03-31,anthropic,1
+supplier-positive at year-end endpoints,2026-03-31,google_gemini,2
+supplier-positive at year-end endpoints,2026-03-31,mistral,1
+supplier-positive at year-end endpoints,2026-03-31,openai,41
+supplier-positive at year-end endpoints,2026-06-30,amazon_bedrock,2
+supplier-positive at year-end endpoints,2026-06-30,anthropic,1
+supplier-positive at year-end endpoints,2026-06-30,google_gemini,2
+supplier-positive at year-end endpoints,2026-06-30,mistral,1
+supplier-positive at year-end endpoints,2026-06-30,openai,41
+supplier-positive at year-end endpoints,2026-09-30,amazon_bedrock,2
+supplier-positive at year-end endpoints,2026-09-30,anthropic,1
+supplier-positive at year-end endpoints,2026-09-30,google_gemini,2
+supplier-positive at year-end endpoints,2026-09-30,mistral,1
+supplier-positive at year-end endpoints,2026-09-30,openai,41
+supplier-positive at year-end endpoints,2026-12-01,amazon_bedrock,2
+supplier-positive at year-end endpoints,2026-12-01,anthropic,1
+supplier-positive at year-end endpoints,2026-12-01,google_gemini,2
+supplier-positive at year-end endpoints,2026-12-01,mistral,1
+supplier-positive at year-end endpoints,2026-12-01,openai,41
+reachable at every 2023-26 quarter,2023-03-31,openai,18
+reachable at every 2023-26 quarter,2023-06-30,google_gemini,1
+reachable at every 2023-26 quarter,2023-06-30,openai,21
+reachable at every 2023-26 quarter,2023-09-30,google_gemini,1
+reachable at every 2023-26 quarter,2023-09-30,openai,21
+reachable at every 2023-26 quarter,2023-12-31,google_gemini,1
+reachable at every 2023-26 quarter,2023-12-31,openai,22
+reachable at every 2023-26 quarter,2024-03-31,google_gemini,1
+reachable at every 2023-26 quarter,2024-03-31,openai,22
+reachable at every 2023-26 quarter,2024-06-30,google_gemini,1
+reachable at every 2023-26 quarter,2024-06-30,openai,23
+reachable at every 2023-26 quarter,2024-09-30,google_gemini,1
+reachable at every 2023-26 quarter,2024-09-30,openai,23
+reachable at every 2023-26 quarter,2024-12-31,google_gemini,1
+reachable at every 2023-26 quarter,2024-12-31,openai,24
+reachable at every 2023-26 quarter,2025-03-31,google_gemini,1
+reachable at every 2023-26 quarter,2025-03-31,openai,24
+reachable at every 2023-26 quarter,2025-06-30,google_gemini,1
+reachable at every 2023-26 quarter,2025-06-30,openai,24
+reachable at every 2023-26 quarter,2025-09-30,google_gemini,1
+reachable at every 2023-26 quarter,2025-09-30,openai,24
+reachable at every 2023-26 quarter,2025-12-31,google_gemini,1
+reachable at every 2023-26 quarter,2025-12-31,openai,24
+reachable at every 2023-26 quarter,2026-03-31,amazon_bedrock,1
+reachable at every 2023-26 quarter,2026-03-31,google_gemini,1
+reachable at every 2023-26 quarter,2026-03-31,openai,24
+reachable at every 2023-26 quarter,2026-06-30,amazon_bedrock,1
+reachable at every 2023-26 quarter,2026-06-30,google_gemini,1
+reachable at every 2023-26 quarter,2026-06-30,openai,25
+reachable at every 2023-26 quarter,2026-09-30,amazon_bedrock,1
+reachable at every 2023-26 quarter,2026-09-30,google_gemini,1
+reachable at every 2023-26 quarter,2026-09-30,openai,26
+reachable at every 2023-26 quarter,2026-12-01,amazon_bedrock,2
+reachable at every 2023-26 quarter,2026-12-01,google_gemini,1
+reachable at every 2023-26 quarter,2026-12-01,openai,26
+supplier-positive at every 2023-26 quarter,2023-03-31,openai,18
+supplier-positive at every 2023-26 quarter,2023-06-30,openai,18
+supplier-positive at every 2023-26 quarter,2023-09-30,openai,18
+supplier-positive at every 2023-26 quarter,2023-12-31,openai,18
+supplier-positive at every 2023-26 quarter,2024-03-31,openai,18
+supplier-positive at every 2023-26 quarter,2024-06-30,openai,18
+supplier-positive at every 2023-26 quarter,2024-09-30,openai,18
+supplier-positive at every 2023-26 quarter,2024-12-31,openai,18
+supplier-positive at every 2023-26 quarter,2025-03-31,openai,18
+supplier-positive at every 2023-26 quarter,2025-06-30,openai,18
+supplier-positive at every 2023-26 quarter,2025-09-30,openai,18
+supplier-positive at every 2023-26 quarter,2025-12-31,openai,18
+supplier-positive at every 2023-26 quarter,2026-03-31,openai,18
+supplier-positive at every 2023-26 quarter,2026-06-30,openai,18
+supplier-positive at every 2023-26 quarter,2026-09-30,openai,18
+supplier-positive at every 2023-26 quarter,2026-12-01,openai,18
+reachable at short May-Dec endpoints,2026-05-31,amazon_bedrock,44
+reachable at short May-Dec endpoints,2026-05-31,anthropic,21
+reachable at short May-Dec endpoints,2026-05-31,deepseek,5
+reachable at short May-Dec endpoints,2026-05-31,google_gemini,25
+reachable at short May-Dec endpoints,2026-05-31,mistral,1
+reachable at short May-Dec endpoints,2026-05-31,openai,116
+reachable at short May-Dec endpoints,2026-05-31,perplexity,1
+reachable at short May-Dec endpoints,2026-12-01,amazon_bedrock,51
+reachable at short May-Dec endpoints,2026-12-01,anthropic,24
+reachable at short May-Dec endpoints,2026-12-01,deepseek,5
+reachable at short May-Dec endpoints,2026-12-01,google_gemini,28
+reachable at short May-Dec endpoints,2026-12-01,mistral,2
+reachable at short May-Dec endpoints,2026-12-01,openai,122
+reachable at short May-Dec endpoints,2026-12-01,perplexity,1
+supplier-positive at short May-Dec endpoints,2026-05-31,amazon_bedrock,41
+supplier-positive at short May-Dec endpoints,2026-05-31,anthropic,21
+supplier-positive at short May-Dec endpoints,2026-05-31,deepseek,5
+supplier-positive at short May-Dec endpoints,2026-05-31,google_gemini,24
+supplier-positive at short May-Dec endpoints,2026-05-31,mistral,1
+supplier-positive at short May-Dec endpoints,2026-05-31,openai,116
+supplier-positive at short May-Dec endpoints,2026-05-31,perplexity,1
+supplier-positive at short May-Dec endpoints,2026-12-01,amazon_bedrock,41
+supplier-positive at short May-Dec endpoints,2026-12-01,anthropic,22
+supplier-positive at short May-Dec endpoints,2026-12-01,deepseek,5
+supplier-positive at short May-Dec endpoints,2026-12-01,google_gemini,24
+supplier-positive at short May-Dec endpoints,2026-12-01,mistral,2
+supplier-positive at short May-Dec endpoints,2026-12-01,openai,117
+supplier-positive at short May-Dec endpoints,2026-12-01,perplexity,1

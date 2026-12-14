@@ -1,0 +1,7 @@
+{
+  "archive": "ATLAS_Round4_replication.zip",
+  "sha256": "2059b9dbae031254ab1fdc82aea13d15c8978e15ffb0d1daa2de6689e05e5b81",
+  "entry_point": "python reproduce.py",
+  "exit_code": 0,
+  "equal_rendered_pages": 15
+}

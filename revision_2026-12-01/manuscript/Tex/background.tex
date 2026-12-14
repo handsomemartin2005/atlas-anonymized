@@ -1,0 +1,139 @@
+% \subsection{LLM Component Integration and Emerging Risks}
+
+% LLM-based functionality has been increasingly incorporated into software systems to support capabilities such as natural-language interaction, 
+%     open-ended content generation, semantic interpretation, and code assistance.
+% This integration is enabled by emerging abstractions that expose LLM capabilities as programmable interfaces,
+%     thereby allowing model outputs to directly participate in program execution flows.
+% Recent frameworks~\cite{bouzenia2025repairagent,deng2024pentestgpt} further support prompt-driven workflows,
+%     contextual state management, and external knowledge integration, facilitating the construction of LLM-centric application logic.
+% As these capabilities become increasingly standardized, 
+%     LLM functionality is progressively integrated into modern software systems as reusable software components.
+
+% However,
+%     integrating LLM components into conventional software systems also introduces new operational and security risks. 
+% Unlike traditional software modules with explicit interfaces and deterministic execution semantics, 
+%     LLM behavior is conditioned on prompts, context, and model configurations, making its execution highly dynamic and difficult to reason about under conventional software assumptions~\cite{gao2025challenges,liu2024promptinjection}.
+% Recent incidents have demonstrated such risks in practice. 
+% For example, 
+%     in the recent Nx supply-chain incident~\cite{slngularity}, attackers weaponized AI coding assistants integrated into conventional OSS development environments to automatically search for and exfiltrate SSH keys, \texttt{.env} files, API tokens, and other sensitive credentials, effectively transforming LLM-assisted components into malicious reconnaissance tools. 
+% This incident illustrates how LLM integration can introduce fundamentally new attack surfaces into traditional software ecosystems.
+% As LLM adoption continues to expand, systematically understanding how LLM components are adopted, 
+%     operationalized, and evolve in OSS becomes increasingly important for analyzing their broader ecosystem implications and emerging risks.
+
+
+
+
+% \subsection{Challenges \& Solutions}
+
+\vspace{0.05cm}
+\noindent
+\textbf{Challenge 1: How to identify authentic LLM integration in OSS repositories?}
+Identifying repositories that genuinely integrate LLM capabilities is challenging because LLM functionality rarely appears as explicit standalone components.
+Instead,
+    LLM integration is often implicitly reflected through dispersed repository evidence,
+    while repositories may simultaneously contain substantial AI-related noise unrelated to actual LLM functionality.
+Consequently,
+    keyword matching or dependency inspection frequently produces false positives and misses weak or indirect integration patterns across repository artifacts.
+Existing studies mainly rely on surface-level AI indicators,
+    making them ineffective for resolving implicit and cross-artifact integration semantics in modern OSS repositories.
+
+\textbf{Solution:}
+To address this challenge,
+    \sysname performs multi-artifact evidence aggregation over source code,
+    dependency manifests,
+    configurations,
+    documentation,
+    and deployment artifacts.
+The framework further applies cross-artifact validation and confidence-guided semantic filtering to distinguish authentic LLM integration signals from incidental AI-related references.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Challenge 2: How to recover LLM integration semantics in OSS?}
+Beyond identifying LLM-enabled repositories,
+    understanding how LLM components are used in OSS is substantially more difficult.
+Repository artifacts typically expose low-level implementation details rather than explicit usage semantics,
+    while functional roles,
+    deployment modes,
+    provider dependencies,
+    and execution paths are often only implicitly reflected through fragmented runtime and repository evidence.
+Moreover,
+    repositories may simultaneously support multiple deployment and execution paths,
+    resulting in fragmented and conflicting runtime semantics.
+Existing studies primarily model AI usage through isolated dependencies or API calls,
+    lacking systematic reasoning over deployment realization and component-level usage semantics.
+
+\textbf{Solution:}
+To recover structured usage semantics,
+    \sysname adopts a component-centric analysis framework that jointly reasons over code,
+    runtime,
+    deployment,
+    and repository-level semantic evidence.
+The framework constructs component contexts for taxonomy-guided inference of functional roles,
+    deployment modes,
+    and API suppliers,
+    while conflict reconciliation supports hybrid deployment and multi-provider orchestration scenarios.
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Challenge 1 - Existence: How to identify authentic LLM component integration in OSS repositories?}
+% To systematically analyze the adoption and evolution of LLM components in OSS, 
+%     it is first necessary to identify repositories that genuinely integrate LLM capabilities. 
+% However,
+%     unlike conventional software components with explicit interfaces and dependencies, LLM functionality is often implicitly embedded through APIs, framework abstractions, or lightweight wrappers and dispersed across heterogeneous repository artifacts. 
+% In addition,
+%     superficial AI-related signals, such as example code, and redundant dependencies, introduce substantial noise, making genuine integration difficult to distinguish from incidental AI-related references.
+% Existing studies~\cite{hou2024llmse,khojah2024beyond,liu2024quality} mainly rely on keyword matching
+%     and therefore struggle to handle weak, indirect, and cross-artifact integration patterns in modern OSS.
+
+% \textbf{Solution:}
+% To address this challenge,
+%     \sysname adopts a unified analysis framework over multi-source repository artifacts, jointly modeling heterogeneous evidence from source code, dependencies, configurations, documentation, and repository interactions to identify authentic LLM integration signals. 
+% A unified confidence modeling mechanism is further introduced to suppress noise from superficial AI-related signals, 
+%     while semantic validation improves robustness under weak and indirect integration patterns.
+
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Challenge 2 - Functional Role: How to understand the functional roles of LLM components in OSS?}
+% To further analyze the practical usage and ecosystem roles of LLM components in OSS,
+%     their functional roles must be accurately characterized. 
+% However,
+%     even when LLM integration can be identified, repository artifacts usually expose only low-level interface interactions rather than explicit task semantics. 
+% The actual functionality of LLM components often depends on prompts,
+%     invocation contexts, agent orchestration, and surrounding code semantics, which are fragmented across multiple artifacts and expressed inconsistently across projects~\cite{khojah2024beyond,lin2025soen101,bouzenia2025repairagent,takerngsaksiri2025hula}. 
+% Existing studies~\cite{hou2024llmse,khojah2024beyond,gao2025challenges} mainly focus on model or framework adoption statistics, 
+%     while lacking the ability to systematically recover functional semantics from weakly structured, multi-source repository evidence.
+
+% \textbf{Solution:}
+% To address this challenge, 
+%     \sysname constructs a unified functional taxonomy for LLM capabilities in OSS and maps fragmented repository traces into high-level functional roles. 
+% By jointly considering component contexts, 
+%     invocation patterns, and repository semantics, the framework performs taxonomy-guided functional abstraction to enable consistent characterization of LLM functionality across OSS projects.
+% In addition,
+%     semantic constraints and boundary validation are introduced to improve the consistency and interpretability of function categorization under ambiguous or overlapping scenarios.
+
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Challenge 3 - Operationalization: How to characterize LLM operationalization in OSS?}
+% To characterize how LLM components are operationalized in OSS, 
+%     it is necessary to analyze how they are deployed, invoked, and organized within software systems. 
+% Nevertheless,
+%     the operationalization of LLM components is highly diverse:
+% the same functionality may be realized through local inference, 
+%     cloud APIs, bundled models, configurable backends, or multi-provider orchestration, while a single repository may simultaneously support multiple execution paths. 
+% Such runtime characteristics are typically inferred from source code,
+%     configurations, deployment scripts, and README artifacts, which may provide inconsistent or even conflicting evidence. 
+% Existing studies~\cite{chen2025llmMobile,deng2024pentestgpt,pasquini2025llmmap,zou2025poisonedrag} commonly treat AI components as static dependencies or isolated API calls, 
+%     lacking systematic analysis of runtime realization, deployment hybridity, and multi-provider orchestration.
+
+% \textbf{Solution:}
+% To address this challenge, 
+%     \sysname introduces a unified operationalization analysis framework for the runtime realization of LLM components, systematically modeling deployment patterns such as local inference, cloud APIs, bundled models, and multi-backend orchestration.
+% The framework jointly analyzes runtime-related signals from source code,
+%     configurations, deployment scripts, and repository documentation to recover the practical execution and deployment paths of LLM capabilities in OSS. 
+% In addition,
+%     cross-artifact conflict resolution and mode reconciliation are employed to support consistent characterization of hybrid deployment and multi-provider orchestration scenarios.
+
+

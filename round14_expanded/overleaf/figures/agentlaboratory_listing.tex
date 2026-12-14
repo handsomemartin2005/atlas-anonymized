@@ -1,0 +1,42 @@
+\begin{figure}[htbp]
+\centering
+\begin{minipage}{.96\linewidth}
+\definecolor{routeaccent}{RGB}{139,38,40}
+\setlength{\fboxsep}{6pt}
+\noindent\fcolorbox{black!48}{black!4}{%
+\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\small\sffamily\raggedright
+1.\quad The GPT branch constructs an OpenAI client with its defaults (line 67).\par
+2.\quad The DeepSeek branch sets \textcolor{routeaccent}{\texttt{base\_url}} on the same client class (lines 136--139).\par
+3.\quad Both clients call \textcolor{routeaccent}{\texttt{chat.completions.create}} (lines 69 and 141).
+\end{minipage}}
+\par\medskip
+\refstepcounter{lstlisting}\label{lst:agent_sdk_reuse}
+{\centering\small\textbf{Listing~\thelstlisting}\enspace Two excerpts from AgentLaboratory's \texttt{query\_model}.\par}
+\smallskip\hrule\smallskip
+\lstset{language=Python,basicstyle=\footnotesize\ttfamily,columns=fullflexible,
+  keepspaces=true,showstringspaces=false,upquote=true,frame=none,
+  backgroundcolor={},numbers=left,numberstyle=\scriptsize\color{black!65},
+  numbersep=8pt,xleftmargin=2.2em,xrightmargin=0pt,aboveskip=0pt,belowskip=0pt,
+  keywordstyle=\color{blue!45!black},stringstyle=\color{routeaccent}}
+\begin{lstlisting}[firstnumber=67]
+client = OpenAI()
+if temp is None:
+    completion = client.chat.completions.create(
+        model="gpt-4o-mini-2024-07-18", messages=messages, )
+\end{lstlisting}
+\smallskip
+\begin{lstlisting}[firstnumber=136]
+deepseek_client = OpenAI(
+    api_key=os.getenv('DEEPSEEK_API_KEY'),
+    base_url="https://api.deepseek.com/v1"
+)
+if temp is None:
+    completion = deepseek_client.chat.completions.create(
+        model="deepseek-chat",
+        messages=messages)
+\end{lstlisting}
+\smallskip\hrule\smallskip
+{\footnotesize\href{https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py}{\texttt{inference.py} at commit \texttt{d9017d9}}. Line numbers refer to the original file.}
+\end{minipage}
+\end{figure}

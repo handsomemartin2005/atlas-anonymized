@@ -1,0 +1,38 @@
+﻿URL,full_name,gt_api_ids,pred_api_ids,reason
+https://github.com/Significant-Gravitas/AutoGPT,Significant-Gravitas/AutoGPT,1|2|3,1|2,README 明确列出 OpenAI 与 Anthropic 为支持的大模型提供商，并提供对应环境变量配置说明。
+https://github.com/langflow-ai/langflow,langflow-ai/langflow,1|2|3,1|2|3|4|5|6,README组件列表和环境变量示例中明确列出OpenAI、Anthropic、Google Generative AI、Cohere、Amazon Bedrock、Mistral AI等提供商。
+https://github.com/deepseek-ai/DeepSeek-V3,deepseek-ai/DeepSeek-V3,7,7,仓库README中明确提供DeepSeek官方API调用示例，base_url为api.deepseek.com，使用DeepSeek API密钥，未集成其他第三方厂商。
+https://github.com/browser-use/browser-use,browser-use/browser-use,1|2|3,1|2|3,README明确列出OpenAI、Anthropic、Google Gemini提供商，并需设置对应API密钥环境变量
+https://github.com/binary-husky/gpt_academic,binary-husky/gpt_academic,1|2|3|6|7,1|2|3|4|7,文档明确列出OpenAI、Azure(OpenAI兼容)、Anthropic、Google Gemini、Amazon Bedrock、DeepSeek等API支持，环境变量和配置示例中出现对应厂商名称
+https://github.com/xtekky/gpt4free,xtekky/gpt4free,1|3|7,1|2|3|7|8,README Providers列表包含ChatGPT(OpenAI)、Claude(Anthropic)、Gemini(Google)、Perplexity、DeepSeek
+https://github.com/All-Hands-AI/OpenHands,All-Hands-AI/OpenHands,1|2,1|2|3|4|5|6|7|8,README明确列出LLM提供商包括OpenAI、Anthropic、Google Gemini、Amazon Bedrock、Mistral、Cohere、DeepSeek、Perplexity。
+https://github.com/openinterpreter/open-interpreter,openinterpreter/open-interpreter,1|2|3|5,1|2|3,README明确列出OpenAI、Anthropic、Google三个提供商，并展示对应的API Key配置示例
+https://github.com/FoundationAgents/MetaGPT,FoundationAgents/MetaGPT,1|2|3|4|6|7,1|2|3|7,README明确列出OpenAI、Anthropic、Google(Gemini)和DeepSeek等多API支持
+https://github.com/strnad/CrewAI-Studio,strnad/CrewAI-Studio,1|2,1|2|3|4|5|6|7|8,读README发现支持CrewAI官方适配的所有LLM，包括OpenAI、Anthropic、Gemini、Bedrock等，环境变量示例涵盖各厂密钥。
+https://github.com/Doriandarko/make-it-heavy,Doriandarko/make-it-heavy,1|2|3|4|5|6|7|8,1,项目使用 openai 库，配置需 OPENAI_API_KEY，示例请求指向 OpenAI 接口
+https://github.com/cvs-health/uqlm,cvs-health/uqlm,1,,无法访问目标仓库页面，无法确认任何厂商集成证据
+https://github.com/zstar1003/ragflow-plus,zstar1003/ragflow-plus,1|2|3|4|5|6|7,,页面未提供明确云端大模型厂商列表或环境变量示例
+https://github.com/dmayboroda/minima,dmayboroda/minima,1,1|2|3|5|6|7|8,README明确列出支持OpenAI、Anthropic、Google Gemini、Mistral、Cohere、DeepSeek、Perplexity等厂商，并提供相应环境变量配置示例
+https://github.com/langchain-ai/langmem,langchain-ai/langmem,1|2,1|2,README快速开始使用OpenAI示例，设置OPENAI_API_KEY；同时展示Anthropic集成，环境变量ANTHROPIC_API_KEY
+https://github.com/Artrajz/vits-simple-api,Artrajz/vits-simple-api,有音声api,,该仓库为VITS文本转语音API，页面未提及任何云端大模型API厂商，仅涉及TTS模型推理。
+https://github.com/OpenBMB/AgentCPM-GUI,OpenBMB/AgentCPM-GUI,1,,无法访问仓库页面，未获取到任何明确指明厂商的证据（如环境变量名、示例代码或文档说明）。
+https://github.com/plasma-umass/ChatDBG,plasma-umass/ChatDBG,1,1|2|3,README中明确列出支持OpenAI、Anthropic、Google Gemini并可配置相关环境变量，示例代码包含对应模型调用。
+https://github.com/HITsz-TMG/FilmAgent,HITsz-TMG/FilmAgent,1|7,1,README中示例直接调用OpenAI GPT-4o，环境变量仅提及OPENAI_API_KEY，无其他厂商配置说明。
+https://github.com/WangRongsheng/XrayGLM,WangRongsheng/XrayGLM,1,,该仓库为本地多模态模型，基于 ChatGLM 与 VisualGLM，未提供任何云端大模型 API 厂商的集成说明或环境变量配置。
+https://github.com/microsoft/prompty,microsoft/prompty,1,1|2|3,README 中模型配置 provider 字段明确列出 openai、anthropic、google_gemini 选项
+https://github.com/modelscope/data-juicer,modelscope/data-juicer,1,1|7,"文档示例中提供了OPENAI_API_KEY设置和指向https://api.deepseek.com的配置说明，明确支持OpenAI与DeepSeek API。证据词：OPENAI_API_KEY, DeepSeek API, 示例脚本"
+https://github.com/msoedov/agentic_security,msoedov/agentic_security,1|2|3|6|7,1|2|3|4|5|6|7|8,README中明确列出所有支持的云端大模型提供商，包括OpenAI、Anthropic、Google Gemini、Amazon Bedrock、Mistral、Cohere、DeepSeek、Perplexity
+https://github.com/mcp-use/mcp-use,mcp-use/mcp-use,1|2|3,1|2|3|4|5|6|7|8,README明确列出Supported Providers表格，包含OpenAI、Anthropic、Google Gemini、AWS Bedrock、Mistral、Cohere、DeepSeek、Perplexity等。
+https://github.com/landing-ai/vision-agent,landing-ai/vision-agent,1|2|3|4,1,README 示例代码调用 OpenAI GPT-4V，环境变量 OPENAI_API_KEY 明确出现，仅提及 OpenAI 作为 LMM 后端。
+https://github.com/h2oai/h2ogpt,h2oai/h2ogpt,1|2|3|4|5|6|7,1|2|3|4|5|6|7|8,README中明确列出支持OpenAI、Anthropic、Google PaLM(Gemini)、AWS Bedrock、Mistral、Cohere、DeepSeek、Perplexity等厂商，并提供对应环境变量配置示例。
+https://github.com/getzep/graphiti,getzep/graphiti,1|2,1|2,README明确指出默认使用 OpenAI 模型，并可通过 LiteLLM 配置 Anthropic 等其他提供商，环境变量示例包含 OPENAI_API_KEY。
+https://github.com/farizrahman4u/loopgpt,farizrahman4u/loopgpt,1,1,README 多次提到 OpenAI API 密钥配置，示例代码使用 openai 库，无其他厂商明确说明。
+https://github.com/e2b-dev/open-computer-use,e2b-dev/open-computer-use,1|2|3|5|7,2,README 明确指出使用 Anthropic Claude 实现 computer use，并提供 ANTHROPIC_API_KEY 环境变量示例，未提及其它厂商。
+https://github.com/ddean2009/MoneyPrinterPlus,ddean2009/MoneyPrinterPlus,1|7,1|7,README示例代码引用OPENAI_API_KEY环境变量，配置文档列出deepseek模型选项，issues提及DEEPSEEK_API_KEY。
+https://github.com/deepsense-ai/ragbits,deepsense-ai/ragbits,1|3|6,1|2|3|5|6,README 明确列出支持 LiteLLM，示例与文档中列出 OpenAI、Anthropic、Gemini、Mistral、Cohere 等提供商。
+https://github.com/darrenburns/elia,darrenburns/elia,1|2|3|5,1,README 中提及 ChatGPT，配置需 OPENAI_API_KEY，未发现其它厂商的环境变量或 provider 列表。
+https://github.com/codelion/optillm,codelion/optillm,1|2|3,1|2|3|6|7,README明确列出openai、anthropic、google_gemini、cohere、deepseek为provider，提供了对应环境变量和示例代码
+https://github.com/andrewyng/translation-agent,andrewyng/translation-agent,1,1|2|3,README环境变量要求OPENAI_API_KEY、ANTHROPIC_API_KEY、GEMINI_API_KEY，示例代码直接使用这三家模型。
+https://github.com/qhjqhj00/MemoRAG,qhjqhj00/MemoRAG,1,1|7,README示例明确配置OpenAI与DeepSeek，提供DeepSeek API_BASE及模型名，如'deepseek-chat'，并推荐DeepSeek。
+https://github.com/OpenDCAI/DataFlow,OpenDCAI/DataFlow,1|2|3|4|6,,README中未出现指定厂商的API密钥、provider或示例调用证据，仅描述数据流处理架构。
+https://github.com/microsoft/RD-Agent,microsoft/RD-Agent,1|7,1|7,README中提供 OPENAI_API_KEY 与 DEEPSEEK_API_KEY 环境变量设置说明，且配置示例明确包含 openai 和 deepseek 作为后端提供者。

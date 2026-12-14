@@ -1,0 +1,866 @@
+{
+  "screening": {
+    "eligible": 15299,
+    "README hits": 11655,
+    "candidates": 11727,
+    "excluded": 3572,
+    "with files": 9428,
+    "without files": 2299,
+    "with files no marker": 8170,
+    "marker positive": 1258
+  },
+  "figure_2_language_composition": [
+    {
+      "C++": 2911,
+      "Python": 10089,
+      "Java": 2299
+    },
+    {
+      "C++": 2050,
+      "Python": 8216,
+      "Java": 1461
+    },
+    {
+      "C++": 1132,
+      "Python": 7098,
+      "Java": 1198
+    },
+    {
+      "Python": 1243,
+      "Java": 10,
+      "C++": 5
+    }
+  ],
+  "additional_path_yields": {
+    "no_file": 3,
+    "no_marker": 2,
+    "positive": 4
+  },
+  "figure_4_supplier_counts": {
+    "amazon_bedrock": [
+      58,
+      102
+    ],
+    "anthropic": [
+      52,
+      168
+    ],
+    "cohere": [
+      1,
+      11
+    ],
+    "deepseek": [
+      20,
+      69
+    ],
+    "google_gemini": [
+      60,
+      145
+    ],
+    "mistral": [
+      6,
+      17
+    ],
+    "openai": [
+      190,
+      486
+    ],
+    "perplexity": [
+      2,
+      3
+    ]
+  },
+  "table_8_supplier_strata": [
+    999,
+    182,
+    77
+  ],
+  "call_site_filename_cues": {
+    "unspecified": 49,
+    "test": 1,
+    "demo_or_example": 2,
+    "benchmark": 2
+  },
+  "constructor_options": [
+    {
+      "scope": "All call-chain projects",
+      "measure": "explicit base_url",
+      "repos": "17",
+      "eligible_repos": "28",
+      "sites": "27",
+      "eligible_sites": "54"
+    },
+    {
+      "scope": "All call-chain projects",
+      "measure": "explicit endpoint or azure_endpoint keyword",
+      "repos": "0",
+      "eligible_repos": "28",
+      "sites": "0",
+      "eligible_sites": "54"
+    },
+    {
+      "scope": "All call-chain projects",
+      "measure": "custom transport (http_client or http_options)",
+      "repos": "0",
+      "eligible_repos": "28",
+      "sites": "0",
+      "eligible_sites": "54"
+    },
+    {
+      "scope": "All call-chain projects",
+      "measure": "timeout keyword",
+      "repos": "3",
+      "eligible_repos": "28",
+      "sites": "4",
+      "eligible_sites": "54"
+    },
+    {
+      "scope": "All call-chain projects",
+      "measure": "*args or **kwargs unpacking",
+      "repos": "0",
+      "eligible_repos": "28",
+      "sites": "0",
+      "eligible_sites": "54"
+    },
+    {
+      "scope": "All call-chain projects",
+      "measure": "any positional argument",
+      "repos": "1",
+      "eligible_repos": "28",
+      "sites": "1",
+      "eligible_sites": "54"
+    },
+    {
+      "scope": "All call-chain projects",
+      "measure": "archived broad nonlocal constructor flag",
+      "repos": "17",
+      "eligible_repos": "28",
+      "sites": "27",
+      "eligible_sites": "54"
+    },
+    {
+      "scope": "Service SDK",
+      "measure": "explicit base_url",
+      "repos": "17",
+      "eligible_repos": "23",
+      "sites": "27",
+      "eligible_sites": "46"
+    },
+    {
+      "scope": "Service SDK",
+      "measure": "explicit endpoint or azure_endpoint keyword",
+      "repos": "0",
+      "eligible_repos": "23",
+      "sites": "0",
+      "eligible_sites": "46"
+    },
+    {
+      "scope": "Service SDK",
+      "measure": "custom transport (http_client or http_options)",
+      "repos": "0",
+      "eligible_repos": "23",
+      "sites": "0",
+      "eligible_sites": "46"
+    },
+    {
+      "scope": "Service SDK",
+      "measure": "timeout keyword",
+      "repos": "3",
+      "eligible_repos": "23",
+      "sites": "4",
+      "eligible_sites": "46"
+    },
+    {
+      "scope": "Service SDK",
+      "measure": "*args or **kwargs unpacking",
+      "repos": "0",
+      "eligible_repos": "23",
+      "sites": "0",
+      "eligible_sites": "46"
+    },
+    {
+      "scope": "Service SDK",
+      "measure": "any positional argument",
+      "repos": "0",
+      "eligible_repos": "23",
+      "sites": "0",
+      "eligible_sites": "46"
+    },
+    {
+      "scope": "Service SDK",
+      "measure": "archived broad nonlocal constructor flag",
+      "repos": "17",
+      "eligible_repos": "23",
+      "sites": "27",
+      "eligible_sites": "46"
+    },
+    {
+      "scope": "OpenAI interface",
+      "measure": "explicit base_url",
+      "repos": "17",
+      "eligible_repos": "21",
+      "sites": "27",
+      "eligible_sites": "43"
+    },
+    {
+      "scope": "OpenAI interface",
+      "measure": "explicit endpoint or azure_endpoint keyword",
+      "repos": "0",
+      "eligible_repos": "21",
+      "sites": "0",
+      "eligible_sites": "43"
+    },
+    {
+      "scope": "OpenAI interface",
+      "measure": "custom transport (http_client or http_options)",
+      "repos": "0",
+      "eligible_repos": "21",
+      "sites": "0",
+      "eligible_sites": "43"
+    },
+    {
+      "scope": "OpenAI interface",
+      "measure": "timeout keyword",
+      "repos": "3",
+      "eligible_repos": "21",
+      "sites": "4",
+      "eligible_sites": "43"
+    },
+    {
+      "scope": "OpenAI interface",
+      "measure": "*args or **kwargs unpacking",
+      "repos": "0",
+      "eligible_repos": "21",
+      "sites": "0",
+      "eligible_sites": "43"
+    },
+    {
+      "scope": "OpenAI interface",
+      "measure": "any positional argument",
+      "repos": "0",
+      "eligible_repos": "21",
+      "sites": "0",
+      "eligible_sites": "43"
+    },
+    {
+      "scope": "OpenAI interface",
+      "measure": "archived broad nonlocal constructor flag",
+      "repos": "17",
+      "eligible_repos": "21",
+      "sites": "27",
+      "eligible_sites": "43"
+    }
+  ],
+  "comparable_adjacent_manifest_intervals": 10773,
+  "changes_by_category": {
+    "entry": 303,
+    "contraction": 133,
+    "mixed": 117,
+    "expansion": 551,
+    "empty": 25
+  },
+  "hhi": [
+    {
+      "date": "2026-05-31",
+      "population": "all identifiable",
+      "repos": "165",
+      "pairs": "213",
+      "hhi": "0.36335383191165777"
+    },
+    {
+      "date": "2026-05-31",
+      "population": "identifiable at both dates",
+      "repos": "161",
+      "pairs": "209",
+      "hhi": "0.37043565852430116"
+    },
+    {
+      "date": "2026-12-01",
+      "population": "all identifiable",
+      "repos": "186",
+      "pairs": "239",
+      "hhi": "0.34647502669771185"
+    },
+    {
+      "date": "2026-12-01",
+      "population": "identifiable at both dates",
+      "repos": "161",
+      "pairs": "212",
+      "hhi": "0.36623353506585976"
+    }
+  ],
+  "history_dates": 21,
+  "benchmark_metrics": [
+    {
+      "batch": "December",
+      "task": "binary",
+      "method": "Released rules",
+      "n": "197",
+      "gold": "50",
+      "detected": "126",
+      "tp": "49",
+      "fp": "77",
+      "fn": "1",
+      "exact": "119",
+      "precision": "0.3888888888888889",
+      "recall": "0.98",
+      "f1": "0.5568181818181818"
+    },
+    {
+      "batch": "December",
+      "task": "function",
+      "method": "Released rules",
+      "n": "46",
+      "gold": "155",
+      "detected": "231",
+      "tp": "121",
+      "fp": "110",
+      "fn": "34",
+      "exact": "0",
+      "precision": "0.5238095238095238",
+      "recall": "0.7806451612903226",
+      "f1": "0.6269430051813472"
+    },
+    {
+      "batch": "December",
+      "task": "load",
+      "method": "Released rules",
+      "n": "46",
+      "gold": "105",
+      "detected": "55",
+      "tp": "47",
+      "fp": "8",
+      "fn": "58",
+      "exact": "3",
+      "precision": "0.8545454545454545",
+      "recall": "0.44761904761904764",
+      "f1": "0.5875"
+    },
+    {
+      "batch": "December",
+      "task": "supplier",
+      "method": "Released rules",
+      "n": "36",
+      "gold": "106",
+      "detected": "31",
+      "tp": "29",
+      "fp": "2",
+      "fn": "77",
+      "exact": "4",
+      "precision": "0.9354838709677419",
+      "recall": "0.27358490566037735",
+      "f1": "0.4233576642335766"
+    },
+    {
+      "batch": "Archived",
+      "task": "binary",
+      "method": "llm_binary_method1_regex",
+      "n": "200",
+      "gold": "50",
+      "detected": "59",
+      "tp": "46",
+      "fp": "13",
+      "fn": "4",
+      "exact": "183",
+      "precision": "0.7796610169491526",
+      "recall": "0.92",
+      "f1": "0.8440366972477065"
+    },
+    {
+      "batch": "Archived",
+      "task": "binary",
+      "method": "llm_binary_method2_llm_readme",
+      "n": "200",
+      "gold": "50",
+      "detected": "71",
+      "tp": "44",
+      "fp": "27",
+      "fn": "6",
+      "exact": "167",
+      "precision": "0.6197183098591549",
+      "recall": "0.88",
+      "f1": "0.7272727272727273"
+    },
+    {
+      "batch": "Archived",
+      "task": "binary",
+      "method": "llm_binary_method3_llm_readme",
+      "n": "200",
+      "gold": "50",
+      "detected": "51",
+      "tp": "45",
+      "fp": "6",
+      "fn": "5",
+      "exact": "189",
+      "precision": "0.8823529411764706",
+      "recall": "0.9",
+      "f1": "0.8910891089108911"
+    },
+    {
+      "batch": "Archived",
+      "task": "binary",
+      "method": "llm_binary_method3_llm_readme_deepseek_v4pro_thinking_enabled",
+      "n": "200",
+      "gold": "50",
+      "detected": "60",
+      "tp": "43",
+      "fp": "17",
+      "fn": "7",
+      "exact": "176",
+      "precision": "0.7166666666666667",
+      "recall": "0.86",
+      "f1": "0.7818181818181819"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method1_regex",
+      "n": "46",
+      "gold": "155",
+      "detected": "159",
+      "tp": "94",
+      "fp": "65",
+      "fn": "61",
+      "exact": "7",
+      "precision": "0.5911949685534591",
+      "recall": "0.6064516129032258",
+      "f1": "0.5987261146496815"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method2_llm_url_deepseek_v4_flash_thinking_disabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "56",
+      "tp": "50",
+      "fp": "6",
+      "fn": "105",
+      "exact": "5",
+      "precision": "0.8928571428571429",
+      "recall": "0.3225806451612903",
+      "f1": "0.47393364928909953"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method2_llm_url_deepseek_v4_flash_thinking_enabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "60",
+      "tp": "55",
+      "fp": "5",
+      "fn": "100",
+      "exact": "9",
+      "precision": "0.9166666666666666",
+      "recall": "0.3548387096774194",
+      "f1": "0.5116279069767442"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method2_llm_url_deepseek_v4_pro_thinking_disabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "72",
+      "tp": "63",
+      "fp": "9",
+      "fn": "92",
+      "exact": "6",
+      "precision": "0.875",
+      "recall": "0.4064516129032258",
+      "f1": "0.5550660792951542"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "71",
+      "tp": "61",
+      "fp": "10",
+      "fn": "94",
+      "exact": "8",
+      "precision": "0.8591549295774648",
+      "recall": "0.3935483870967742",
+      "f1": "0.5398230088495575"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method3_llm_readme_prompt_deepseek_v4_flash_thinking_disabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "109",
+      "tp": "92",
+      "fp": "17",
+      "fn": "63",
+      "exact": "11",
+      "precision": "0.8440366972477065",
+      "recall": "0.5935483870967742",
+      "f1": "0.696969696969697"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method3_llm_readme_prompt_deepseek_v4_flash_thinking_enabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "88",
+      "tp": "78",
+      "fp": "10",
+      "fn": "77",
+      "exact": "8",
+      "precision": "0.8863636363636364",
+      "recall": "0.5032258064516129",
+      "f1": "0.6419753086419753"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_disabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "104",
+      "tp": "87",
+      "fp": "17",
+      "fn": "68",
+      "exact": "12",
+      "precision": "0.8365384615384616",
+      "recall": "0.5612903225806452",
+      "f1": "0.6718146718146718"
+    },
+    {
+      "batch": "Archived",
+      "task": "function",
+      "method": "func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled",
+      "n": "46",
+      "gold": "155",
+      "detected": "89",
+      "tp": "78",
+      "fp": "11",
+      "fn": "77",
+      "exact": "13",
+      "precision": "0.8764044943820225",
+      "recall": "0.5032258064516129",
+      "f1": "0.639344262295082"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method1_local_rules",
+      "n": "46",
+      "gold": "105",
+      "detected": "142",
+      "tp": "100",
+      "fp": "42",
+      "fn": "5",
+      "exact": "15",
+      "precision": "0.704225352112676",
+      "recall": "0.9523809523809523",
+      "f1": "0.8097165991902834"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method2_llm_url_deepseek_v4_flash_thinking_disabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "73",
+      "tp": "61",
+      "fp": "12",
+      "fn": "44",
+      "exact": "12",
+      "precision": "0.8356164383561644",
+      "recall": "0.580952380952381",
+      "f1": "0.6853932584269663"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method2_llm_url_deepseek_v4_flash_thinking_enabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "81",
+      "tp": "63",
+      "fp": "18",
+      "fn": "42",
+      "exact": "10",
+      "precision": "0.7777777777777778",
+      "recall": "0.6",
+      "f1": "0.6774193548387096"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method2_llm_url_deepseek_v4_pro_thinking_disabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "52",
+      "tp": "49",
+      "fp": "3",
+      "fn": "56",
+      "exact": "10",
+      "precision": "0.9423076923076923",
+      "recall": "0.4666666666666667",
+      "f1": "0.6242038216560509"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "70",
+      "tp": "66",
+      "fp": "4",
+      "fn": "39",
+      "exact": "18",
+      "precision": "0.9428571428571428",
+      "recall": "0.6285714285714286",
+      "f1": "0.7542857142857143"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method3_llm_local_evidence_deepseek_v4_flash_thinking_disabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "83",
+      "tp": "78",
+      "fp": "5",
+      "fn": "27",
+      "exact": "19",
+      "precision": "0.9397590361445783",
+      "recall": "0.7428571428571429",
+      "f1": "0.8297872340425532"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method3_llm_local_evidence_deepseek_v4_flash_thinking_enabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "88",
+      "tp": "81",
+      "fp": "7",
+      "fn": "24",
+      "exact": "18",
+      "precision": "0.9204545454545454",
+      "recall": "0.7714285714285715",
+      "f1": "0.8393782383419689"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_disabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "87",
+      "tp": "81",
+      "fp": "6",
+      "fn": "24",
+      "exact": "21",
+      "precision": "0.9310344827586207",
+      "recall": "0.7714285714285715",
+      "f1": "0.84375"
+    },
+    {
+      "batch": "Archived",
+      "task": "load",
+      "method": "loadmode_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled",
+      "n": "46",
+      "gold": "105",
+      "detected": "89",
+      "tp": "82",
+      "fp": "7",
+      "fn": "23",
+      "exact": "19",
+      "precision": "0.9213483146067416",
+      "recall": "0.780952380952381",
+      "f1": "0.845360824742268"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method1_local_regex",
+      "n": "36",
+      "gold": "106",
+      "detected": "62",
+      "tp": "53",
+      "fp": "9",
+      "fn": "53",
+      "exact": "8",
+      "precision": "0.8548387096774194",
+      "recall": "0.5",
+      "f1": "0.6309523809523809"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method2_llm_url_deepseek_v4_flash_thinking_disabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "86",
+      "tp": "46",
+      "fp": "40",
+      "fn": "60",
+      "exact": "5",
+      "precision": "0.5348837209302325",
+      "recall": "0.4339622641509434",
+      "f1": "0.4791666666666667"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method2_llm_url_deepseek_v4_flash_thinking_enabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "129",
+      "tp": "72",
+      "fp": "57",
+      "fn": "34",
+      "exact": "4",
+      "precision": "0.5581395348837209",
+      "recall": "0.6792452830188679",
+      "f1": "0.6127659574468085"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method2_llm_url_deepseek_v4_pro_thinking_disabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "97",
+      "tp": "70",
+      "fp": "27",
+      "fn": "36",
+      "exact": "7",
+      "precision": "0.7216494845360825",
+      "recall": "0.660377358490566",
+      "f1": "0.6896551724137931"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "113",
+      "tp": "68",
+      "fp": "45",
+      "fn": "38",
+      "exact": "7",
+      "precision": "0.6017699115044248",
+      "recall": "0.6415094339622641",
+      "f1": "0.6210045662100456"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method3_llm_local_evidence_deepseek_v4_flash_thinking_disabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "74",
+      "tp": "63",
+      "fp": "11",
+      "fn": "43",
+      "exact": "14",
+      "precision": "0.8513513513513513",
+      "recall": "0.5943396226415094",
+      "f1": "0.7"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method3_llm_local_evidence_deepseek_v4_flash_thinking_enabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "77",
+      "tp": "66",
+      "fp": "11",
+      "fn": "40",
+      "exact": "13",
+      "precision": "0.8571428571428571",
+      "recall": "0.6226415094339622",
+      "f1": "0.7213114754098361"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_disabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "70",
+      "tp": "59",
+      "fp": "11",
+      "fn": "47",
+      "exact": "11",
+      "precision": "0.8428571428571429",
+      "recall": "0.5566037735849056",
+      "f1": "0.6704545454545454"
+    },
+    {
+      "batch": "Archived",
+      "task": "supplier",
+      "method": "api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled",
+      "n": "36",
+      "gold": "106",
+      "detected": "74",
+      "tp": "63",
+      "fp": "11",
+      "fn": "43",
+      "exact": "13",
+      "precision": "0.8513513513513513",
+      "recall": "0.5943396226415094",
+      "f1": "0.7"
+    }
+  ],
+  "benchmark_macro_f1": [
+    {
+      "task": "function",
+      "supported_labels": "15",
+      "macro_f1": "0.47821839035949154"
+    },
+    {
+      "task": "load",
+      "supported_labels": "4",
+      "macro_f1": "0.49896731175800946"
+    },
+    {
+      "task": "supplier",
+      "supported_labels": "8",
+      "macro_f1": "0.22859162895927604"
+    }
+  ],
+  "supplementary_configuration": [
+    {
+      "group": "All",
+      "repos": "1258",
+      "env": "71",
+      "root": "1186",
+      "recognized": "1061",
+      "neither": "72",
+      "mixed": "0"
+    },
+    {
+      "group": "API-access rule absent",
+      "repos": "699",
+      "env": "0",
+      "root": "660",
+      "recognized": "586",
+      "neither": "39",
+      "mixed": "0"
+    },
+    {
+      "group": "API-access rule present",
+      "repos": "559",
+      "env": "71",
+      "root": "526",
+      "recognized": "475",
+      "neither": "33",
+      "mixed": "0"
+    }
+  ]
+}

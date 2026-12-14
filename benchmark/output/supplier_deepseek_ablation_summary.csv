@@ -1,0 +1,10 @@
+﻿task,method,model,thinking,n,gold_labels,#D,#C,precision,recall,f1,exact_match,source_file
+Supplier,RuleRegEx,local,none,37,107,62,53,85.48,49.53,62.72,21.62,E:\pycharm\atlas\benchmark\output\api_eval_method1_local_regex.csv
+Supplier,VanillaLLM,deepseek_v4_flash,disabled,37,107,86,46,53.49,42.99,47.67,13.51,E:\pycharm\atlas\benchmark\output\api_eval_method2_llm_url_deepseek_v4_flash_thinking_disabled.csv
+Supplier,Atlas,deepseek_v4_flash,disabled,37,107,74,63,85.14,58.88,69.61,37.84,E:\pycharm\atlas\benchmark\output\api_eval_method3_llm_local_evidence_deepseek_v4_flash_thinking_disabled.csv
+Supplier,VanillaLLM,deepseek_v4_flash,enabled,37,107,129,72,55.81,67.29,61.02,10.81,E:\pycharm\atlas\benchmark\output\api_eval_method2_llm_url_deepseek_v4_flash_thinking_enabled.csv
+Supplier,Atlas,deepseek_v4_flash,enabled,37,107,77,66,85.71,61.68,71.74,35.14,E:\pycharm\atlas\benchmark\output\api_eval_method3_llm_local_evidence_deepseek_v4_flash_thinking_enabled.csv
+Supplier,VanillaLLM,deepseek_v4_pro,disabled,37,107,97,70,72.16,65.42,68.63,18.92,E:\pycharm\atlas\benchmark\output\api_eval_method2_llm_url_deepseek_v4_pro_thinking_disabled.csv
+Supplier,Atlas,deepseek_v4_pro,disabled,37,107,70,59,84.29,55.14,66.67,29.73,E:\pycharm\atlas\benchmark\output\api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_disabled.csv
+Supplier,VanillaLLM,deepseek_v4_pro,enabled,37,107,113,68,60.18,63.55,61.82,18.92,E:\pycharm\atlas\benchmark\output\api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled.csv
+Supplier,Atlas,deepseek_v4_pro,enabled,37,107,74,63,85.14,58.88,69.61,35.14,E:\pycharm\atlas\benchmark\output\api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled.csv

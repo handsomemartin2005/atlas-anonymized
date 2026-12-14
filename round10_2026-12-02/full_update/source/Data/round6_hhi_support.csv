@@ -1,0 +1,84 @@
+population,date,quarter_observation,members,reachable,unreachable,positive,reachable_without_supplier,suppliers,associations,hhi
+all December cohort,2022-03-31,1,1258,68,1190,2,66,1,2,1.0
+all December cohort,2022-06-30,1,1258,78,1180,3,75,1,3,1.0
+all December cohort,2022-09-30,1,1258,87,1171,4,83,1,4,1.0
+all December cohort,2022-12-31,1,1258,104,1154,7,97,1,7,1.0
+all December cohort,2023-03-31,1,1258,174,1084,18,156,1,18,1.0
+all December cohort,2023-06-30,1,1258,265,993,31,234,2,31,0.9375650364203955
+all December cohort,2023-09-30,1,1258,327,931,36,291,2,36,0.9459876543209876
+all December cohort,2023-12-31,1,1258,396,862,45,351,4,47,0.8397464916251698
+all December cohort,2024-03-31,1,1258,472,786,52,420,4,56,0.7136479591836735
+all December cohort,2024-06-30,1,1258,544,714,61,483,5,70,0.6526530612244898
+all December cohort,2024-09-30,1,1258,596,662,72,524,5,86,0.5905895078420768
+all December cohort,2024-12-31,1,1258,664,594,85,579,5,103,0.5533980582524272
+all December cohort,2025-03-31,1,1258,766,492,102,664,6,131,0.4572577355631956
+all December cohort,2025-06-30,1,1258,851,407,112,739,6,149,0.4160623395342552
+all December cohort,2025-09-30,1,1258,929,329,122,807,6,159,0.42526007673747085
+all December cohort,2025-12-31,1,1258,1006,252,133,873,6,173,0.42096294563800996
+all December cohort,2026-03-31,1,1258,1104,154,149,955,7,192,0.3868272569444444
+all December cohort,2026-05-31,0,1258,1179,79,165,1014,7,213,0.36335383191165777
+all December cohort,2026-06-30,1,1258,1194,64,173,1021,7,222,0.3551659767875984
+all December cohort,2026-09-30,1,1258,1245,13,180,1065,7,232,0.3542657550535077
+all December cohort,2026-12-01,1,1258,1258,0,186,1072,7,239,0.34647502669771185
+reachable at year-end endpoints,2023-12-31,1,396,396,0,45,351,4,47,0.8397464916251698
+reachable at year-end endpoints,2024-03-31,1,396,396,0,47,349,4,50,0.7816
+reachable at year-end endpoints,2024-06-30,1,396,396,0,49,347,5,53,0.7308650765396938
+reachable at year-end endpoints,2024-09-30,1,396,396,0,51,345,5,56,0.7142857142857143
+reachable at year-end endpoints,2024-12-31,1,396,396,0,54,342,5,58,0.72294887039239
+reachable at year-end endpoints,2025-03-31,1,396,396,0,58,338,5,64,0.62939453125
+reachable at year-end endpoints,2025-06-30,1,396,396,0,60,336,5,66,0.6189164370982553
+reachable at year-end endpoints,2025-09-30,1,396,396,0,61,335,5,68,0.6254325259515571
+reachable at year-end endpoints,2025-12-31,1,396,396,0,62,334,5,70,0.5951020408163266
+reachable at year-end endpoints,2026-03-31,1,396,396,0,64,332,5,72,0.5702160493827161
+reachable at year-end endpoints,2026-06-30,1,396,396,0,66,330,5,75,0.5498666666666666
+reachable at year-end endpoints,2026-09-30,1,396,396,0,66,330,5,75,0.5651555555555555
+reachable at year-end endpoints,2026-12-01,1,396,396,0,69,327,5,78,0.534845496383958
+supplier-positive at year-end endpoints,2023-12-31,1,43,43,0,43,0,4,45,0.8330864197530864
+supplier-positive at year-end endpoints,2024-03-31,1,43,43,0,43,0,4,45,0.8330864197530864
+supplier-positive at year-end endpoints,2024-06-30,1,43,43,0,43,0,5,46,0.7977315689981096
+supplier-positive at year-end endpoints,2024-09-30,1,43,43,0,43,0,5,46,0.7977315689981096
+supplier-positive at year-end endpoints,2024-12-31,1,43,43,0,43,0,5,46,0.7977315689981096
+supplier-positive at year-end endpoints,2025-03-31,1,43,43,0,43,0,5,47,0.765504753282028
+supplier-positive at year-end endpoints,2025-06-30,1,43,43,0,43,0,5,47,0.765504753282028
+supplier-positive at year-end endpoints,2025-09-30,1,43,43,0,43,0,5,47,0.765504753282028
+supplier-positive at year-end endpoints,2025-12-31,1,43,43,0,43,0,5,47,0.765504753282028
+supplier-positive at year-end endpoints,2026-03-31,1,43,43,0,43,0,5,47,0.765504753282028
+supplier-positive at year-end endpoints,2026-06-30,1,43,43,0,43,0,5,47,0.765504753282028
+supplier-positive at year-end endpoints,2026-09-30,1,43,43,0,43,0,5,47,0.765504753282028
+supplier-positive at year-end endpoints,2026-12-01,1,43,43,0,43,0,5,47,0.765504753282028
+reachable at every 2023-26 quarter,2023-03-31,1,174,174,0,18,156,1,18,1.0
+reachable at every 2023-26 quarter,2023-06-30,1,174,174,0,22,152,2,22,0.9132231404958677
+reachable at every 2023-26 quarter,2023-09-30,1,174,174,0,22,152,2,22,0.9132231404958677
+reachable at every 2023-26 quarter,2023-12-31,1,174,174,0,23,151,2,23,0.9168241965973535
+reachable at every 2023-26 quarter,2024-03-31,1,174,174,0,23,151,2,23,0.9168241965973535
+reachable at every 2023-26 quarter,2024-06-30,1,174,174,0,24,150,2,24,0.9201388888888888
+reachable at every 2023-26 quarter,2024-09-30,1,174,174,0,24,150,2,24,0.9201388888888888
+reachable at every 2023-26 quarter,2024-12-31,1,174,174,0,25,149,2,25,0.9232
+reachable at every 2023-26 quarter,2025-03-31,1,174,174,0,25,149,2,25,0.9232
+reachable at every 2023-26 quarter,2025-06-30,1,174,174,0,25,149,2,25,0.9232
+reachable at every 2023-26 quarter,2025-09-30,1,174,174,0,25,149,2,25,0.9232
+reachable at every 2023-26 quarter,2025-12-31,1,174,174,0,25,149,2,25,0.9232
+reachable at every 2023-26 quarter,2026-03-31,1,174,174,0,26,148,3,26,0.8550295857988166
+reachable at every 2023-26 quarter,2026-06-30,1,174,174,0,27,147,3,27,0.8600823045267489
+reachable at every 2023-26 quarter,2026-09-30,1,174,174,0,28,146,3,28,0.8647959183673469
+reachable at every 2023-26 quarter,2026-12-01,1,174,174,0,29,145,3,29,0.8097502972651606
+supplier-positive at every 2023-26 quarter,2023-03-31,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2023-06-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2023-09-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2023-12-31,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2024-03-31,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2024-06-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2024-09-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2024-12-31,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2025-03-31,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2025-06-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2025-09-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2025-12-31,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2026-03-31,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2026-06-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2026-09-30,1,18,18,0,18,0,1,18,1.0
+supplier-positive at every 2023-26 quarter,2026-12-01,1,18,18,0,18,0,1,18,1.0
+reachable at short May-Dec endpoints,2026-05-31,0,1179,1179,0,165,1014,7,213,0.36335383191165777
+reachable at short May-Dec endpoints,2026-12-01,1,1179,1179,0,180,999,7,233,0.347676324854022
+supplier-positive at short May-Dec endpoints,2026-05-31,0,161,161,0,161,0,7,209,0.37043565852430116
+supplier-positive at short May-Dec endpoints,2026-12-01,1,161,161,0,161,0,7,212,0.36623353506585976

@@ -1,0 +1,27 @@
+{
+  "repositories": 28,
+  "feature_scopes": 44,
+  "calls": 54,
+  "architecture": {
+    "P1": 11,
+    "P2": 3,
+    "P3": 4,
+    "Hybrid": 2,
+    "P4": 18
+  },
+  "call_grades": {
+    "E3": 12,
+    "E2": 14,
+    "E1": 28
+  },
+  "historical_dates": 21,
+  "long_window_quarters": 16,
+  "series_rows": 83,
+  "pages": 17,
+  "command": "python reproduce.py",
+  "files_compared": 106,
+  "all_pages_pixel_equal": true,
+  "protected_round5_assets": 69,
+  "python": "3.11.9",
+  "pdf_sha256": "538f36cd1599ca2658f01feee4863124d3ec89ef89832ab132e09c501558af5b"
+}

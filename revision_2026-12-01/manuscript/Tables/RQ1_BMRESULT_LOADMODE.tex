@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Performance comparison of different methods for load-mode identification on the benchmark.}
+\label{tab:rq1-loadmode}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Method} & \textbf{Match} & \textbf{Micro-P} & \textbf{Micro-R} & \textbf{Micro-F1} & \textbf{Macro-F1} \\
+\midrule
+M1 Local-Rules   & 0.41   & 0.82 & 0.39 & 0.53 & 0.38 \\
+M2 LLM-URL       & 0.39 & \textbf{0.86} & 0.33 & 0.48 & 0.38 \\
+\textbf{M3 Atlas} & \textbf{0.80} & 0.84 & \textbf{0.79} & \textbf{0.81} & \textbf{0.63} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

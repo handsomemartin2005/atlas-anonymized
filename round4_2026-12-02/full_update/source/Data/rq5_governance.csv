@@ -1,0 +1,4 @@
+group,repos,env,root,recognized,neither,mixed
+All,1258,71,1186,1061,72,0
+API-access rule absent,699,0,660,586,39,0
+API-access rule present,559,71,526,475,33,0

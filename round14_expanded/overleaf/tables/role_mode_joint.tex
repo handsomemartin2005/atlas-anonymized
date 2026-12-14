@@ -1,0 +1,19 @@
+\begin{table}[tb]
+\centering\small
+\caption{Implementation-file co-occurrence by repository. Each row denominator counts repositories with that role indicator. Rows may overlap, as may the four positive indicator columns. The final column counts repositories with none of the four indicators in the sampled implementation files.}
+\label{tab:role_mode_joint}
+\begin{tabular}{lrrrrrr}
+\toprule
+Role & Row $n$ & API access & \shortstack{Runtime/\\loading} & Bundling & \shortstack{Backend\\config.} & None \\
+\midrule
+Text generation & 698 & 178 & 348 & 27 & 88 & 229 \\
+Translation/summary & 387 & 109 & 227 & 23 & 61 & 101 \\
+Training/tuning & 209 & 22 & 189 & 22 & 9 & 16 \\
+Inference/serving & 887 & 168 & 582 & 48 & 83 & 216 \\
+Agent/tools & 560 & 140 & 214 & 14 & 64 & 248 \\
+Retrieval/embedding & 450 & 94 & 276 & 22 & 38 & 133 \\
+Image recognition & 60 & 12 & 46 & 5 & 7 & 9 \\
+Image generation & 75 & 11 & 70 & 8 & 5 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}

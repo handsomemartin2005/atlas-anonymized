@@ -1,0 +1,412 @@
+﻿source_file,task,label,kind,pattern_or_keyword,note
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bllm(s)?\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bgpt[-_ ]?\d*,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bchatgpt\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bopenai\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\banthropic\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bclaude\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bgemini\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bdeepseek\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bqwen\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bllama\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bmistral\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\blangchain\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bllama[-_ ]?index\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\brag\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bprompt engineering\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bchatbot\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bagent(s)?\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\btool[-_ ]?use\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bfunction calling\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\btext generation\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\btransformers?\.AutoModelForCausalLM\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/llm_binary.py,binary_llm_identification,contains_llm,regex,\bAutoModelForCausalLM\b,"M1 local regex over URL, repo name, and cached README"
+benchmark/function.py,function_labeling,对话/文本生成,regex,chatbot,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,chat[-_ ]?(gpt|bot),M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,\bllm\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,text[-_ ]?generation,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,completion,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,instruct,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,prompt[-_ ]?engine,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,few[-_ ]?shot,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,\brag(?!e)\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,\bagent(?!ic)\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,对话/文本生成,regex,copilot,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,embedding,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,sentence[-_ ]?transformers?,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,\bfaiss\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,\bchroma\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,\bmilvus\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,\bpgvector\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,\bann(search)?\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,semantic[-_ ]?search,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,\bretrieval\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,检索/向量嵌入,regex,vector[-_ ]?(db|store),M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\bocr\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\bpaddleocr\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\btesseract\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,doc(layout|parser),M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,layout(parser|lm|analysis),M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,table( ?(extraction|recognition|structure)),M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,pdf( ?(parser|extract|miner|plumber)),M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,documents? (parsing|extraction),M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\bunstructured\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\bdocling\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\btextract\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\bmarkdownify\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,文档解析/OCR/表格抽取,regex,\breadability\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,image (classification|recognition|tagging),M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,object[-_ ]?detection,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,\byolo(v[345678x]?)?\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,\bultralytics\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,\bmmdetection\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,\bsegmentation\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,\bsam(?!ple)\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,\bdetectron2\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像识别/检测,regex,\bopencv\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,stable[-_ ]diffusion,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,\bdiffusers\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,\bsdxl\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,inpaint(ing)?,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,\bcontrolnet\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,\blora\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,\bimg2img\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,\btext2img\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,图像生成/编辑,regex,latent diffusion,M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,video (super[-_ ]?resolution|sr),M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,de(interlace|blur),M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,frame interpolation,M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,\bvfi\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,scene detection,M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,action recognition,M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,video caption,M1 local regex over cached README
+benchmark/function.py,function_labeling,视频分析/增强,regex,video summar(y|ization),M1 local regex over cached README
+benchmark/function.py,function_labeling,语音识别(ASR)/说话人,regex,\bwhisper(\.cpp)?\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音识别(ASR)/说话人,regex,\basr\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音识别(ASR)/说话人,regex,automatic speech recognition,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音识别(ASR)/说话人,regex,\bvad\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音识别(ASR)/说话人,regex,speaker (diarization|verification),M1 local regex over cached README
+benchmark/function.py,function_labeling,语音识别(ASR)/说话人,regex,\bwebrtcvad\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音合成/语音生成(TTS),regex,\btts\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音合成/语音生成(TTS),regex,text[-_ ]to[-_ ]speech,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音合成/语音生成(TTS),regex,\bcoqui[-_ ]tts\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音合成/语音生成(TTS),regex,\bvits\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音合成/语音生成(TTS),regex,\bxtts\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音合成/语音生成(TTS),regex,\brvc\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音降噪/音频处理,regex,denoise|noise reduction,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音降噪/音频处理,regex,audio (enhancement|separation|source),M1 local regex over cached README
+benchmark/function.py,function_labeling,语音降噪/音频处理,regex,beamforming,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音降噪/音频处理,regex,dereverberation,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音降噪/音频处理,regex,\bnsnet\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,语音降噪/音频处理,regex,\bdemucs\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,翻译/摘要/信息抽取,regex,translation,M1 local regex over cached README
+benchmark/function.py,function_labeling,翻译/摘要/信息抽取,regex,translate,M1 local regex over cached README
+benchmark/function.py,function_labeling,翻译/摘要/信息抽取,regex,summar(y|ization),M1 local regex over cached README
+benchmark/function.py,function_labeling,翻译/摘要/信息抽取,regex,\bqa( ?system)?\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,翻译/摘要/信息抽取,regex,information extraction,M1 local regex over cached README
+benchmark/function.py,function_labeling,翻译/摘要/信息抽取,regex,\bner(?!d)\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,翻译/摘要/信息抽取,regex,relation extraction,M1 local regex over cached README
+benchmark/function.py,function_labeling,安全/审核/过滤,regex,content (safety|moderation|filter),M1 local regex over cached README
+benchmark/function.py,function_labeling,安全/审核/过滤,regex,red[-_ ]teaming,M1 local regex over cached README
+benchmark/function.py,function_labeling,安全/审核/过滤,regex,jailbreak detection,M1 local regex over cached README
+benchmark/function.py,function_labeling,安全/审核/过滤,regex,toxicity,M1 local regex over cached README
+benchmark/function.py,function_labeling,安全/审核/过滤,regex,\bnsfw\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,\bagent(?!ic)\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,tool[-_ ]use,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,function call,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,action graph,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,workflow,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,planner,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,autonomous,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,\bautogen\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,Agent/自动化/工具调用,regex,crew(ai)?,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,finetune|fine[-_ ]tuning,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,\bsft\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,\bdpo\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,\bppo\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,\blora\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,\bqlora\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,distill(ation)?,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,\brlhf\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,训练/微调/蒸馏,regex,pretrain,M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,\bvllm\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,tgi|text[-_ ]generation[-_ ]inference,M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,tensor(rt)?,M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,\bonnxruntime\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,gguf|llama\.cpp,M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,quant(ization|ized|ize),M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,serv(er|ing),M1 local regex over cached README
+benchmark/function.py,function_labeling,推理服务/加速,regex,throughput|latenc(y|ies),M1 local regex over cached README
+benchmark/function.py,function_labeling,网页抓取/清洗,regex,crawler|scraper,M1 local regex over cached README
+benchmark/function.py,function_labeling,网页抓取/清洗,regex,playwright|selenium,M1 local regex over cached README
+benchmark/function.py,function_labeling,网页抓取/清洗,regex,\breadability\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,网页抓取/清洗,regex,markdown output|result\.markdown,M1 local regex over cached README
+benchmark/function.py,function_labeling,网页抓取/清洗,regex,\btrafilatura\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,网页抓取/清洗,regex,extraction pipeline,M1 local regex over cached README
+benchmark/function.py,function_labeling,网络流量分析/日志,regex,pcap|wireshark|netflow|zeek|suricata,M1 local regex over cached README
+benchmark/function.py,function_labeling,网络流量分析/日志,regex,traffic (analysis|anomaly),M1 local regex over cached README
+benchmark/function.py,function_labeling,网络流量分析/日志,regex,ids|ips,M1 local regex over cached README
+benchmark/function.py,function_labeling,网络流量分析/日志,regex,packet (parse|inspect),M1 local regex over cached README
+benchmark/function.py,function_labeling,网络流量分析/日志,regex,log (ingestion|parsing|analy(sis|tics)),M1 local regex over cached README
+benchmark/function.py,function_labeling,推荐/搜索/排序,regex,recommender|recommendation,M1 local regex over cached README
+benchmark/function.py,function_labeling,推荐/搜索/排序,regex,ranking,M1 local regex over cached README
+benchmark/function.py,function_labeling,推荐/搜索/排序,regex,\bctr\b|\bcvr\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,推荐/搜索/排序,regex,search engine,M1 local regex over cached README
+benchmark/function.py,function_labeling,推荐/搜索/排序,regex,\bbm25\b,M1 local regex over cached README
+benchmark/function.py,function_labeling,推荐/搜索/排序,regex,elasticsearch|opensearch,M1 local regex over cached README
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,chatbot,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,chat[-_ ]?(gpt|bot),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,llm,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,text[-_ ]?generation,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,completion,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,instruct,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,prompt[-_ ]?engine,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,few[-_ ]?shot,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,rag(?!e),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,agent(?!ic),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,对话/文本生成,regex,copilot,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,embedding,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,sentence[-_ ]?transformers?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,faiss,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,chroma,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,milvus,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,pgvector,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,ann(search)?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,semantic[-_ ]?search,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,retrieval,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,检索/向量嵌入,regex,vector[-_ ]?(db|store),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,ocr,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,paddleocr,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,tesseract,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,doc(layout|parser),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,layout(parser|lm|analysis),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,table( ?(extraction|recognition|structure)),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,pdf( ?(parser|extract|miner|plumber)),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,documents? (parsing|extraction),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,unstructured,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,docling,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,textract,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,markdownify,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,文档解析/OCR/表格抽取,regex,readability,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,image (classification|recognition|tagging),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,object[-_ ]?detection,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,yolo(v[345678x]?),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,ultralytics,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,mmdetection,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,segmentation,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,sam(?!ple),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,detectron2,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像识别/检测,regex,opencv(?!.*dnn_superres),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,stable[-_ ]diffusion,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,diffusers,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,sdxl,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,inpaint(ing)?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,controlnet,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,lora,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,img2img,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,text2img,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,图像生成/编辑,regex,latent diffusion,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,video (super[-_ ]?resolution|sr),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,de(interlace|blur),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,frame interpolation,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,vfi,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,scene detection,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,action recognition,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,video caption,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,视频分析/增强,regex,video summar(y|ization),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音识别(ASR)/说话人,regex,whisper(\.cpp)?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音识别(ASR)/说话人,regex,asr,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音识别(ASR)/说话人,regex,automatic speech recognition,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音识别(ASR)/说话人,regex,vad,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音识别(ASR)/说话人,regex,speaker (diarization|verification),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音识别(ASR)/说话人,regex,webrtcvad,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音合成/语音生成(TTS),regex,tts,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音合成/语音生成(TTS),regex,text[-_ ]to[-_ ]speech,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音合成/语音生成(TTS),regex,coqui[-_ ]tts,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音合成/语音生成(TTS),regex,vits,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音合成/语音生成(TTS),regex,xtts,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音合成/语音生成(TTS),regex,rvc,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音降噪/音频处理,regex,denoise|noise reduction,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音降噪/音频处理,regex,audio (enhancement|separation|source),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音降噪/音频处理,regex,beamforming,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音降噪/音频处理,regex,dereverberation,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音降噪/音频处理,regex,nsnet,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,语音降噪/音频处理,regex,demucs,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,翻译/摘要/信息抽取,regex,translation,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,翻译/摘要/信息抽取,regex,translate,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,翻译/摘要/信息抽取,regex,summar(y|ization),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,翻译/摘要/信息抽取,regex,qa( ?system)?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,翻译/摘要/信息抽取,regex,information extraction,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,翻译/摘要/信息抽取,regex,ner(?!d),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,翻译/摘要/信息抽取,regex,relation extraction,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,安全/审核/过滤,regex,content (safety|moderation|filter),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,安全/审核/过滤,regex,red[-_ ]teaming,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,安全/审核/过滤,regex,jailbreak detection,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,安全/审核/过滤,regex,toxicity,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,安全/审核/过滤,regex,nsfw,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,agent(?!ic),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,tool[-_ ]use,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,function call,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,action graph,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,workflow,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,planner,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,autonomous,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,autogen,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,Agent/自动化/工具调用,regex,crew(ai)?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,finetune|fine[-_ ]tuning,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,sft,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,dpo,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,ppo,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,lora,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,qlora,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,distill(ation)?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,rlhf,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,训练/微调/蒸馏,regex,pretrain,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,vllm,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,tgi|text[-_ ]generation[-_ ]inference,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,tensor(rt)?,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,onnxruntime,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,gguf|llama\.cpp,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,quant(ization|ized|ize),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,serv(er|ing),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推理服务/加速,regex,throughput|latenc(y|ies),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网页抓取/清洗,regex,crawler|scraper,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网页抓取/清洗,regex,playwright|selenium,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网页抓取/清洗,regex,readability,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网页抓取/清洗,regex,markdown output|result\.markdown,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网页抓取/清洗,regex,trafilatura,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网页抓取/清洗,regex,extraction pipeline,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网络流量分析/日志,regex,pcap|wireshark|netflow|zeek|suricata,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网络流量分析/日志,regex,traffic (analysis|anomaly),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网络流量分析/日志,regex,ids|ips,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网络流量分析/日志,regex,packet (parse|inspect),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,网络流量分析/日志,regex,log (ingestion|parsing|analy(sis|tics)),Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推荐/搜索/排序,regex,recommender|recommendation,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推荐/搜索/排序,regex,ranking,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推荐/搜索/排序,regex,ctr|cvr,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推荐/搜索/排序,regex,search engine,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推荐/搜索/排序,regex,bm25,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,function_llm_review_candidates,推荐/搜索/排序,regex,elasticsearch|opensearch,Candidate function map used by LLM review prompt
+tools/06_llm_review_functions.py,component_to_function_hint,对话/文本生成,keyword,openai,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,对话/文本生成,keyword,gpt-,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,Agent/自动化/工具调用,keyword,langchain,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,检索/向量嵌入,keyword,llama-index,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,检索/向量嵌入,keyword,sentence-transformers,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,检索/向量嵌入,keyword,faiss,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,检索/向量嵌入,keyword,chroma,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,检索/向量嵌入,keyword,milvus,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,语音识别(ASR)/说话人,keyword,whisper,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,语音合成/语音生成(TTS),keyword,coqui-tts,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,图像识别/检测,keyword,ultralytics,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,图像识别/检测,keyword,mmdetection,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,图像生成/编辑,keyword,diffusers,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,图像生成/编辑,keyword,stable-diffusion,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,推理服务/加速,keyword,onnxruntime,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,推理服务/加速,keyword,vllm,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,推理服务/加速,keyword,llama.cpp,Component-to-function hint used in LLM prompt
+tools/06_llm_review_functions.py,component_to_function_hint,网页抓取/清洗,keyword,crawl4ai,Component-to-function hint used in LLM prompt
+benchmark/api.py,api_supplier_detection,openai,regex,(?i)OPENAI_API_KEY,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,openai,regex,(?i)AZURE_OPENAI_(KEY|ENDPOINT),"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,openai,regex,(?i)https?://api\.openai\.com\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,openai,regex,(?i)https?://[^/]*\.openai\.azure\.com\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,openai,regex,(?i)\bfrom\s+openai\s+import\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,openai,regex,(?i)\bimport\s+openai\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,anthropic,regex,(?i)ANTHROPIC_API_KEY,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,anthropic,regex,(?i)https?://api\.anthropic\.com\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,anthropic,regex,(?i)\bimport\s+anthropic\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,google_gemini,regex,(?i)(GOOGLE_API_KEY|GEMINI_API_KEY),"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,google_gemini,regex,(?i)https?://generativelanguage\.googleapis\.com\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,google_gemini,regex,(?i)\bimport\s+google\.generativeai\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,amazon_bedrock,regex,(?i)BEDROCK(_API_KEY)?,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,amazon_bedrock,regex,(?i)https?://bedrock-runtime\.[^/]+\.amazonaws\.com\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,amazon_bedrock,regex,"(?i)boto3\.client\(['\""]bedrock['\""]\)","M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,mistral,regex,(?i)MISTRAL_API_KEY,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,mistral,regex,(?i)https?://api\.mistral\.ai\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,cohere,regex,(?i)COHERE_API_KEY,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,cohere,regex,(?i)\bimport\s+cohere\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,cohere,regex,(?i)cohere\.Client\(,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,deepseek,regex,(?i)DEEPSEEK_API_KEY,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,deepseek,regex,(?i)https?://api\.deepseek\.com\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,perplexity,regex,(?i)PPLX_API_KEY,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/api.py,api_supplier_detection,perplexity,regex,(?i)https?://api\.perplexity\.ai\b,"M1 local regex over README, dependency/config files, and code snippets"
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,openai,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,anthropic,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,claude,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,gemini,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,google.generativeai,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,bedrock,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,azure openai,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,api.openai.com,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,openrouter.ai,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,together.ai,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,replicate.com,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,groq,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,mistral,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,cohere,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,perplexity,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,cloud_api,keyword,deepseek,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,llama.cpp,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,gguf,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,ggml,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,vllm,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,tgi,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,text-generation-inference,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,onnxruntime,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,tensorrt,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,tensorRT-LLM,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,ctransformers,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,torch.load,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,safetensors,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,from_pretrained(,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,local_files_only,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,local_runtime,keyword,quantization,M1 local rules over README and dependency/config files
+benchmark/loadmode.py,loadmode_detection,bundled,keyword,weights included,M1 local rules plus model-weight file extensions
+benchmark/loadmode.py,loadmode_detection,bundled,keyword,ships with weights,M1 local rules plus model-weight file extensions
+benchmark/loadmode.py,loadmode_detection,bundled,keyword,included weights,M1 local rules plus model-weight file extensions
+benchmark/loadmode.py,loadmode_detection,bundled,keyword,bundled model,M1 local rules plus model-weight file extensions
+benchmark/loadmode.py,loadmode_detection,bundled,keyword,included model,M1 local rules plus model-weight file extensions
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,provider,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,providers,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,backend,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,backends,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,router,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,registry,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,LLM_PROVIDER,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,MODEL_PROVIDER,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,--provider,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,--backend,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,--model-provider,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,OPENAI_BASE,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,OPENAI_API_BASE,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,user_configurable,keyword,AZURE_OPENAI_ENDPOINT,M1 local rules; requires provider/backend/router terms with multiple vendors or switch verbs
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.bin,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.engine,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.gguf,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.onnx,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.pt,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.pth,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.safetensors,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,bundled_file_extension,file_ext,.tflite,Model/weight file extensions treated as bundled evidence
+benchmark/loadmode.py,loadmode_detection,cloud_api_regex,regex,\b(openai|anthropic|cohere|mistral|bedrock|gemini|openrouter)\b,Explicit re.search/re.findall rule in detect_loadmodes_local
+benchmark/loadmode.py,loadmode_detection,cloud_api_regex,regex,api\.openai\.com|openrouter\.ai|bedrock,Explicit re.search/re.findall rule in detect_loadmodes_local
+benchmark/loadmode.py,loadmode_detection,local_runtime_regex,regex,\b(vllm|llama\.cpp|gguf|onnxruntime|tensorrt|ctransformers|ggml)\b,Explicit re.search/re.findall rule in detect_loadmodes_local
+benchmark/loadmode.py,loadmode_detection,local_runtime_regex,regex,torch\.load\(|local_files_only|from_pretrained\(,Explicit re.search/re.findall rule in detect_loadmodes_local
+benchmark/loadmode.py,loadmode_detection,user_configurable_regex,regex,\b(provider|backend|registry|router)\b,Explicit re.search/re.findall rule in detect_loadmodes_local
+benchmark/loadmode.py,loadmode_detection,user_configurable_regex,regex,\b(openai|anthropic|gemini|bedrock|mistral|cohere|deepseek|perplexity|azure)\b,Explicit re.search/re.findall rule in detect_loadmodes_local
+benchmark/loadmode.py,loadmode_detection,user_configurable_regex,regex,\b(switch|choose|select)\b,Explicit re.search/re.findall rule in detect_loadmodes_local
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)\bOPENAI_API_KEY\s*[:=]\s*['\""]?([A-Za-z0-9\-_=]{20,})",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)\bANTHROPIC_API_KEY\s*[:=]\s*['\""]?([A-Za-z0-9\-_=]{20,})",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)\bHUGGINGFACE(_HUB)?_TOKEN\s*[:=]\s*['\""]?([A-Za-z0-9\-_=]{20,})",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)\bGITHUB_TOKEN\s*[:=]\s*['\""]?([A-Za-z0-9\-_=]{20,})",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)\bAWS(_SECRET_ACCESS_KEY|_ACCESS_KEY_ID)?\s*[:=]\s*['\""]?([A-Za-z0-9/\+=]{18,})",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)\bGOOGLE_API_KEY\s*[:=]\s*['\""]?([A-Za-z0-9\-_=]{20,})",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)sk-[A-Za-z0-9]{16,}",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)AIza[0-9A-Za-z\-_]{20,}",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,(?i)AKIA[0-9A-Z]{16},High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)ghp_[0-9A-Za-z]{20,}",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,secret_key_patterns,regex,"(?i)\bSECRET(_KEY)?\b\s*[:=]\s*['\""][^'\""]{12,}['\""]",High-recall local scan before LLM review
+tools/08_llm_detect_secrets.py,secret_detection,placeholder_patterns,regex,(?i)YOUR[_-]?API[_-]?KEY,Placeholder whitelist patterns
+tools/08_llm_detect_secrets.py,secret_detection,placeholder_patterns,regex,(?i)<API[_-]?KEY>,Placeholder whitelist patterns
+tools/08_llm_detect_secrets.py,secret_detection,placeholder_patterns,regex,(?i)sk-xxxx+,Placeholder whitelist patterns
+tools/08_llm_detect_secrets.py,secret_detection,placeholder_patterns,regex,(?i)DUMMY[_-]?KEY,Placeholder whitelist patterns
+tools/08_llm_detect_secrets.py,secret_detection,placeholder_patterns,regex,(?i)TEST[_-]?KEY,Placeholder whitelist patterns

@@ -1,0 +1,110 @@
+{
+  "atlas_metrics": {
+    "tp": 43,
+    "tn": 133,
+    "fp": 17,
+    "fn": 7,
+    "accuracy": 0.88,
+    "precision": 0.7166666666666667,
+    "recall": 0.86,
+    "f1": 0.7818181818181819
+  },
+  "atlas_fail": {
+    "total": 24,
+    "fn": 7,
+    "fp": 17,
+    "fn_categories": {
+      "positive_label_broad_asr_tts_not_strict_llm": 4,
+      "likely_positive_label_noise": 1,
+      "true_miss_agent_llm_evidence_too_strict": 1,
+      "boundary_miss_llm_adjacent_component": 1
+    },
+    "fp_categories": {
+      "no_readme_name_based_over_inference": 7,
+      "boundary_resource_or_link_mentions_llm": 1,
+      "likely_negative_label_noise_actual_llm": 9
+    }
+  },
+  "better_than_baselines": {
+    "vs_regex": 6,
+    "vs_vanilla": 12,
+    "both_baselines_fail": 3
+  },
+  "worse_than_baselines": {
+    "regex_success_atlas_fail": 13,
+    "vanilla_success_atlas_fail": 3,
+    "both_baselines_success_atlas_fail": 3
+  },
+  "repos": {
+    "atlas_fail_fn": [
+      "openai/whisper",
+      "ansible/ansible",
+      "All-Hands-AI/OpenHands",
+      "Artrajz/vits-simple-api",
+      "chonkie-inc/chonkie",
+      "2noise/ChatTTS",
+      "CjangCjengh/MoeGoe"
+    ],
+    "atlas_fail_fp": [
+      "bincooo/chatgpt-adapter",
+      "supermemoryai/supermemory-mcp",
+      "opendatalab/LabelLLM",
+      "hoochanlon/hamulete",
+      "ohmplatform/FreedomGPT",
+      "deepseek-ai/DeepSeek-Math-V2",
+      "pymupdf/pymupdf4llm",
+      "deepseek-ai/DeepSeek-V3.2-Exp",
+      "THUDM/LongBench",
+      "CBIhalsen/PolyglotPDF",
+      "CodePhiliaX/Chat2DB",
+      "Dicklesworthstone/swiss_army_llama",
+      "langgraph4j/langgraph4j",
+      "MoonshotAI/Kimi-Dev",
+      "Dooy/chatgpt-web-midjourney-proxy",
+      "dice2o/BingGPT",
+      "duixcom/Duix-Mobile"
+    ],
+    "m1_fail_atlas_success": [
+      "zstar1003/ragflow-plus",
+      "ddean2009/MoneyPrinterPlus",
+      "yihong0618/GitHubPoster",
+      "QwenLM/Qwen-Image-Layered",
+      "OpenCoder-llm/OpenCoder-llm",
+      "pig-mesh/pig"
+    ],
+    "m2_fail_atlas_success": [
+      "getzep/graphiti",
+      "ThilinaRajapakse/simpletransformers",
+      "yihong0618/GitHubPoster",
+      "X-PLUG/mPLUG-Owl",
+      "paralleldrive/sudolang",
+      "mini-sora/minisora",
+      "OpenCoder-llm/OpenCoder-llm",
+      "pig-mesh/pig",
+      "GuDaStudio/codexmcp",
+      "dataelement/bisheng",
+      "GLips/Figma-Context-MCP",
+      "futantan/OpenGpt"
+    ],
+    "atlas_fail_m1_success": [
+      "openai/whisper",
+      "ansible/ansible",
+      "All-Hands-AI/OpenHands",
+      "Artrajz/vits-simple-api",
+      "2noise/ChatTTS",
+      "supermemoryai/supermemory-mcp",
+      "opendatalab/LabelLLM",
+      "ohmplatform/FreedomGPT",
+      "pymupdf/pymupdf4llm",
+      "THUDM/LongBench",
+      "langgraph4j/langgraph4j",
+      "MoonshotAI/Kimi-Dev",
+      "dice2o/BingGPT"
+    ],
+    "atlas_fail_m2_success": [
+      "All-Hands-AI/OpenHands",
+      "Artrajz/vits-simple-api",
+      "opendatalab/LabelLLM"
+    ]
+  }
+}

@@ -1,0 +1,343 @@
+--- a/main.tex
++++ b/main.tex
+@@ -1,4 +1,6 @@
+ \input{Tex/head}
++\input{Tex/screening_numbers}
++\input{Tex/implementation_numbers}
+ 
+ \title{Echoes of Change: An Empirical Study of LLM Integration in Open-Source Software}
+ % \titlerunning{Echoes of Change: Understanding the Evolution of LLM-Enabled Open-Source Software}
+--- a/Tables/AI_KEYWORDS_TABLE.tex
++++ b/Tables/AI_KEYWORDS_TABLE.tex
+@@ -7,7 +7,7 @@
+   \begin{tabular}{p{0.13\linewidth} p{0.8\linewidth}}
+     \toprule[1.5pt]
+     Type & Keywords \\
+-    \midrule[0.75pt]
++    \midrule[1.5pt]
+     LLM-related & \textit{gpt, chatgpt, llm, rag, prompt, agent, inference, openai, anthropic, mistral, vertex ai, gemini, bedrock, deepseek, ollama, langchain, llama-index, llama index, haystack, llama, qwen, phi, mixtral, yi, rwkv} \\
+     % Excluded & \textit{awesome, list, paper list, reading list, survey, course, tutorial, notebook, notebooks, learn, learning notes, example, examples, sample, samples, boilerplate, template, starter, cookbook, playground} \\
+     \bottomrule[1.5pt]
+--- a/Tables/december_implementation.tex
++++ b/Tables/december_implementation.tex
+@@ -0,0 +1,16 @@
++\begin{table}[tb]
++\centering\small
++\caption{Repository-level evidence at the December commits. With files counts candidates with a retrieved manifest or source file under the sampling rule. Manifest and source columns count named package declarations and source imports, respectively. Either counts their union.}
++\label{tab:dec-implementation}
++\begin{tabular}{lrrrrrr}
++\toprule
++Candidate group & Candidates & With files & Manifest & Source & Both & Either \\
++\midrule
++Short terms only & 5,025 & 4,023 & 26 & 1 & 1 & 26 \\
++Other README hits & 6,630 & 5,357 & 1,130 & 244 & 146 & 1,228 \\
++Metadata only & 72 & 48 & 3 & 1 & 0 & 4 \\
++\midrule
++All candidates & 11,727 & 9,428 & 1,159 & 246 & 147 & 1,258 \\
++\bottomrule
++\end{tabular}
++\end{table}
+--- a/Tables/december_screening.tex
++++ b/Tables/december_screening.tex
+@@ -0,0 +1,16 @@
++\begin{table}[tb]
++\centering\small
++\caption{Repository counts by GitHub search language on 1 December 2026. Metadata-only hits are additional candidates identified from the repository name or topics.}
++\label{tab:dec-screening}
++\begin{tabular}{lrrrrr}
++\toprule
++Language & Eligible & With README & README hits & Metadata-only & Combined \\
++\midrule
++Python & 10,089 & 10,081 & 8,178 & 38 & 8,216 \\
++Java & 2,299 & 2,292 & 1,449 & 12 & 1,461 \\
++C++ & 2,911 & 2,899 & 2,028 & 22 & 2,050 \\
++\midrule
++Total & 15,299 & 15,272 & 11,655 & 72 & 11,727 \\
++\bottomrule
++\end{tabular}
++\end{table}
+--- a/Tex/abstract.tex
++++ b/Tex/abstract.tex
+@@ -11,8 +11,7 @@
+ 
+ \noindent
+ \textbf{Results.}
+-Experimental results show that \sysname substantially outperforms both rule-based and prompting-based baselines in repository-scale LLM integration analysis. A README screen reduced the reported collection of 12,991 active GitHub repositories to 3,631 candidates for analysis with \sysname. The resulting dataset contains 1,036 candidate repositories, including 1,006 with a High confidence label. 
+-We characterize repository-level evidence of supported function roles, deployment modes, and suppliers.
++On the original 200-repository benchmark, \sysname achieved 89.11\% F1 for repository identification. On 1 December 2026, \ScreenReadmeHits{} of \ScreenTotal{} eligible GitHub repositories matched at least one README keyword (\ScreenReadmePct{}). Requiring boundaries on three short terms reduced this count to \BoundTotal{} (\BoundPct{}). Across \ScreenExtended{} README or metadata candidates, sampled files contained a named LLM-related dependency or import in \ImplAny{} repositories. We use the original cohort to characterize deployment modes and suppliers.
+ 
+ \noindent
+ \textbf{Conclusions.}
+--- a/Tex/conclusion.tex
++++ b/Tex/conclusion.tex
+@@ -5,6 +5,5 @@
+     configurations,
+     and deployment artifacts,
+     \sysname recovers structured LLM integration behaviors and semantics.
+-Following the README screen, \sysname analyzed 3,631 candidates from the reported collection of 12,991 active OSS repositories. The resulting dataset contains 1,036 candidate repositories, including 1,006 with a High confidence label.
+-Python projects account for 90.6\% of the candidate dataset. The repository evidence documents deployment paths for local inference and cloud services, as well as configurable backends.
++In the December 2026 collection, the README screen selected \ScreenReadmeHits{} of \ScreenTotal{} repositories. Requiring boundaries on \texttt{yi}, \texttt{rag}, and \texttt{phi} removed \BoundLost{} matches on the same commits. The original cohort of 1,036 candidate repositories provides the evidence on functional roles and deployment paths, including separate model runtimes, cloud APIs, and configurable backends.
+ We believe this study lays a foundation for future research and community efforts toward understanding and governing emerging AI-native OSS ecosystems.--- a/Tex/dataavailability.tex
++++ b/Tex/dataavailability.tex
+@@ -1,4 +1,5 @@
+ All artifacts associated with this study, 
+     including the prototype implementation of \sysname, experimental datasets, benchmark annotations, and experimental environments, have been made available through an anonymous artifact repository~\cite{anonymous_atlas} to support reproducibility and evaluation during the review process.
+ Upon publication,
+-    we will further release the complete artifacts and supporting materials as open-source resources for the research community.+    we will further release the complete artifacts and supporting materials as open-source resources for the research community.
++The December collection is documented in the accompanying source package. The repository-level CSV records GitHub IDs, default-branch commit hashes, and screening outcomes. The file index records sampled paths and Git blob identifiers. The marker table gives the dependency field or source line for each match. The included Python scripts regenerate the December figure, tables, and manuscript counts.
+--- a/Tex/discussion.tex
++++ b/Tex/discussion.tex
+@@ -76,6 +76,7 @@
+ \vspace{0.05cm}
+ \noindent
+ \textbf{Limitations and Future Work.}
++The December counts measure keyword and static file evidence. Root-level manifests and shallow source sampling favor projects that expose their dependencies at the top of the tree. A declaration may support an optional feature, and an import may occur in an example or test. Establishing runtime use requires further evidence. The original 3,631 screening decisions are unavailable at repository level, which precludes attributing the difference between the two candidate totals to a change in LLM adoption.
+ % This study still has several limitations.
+ Some LLM functionality may remain difficult to identify due to implicit invocation or encapsulated external services,
+     while the current security and license analyses still partly rely on rule-based heuristics and manual validation.
+--- a/Tex/experiments.tex
++++ b/Tex/experiments.tex
+@@ -16,7 +16,7 @@
+     % \item \textbf{RQ3: Usage and Deployment Patterns.}
+     % How are LLM components used and deployed in open-source projects, and what common patterns emerge?
+     \item \textbf{RQ2: Adoption Landscape.}
+-    What is the prevalence and functional distribution of LLM component adoption in open-source software?
++    How often does the README screen select repositories in each language, and which functional roles occur in the original candidate cohort?
+ 
+     \item \textbf{RQ3: Implementation Patterns.}
+     What are the implementation and deployment patterns of LLM components in open-source software?
+@@ -84,13 +84,9 @@
+ 
+ % The dataset contains 52 repository-level relevance labels (46 positive and 6 negative repositories), 155 function annotations across 15 categories, 105 load-mode annotations across four categories, and 106 API-supplier annotations covering eight suppliers, which serve as the ground truth for evaluating \sysname.
+ 
+-    \item \textbf{In-the-Wild Dataset:} 
+-    We collect open-source projects from GitHub with more than 1,000 stars and at least one update in the past three years. 
+-    Prior studies on multilingual code generation have commonly evaluated LLM-based programming capabilities across mainstream language ecosystems, including Python, Java, and C++~\cite{gorostidi2024representative};
+-    accordingly, 
+-        this study focuses on projects implemented in these programming languages.
+-    The data is obtained via the GitHub REST API~\cite{github-rest-api}. To identify projects that potentially incorporate LLM components, we perform keyword-based filtering on \texttt{README.md} files using a curated set of LLM-related terms as shown in Table~\ref{tab:ai_keywords}, which serves as an initial step to construct a candidate set.
+-    The README screen retained 3,631 candidates from the reported collection of 12,991 repositories. These 3,631 candidates formed the input to \sysname.
++    \item \textbf{In-the-Wild Dataset.}
++    We repeated the GitHub collection on 1 December 2026. Eligible public repositories had at least 1,000 stars, appeared in a Python, Java, or C++ language search, and had a most recent push between 1 December 2023 and 1 December 2026 (UTC dates, inclusive). We partitioned the GitHub REST searches~\cite{github-rest-api} by star count to accommodate the search result limit and deduplicated by GitHub repository ID.
++    For each repository, we recorded the default-branch commit and screened up to 500,000 bytes of README text using the terms in Table~\ref{tab:ai_keywords}. The released matcher uses case-insensitive substring matching. In a sensitivity analysis we required the characters immediately before and after \texttt{yi}, \texttt{rag}, or \texttt{phi}, when present, to fall outside the ASCII letters and digits. We retained the original matching rule for all other terms. We report the README screen and the released implementation's additional matches in repository names or topics. The original study reported 3,631 candidates from 12,991 repositories at the screening stage and retained 1,036 candidates after \sysname analysis. We inspected the December candidates at their recorded commits, following the released fetcher's scope of 11 named root manifests and up to ten source files from the root and its immediate \texttt{src} directory. We scanned the first 400,000 bytes of each selected file. A second, narrower rule accepted named LLM-related packages in dependency declarations or named SDK and runtime imports in parsed source. The artifact lists the package names, import forms, and evidence locations. Development and optional dependencies count as declarations. The original cohort supplies the functional, deployment, supplier, historical, and risk analyses.
+ \end{itemize}
+ 
+ \vspace{0.05cm}
+@@ -367,85 +363,33 @@
+ % \dk{TBD...}
+ 
+ 
+-\subsection{RQ2: Adoption Landscape}
+-From this section,
+-we apply \sysname to analyze 3,631 open-source software projects in the in-the-wild dataset, 
+-    which were filtered from an initial collection of 12,991 repositories using LLM-related keywords, to identify LLM-enabled software and their implementation characteristics. 
+-Finally,
+-    \sysname identified 1,036 candidate LLM-enabled projects.
+-
+-
+-% For the 3,631 projects in the in-the-wild dataset obtained through keyword-based pre-filtering, 
+-%     we further apply \sysname and identify 1,036 projects that actually incorporate LLM components, which form the basis for all subsequent analyses.
+-% Finally,
+-%     we manually verify these results and confirm 1,006 projects as valid instances, which form the basis for all subsequent analyses.
+-
+-\vspace{0.05cm}
+-\noindent
+-\textbf{(1) Overall Adoption Prevalence.}
+-The 1,036 candidate outputs represent 7.97\% of the reported initial collection (1,036/12,991). Of the candidate outputs, 1,006 carry a High confidence label, 29 carry a Low label, and one carries a Medium label.
+-% Totally, 
+-%     we identify 1,036 projects that incorporate LLM components.
+-% These projects are all actively maintained within the past three years and have more than 1,000 stars,
+-%     indicating their popularity. 
+-% Compared to the total number of projects that satisfy the same criteria (i.e., \dk{put the number here}),
+-%     the proportion of projects incorporating LLM components is 1,036/\dk{xxx}\zd{39076}, approximately \dk{xxx}\zd{2.65\%}.
+-
+-% Although this proportion remains relatively small, considering that ChatGPT was introduced on November 30,2022~\cite{openai_chatgpt_2022}, which significantly accelerated the public adoption of LLM-based applications.their presence in a substantial number of actively maintained and popular open-source projects suggests a rapidly growing adoption trend in the OSS ecosystem.
+-
+-
+-\begin{figure}[t]
++\subsection{RQ2: Repository Screening and Functional Roles}
++
++\textbf{(1) December 2026 repository screen.}
++On 1 December, \ScreenReadmes{} of the \ScreenTotal{} eligible repositories had a retrievable README at the recorded commit. The other \ScreenMissing{} had no README. Using all eligible repositories as the denominator, the README screen retained \ScreenReadmeHits{} (\ScreenReadmePct{}). Including repository names and topics added \ScreenExtra{} candidates, bringing the combined count to \ScreenExtended{} (Table~\ref{tab:dec-screening}).
++
++\input{Tables/december_screening}
++
++\noindent
++\textbf{(2) Language and keyword composition.}
++Figure~\ref{fig:rq2-repo-pies} compares the two README screens on the same commits. Of the \ScreenShortHits{} candidates that matched only \texttt{yi}, \texttt{rag}, or \texttt{phi}, just \BoundShort{} retained a match after applying the boundary rule. In 17 of these, the full matcher recovered an overlapping \texttt{agent} match previously consumed by \texttt{rag}. The overall count fell from \ScreenReadmeHits{} (\ScreenReadmePct{}) to \BoundTotal{} (\BoundPct{}). Ordinary project vocabulary explains some of this sensitivity. For example, \texttt{coverage} contains \texttt{rag} and \texttt{graphics} contains \texttt{phi}. Python still had the highest match rate under the revised rule.
++
++\begin{figure}[tb]
+   \centering
+-  \begin{subfigure}{0.49\linewidth}
+-    \centering
+-    \includegraphics[width=\linewidth]{Figures/RQ2_all_repo_pies.png}
+-    \caption{Language distribution of all repositories.}
+-    \label{fig:rq2-all-repo-pies}
+-  \end{subfigure}
+-  \hfill
+-  \begin{subfigure}{0.49\linewidth}
+-    \centering
+-    \includegraphics[width=\linewidth]{Figures/RQ2_llm_repo_pies.png}
+-    \caption{LLM-enabled repository distribution.}
+-    \label{fig:rq2-llm-repo-pies}
+-  \end{subfigure}
+-  \caption{Programming language distribution of all repositories and LLM-enabled repositories.}
++  \includegraphics[width=\linewidth]{Figures/december_screening.pdf}
++  \caption{Share of eligible repositories with a README keyword match in December 2026. Panel a uses the released substring matcher. Panel b adds alphanumeric boundaries to three short terms. Each pair of bars uses the same repositories and denominator within a language (Table~\ref{tab:dec-screening}).}
+   \label{fig:rq2-repo-pies}
+ \end{figure}
+ 
+-
+-\vspace{0.05cm}
+-\noindent
+-\textbf{(2) Language-wise Adoption Distribution.}
+-We further analyze the distribution of LLM-enabled projects across programming languages by comparing
+-    (i) the baseline distribution of Python, Java, and C/C++ repositories among the 12,991 active GitHub projects (updated within the past three years and having more than 1,000 stars) with 
+-    (ii) the 1,036 candidate repositories in the \sysname dataset.
+-
+-As shown in Figure~\ref{fig:rq2-repo-pies}, 
+-    Python, Java, and C/C++ constitute 55.9\%, 15.2\%, and 28.9\% of the overall project set, respectively, indicating that Python dominates the ecosystem, followed by C/C++, while Java is comparatively less common.
+-By contrast,
+-    the proportions among LLM-enabled projects shift to 90.6\%, 5.3\%, and 4.1\%, respectively, revealing a highly skewed distribution:
+-
+-\begin{itemize}
+-    \item \textbf{Python is substantially overrepresented.}
+-    Its proportion increases from 55.9\% to 90.6\%, reflecting the dominance of LLM frameworks and APIs in the Python ecosystem and its suitability for rapid AI-driven development.
+-
+-    \item \textbf{Java and C/C++ are comparatively underrepresented.}
+-    Although C/C++ exceeds Java in the baseline distribution (28.9\% vs. 15.2\%), it falls below Java among LLM-enabled projects (4.1\% vs. 5.3\%). This shift suggests that Java more naturally accommodates API-based LLM integration in server-side systems, whereas C/C++ is less aligned with prevailing LLM integration practices.
+-\end{itemize}
+-
+-We attribute this phenomenon primarily to the Python-centric nature of the current LLM ecosystem.
+-Most mainstream LLM frameworks,
+-    inference toolchains~\cite{wolf2020transformers,kwon2023vllm}, and agent ecosystems~\cite{yao2023react,wu2023autogen} are built around Python, while LLM functionalities in OSS are typically realized through high-level mechanisms such as API invocation, workflow orchestration, and RAG pipelines, which naturally align with Python and Java-based backend systems. 
+-In contrast,
+-    C/C++ projects are more commonly associated with system-level and performance-critical software, making them less compatible with prevailing LLM integration practices.
+-Even when LLM capabilities are adopted,
+-    integration is often delegated to external Python services rather than embedded directly into core C/C++ codebases.
+-
+-
+-\vspace{0.05cm}
+-\noindent
+-\textbf{(3) Functional Distribution of LLM-Enabled OSS.}
++\vspace{0.05cm}
++\noindent
++\textbf{(3) Dependency and source evidence at the December commits.}
++Across \ScreenExtended{} candidates, the sampling rule retrieved \ImplFiles{} files from \ImplCovered{} repositories. The released substring rule matched a manifest or source file in \ImplBroad{} candidates. The named-package rule identified \ImplManifest{} repositories with a dependency declaration and \ImplSource{} with a source import. The two sets overlapped in \ImplBoth{} repositories, giving \ImplAny{} distinct candidates with either marker (Table~\ref{tab:dec-implementation}). A marker appeared in \ImplShortPct{} of the short-term-only group and \ImplOtherPct{} of the other README candidates. Among the \BoundLost{} README candidates removed by the three-term boundary rule, \ImplBoundaryLost{} had a declaration or import in the sampled files. For example, \texttt{Netflix/dispatch} listed \texttt{openai} as a project dependency, while \texttt{gunthercox/ChatterBot} listed it in an optional development group.
++
++\input{Tables/december_implementation}
++
++\noindent
++\textbf{(4) Functional roles in the original cohort.}
+ As shown in Figure~\ref{fig:rq2-language-function}, 
+     the eight displayed roles contribute 4,262 Python, 181 Java, and 167 C++ repository--role pairs. Across all 17 roles in the stored 974-repository table, the respective totals are 4,929, 209, and 187. 
+ Python projects broadly cover major functionality categories, including 
+@@ -495,7 +439,7 @@
+ \begin{figure}[t]
+   \centering
+   \includegraphics[width=0.95\textwidth]{Figures/figure3_recomputed.pdf}
+-  \caption{Repository counts for eight function roles in the stored function table. The table covers 896 Python, 41 Java, and 37 C++ repositories. A repository may contribute to multiple roles.}
++  \caption{Original cohort. Repository counts for eight function roles in the stored function table. The table covers 896 Python, 41 Java, and 37 C++ repositories. A repository may contribute to multiple roles.}
+   \label{fig:rq2-language-function}
+ \end{figure}
+ 
+@@ -511,7 +455,7 @@
+ 
+ \vspace{0.05cm}
+ \noindent
+-\textbf{(4) Geographic Distribution of LLM-Integrated OSS.}
++\textbf{(5) Geographic distribution in the original cohort.}
+ We further analyze the geographic distribution of LLM-integrated OSS repositories. Among the 792 repositories with valid country metadata, China and the United States account for 45.1\% and 31.9\%, respectively, substantially exceeding all other countries. France (5.3\%), Japan (5.1\%), Singapore (4.2\%), Germany (3.8\%), India (3.4\%), and Korea (1.3\%) contribute comparatively smaller shares. These results reveal a highly concentrated geographic distribution, with China and the United States jointly dominating the current LLM-integrated OSS ecosystem.
+ 
+ We attribute this concentration primarily to the distribution of AI models, cloud platforms, and AI infrastructure within the current LLM ecosystem. China and the United States host a large proportion of major model providers, cloud services, and open-source AI communities, while also playing central roles in LLM frameworks, inference services, and agent ecosystems. Although global participation is increasing, the current LLM-driven OSS ecosystem remains concentrated around a small number of leading countries.
+@@ -592,7 +536,7 @@
+ \subsection{RQ3: Implementation Patterns}
+ \label{subsec:rq3}
+ 
+-We analyze implementation evidence in the 1,036 candidate repositories identified by \sysname,
++We analyze implementation evidence in the 1,036 candidate repositories from the original study with \sysname,
+     focusing on LLM deployment modes and LLM service suppliers.
+     % , and (3) regional variations in implementation distributions.
+ 
+@@ -655,7 +599,7 @@
+ \begin{figure}[t]
+   \centering
+   \includegraphics[width=0.82\linewidth]{Figures/RQ3_vendors_top.png}
+-  \caption{Distribution of major API suppliers among cloud-based LLM-enabled OSS repositories.}
++  \caption{Major API suppliers in the original study of cloud-based LLM-enabled repositories.}
+   \label{fig:rq3_vendors}
+ \end{figure}
+ 
+@@ -856,7 +800,7 @@
+   \end{subfigure}
+   \vspace{-0.5em}
+ 
+-  \caption{Evolution of LLM-enabled OSS and deployment modes.}
++  \caption{Deployment trends reported in the original study (2022--2025).}
+   \label{fig:rq4-loadmode-trend}
+ \end{figure}
+ 
+@@ -922,7 +866,7 @@
+ \begin{figure}[t]
+   \centering
+   \includegraphics[width=0.9\linewidth]{Figures/RQ4_qtr_metrics_trend_cumulative.png}
+-  \caption{Temporal evolution of cloud-API supplier concentration.}
++  \caption{Cloud-API supplier concentration reported in the original study (2023--2025).}
+   \label{fig:rq4_trend}
+ \end{figure}
+ 
+@@ -1048,7 +992,7 @@
+ 
+ 
+ \subsection{RQ5: Security and Compliance Risks.}
+-\emph{Revision note. The submitted case totals require reconciliation with the repository-level audit ledger and the available maintainer correspondence.}
++\emph{Revision note. The original study supplies the case totals, which require reconciliation with the repository-level audit ledger and the available maintainer correspondence.}
+ To assess the security and license compatibility of LLM component usage in OSS,
+     we focus on two prevalent issues in the open-source ecosystem and conduct a systematic analysis of the identified projects: 
+     plaintext API credential leakage, and license compliance risks.
+--- a/Tex/implementation_numbers.tex
++++ b/Tex/implementation_numbers.tex
+@@ -0,0 +1,13 @@
++\newcommand{\ImplAny}{1,258}
++\newcommand{\ImplFiles}{29,175}
++\newcommand{\ImplCovered}{9,428}
++\newcommand{\ImplManifest}{1,159}
++\newcommand{\ImplSource}{246}
++\newcommand{\ImplBoth}{147}
++\newcommand{\ImplBoundaryLost}{25}
++\newcommand{\ImplShort}{26}
++\newcommand{\ImplOther}{1,228}
++\newcommand{\ImplZero}{2,299}
++\newcommand{\ImplBroad}{6,496}
++\newcommand{\ImplShortPct}{0.52\%}
++\newcommand{\ImplOtherPct}{18.52\%}
+--- a/Tex/introduction.tex
++++ b/Tex/introduction.tex
+@@ -77,10 +77,7 @@
+ 
+ Building upon \sysname,
+     we evaluate its effectiveness on repository-scale LLM integration analysis, showing that it accurately recovers fine-grained LLM usage information from real-world OSS repositories and consistently outperforms both rule-based and vanilla LLM-based approaches.
+-We apply \sysname to the 3,631 repositories retained by the reported README screen of 12,991 active GitHub repositories. The candidate dataset contains 1,036 repositories, 1,006 of which carry a High confidence label.
+-Based on the recovered repositories,
+-    we further analyze the adoption landscape, deployment paradigms, provider ecosystems, and evolution dynamics of LLM-integrated OSS.
+-The repository evidence describes function roles across programming languages and supported deployment modes.
++The original study retained 1,036 candidate repositories for downstream analysis. On 1 December 2026, we repeated the repository collection and README screen. Of \ScreenTotal{} eligible repositories, \ScreenReadmeHits{} matched the keyword list. We examine how three short terms affect candidate counts across languages and which candidates expose named LLM-related packages in manifests or source. The original cohort supplies the deployment and supplier findings.
+ The contributions of this study are summarized as follows:
+ 
+ 
+--- a/Tex/screening_numbers.tex
++++ b/Tex/screening_numbers.tex
+@@ -0,0 +1,13 @@
++\newcommand{\ScreenTotal}{15,299}
++\newcommand{\ScreenReadmes}{15,272}
++\newcommand{\ScreenMissing}{27}
++\newcommand{\ScreenReadmeHits}{11,655}
++\newcommand{\ScreenShortHits}{5,025}
++\newcommand{\ScreenExtra}{72}
++\newcommand{\ScreenExtended}{11,727}
++\newcommand{\BoundTotal}{6,717}
++\newcommand{\BoundShort}{87}
++\newcommand{\BoundLost}{4,938}
++\newcommand{\BoundPct}{43.9\%}
++\newcommand{\ScreenReadmePct}{76.2\%}
++\newcommand{\ScreenShortPct}{43.1\%}

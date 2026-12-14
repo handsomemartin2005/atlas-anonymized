@@ -1,0 +1,1217 @@
+[
+  {
+    "key": "2noise/chattts",
+    "commit": "77b89ee281cd479f5b1a787ada330dc975ca1f2a",
+    "input_hash": "5bfeef47e5572572435e87b94293837f8f6022340fab90862d2fb457f12f77ab",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "1",
+      "2"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 5772,
+      "completion_tokens": 241,
+      "total_tokens": 6013,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 221
+      }
+    }
+  },
+  {
+    "key": "all-hands-ai/openhands",
+    "commit": "9aa6c2c3643b27ba617797cef9a51527dcef4330",
+    "input_hash": "314bac09fbe0d225049750af713bf5f8e521057da29599f00c4e61cff94725d7",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 5990,
+      "completion_tokens": 338,
+      "total_tokens": 6328,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 311
+      }
+    }
+  },
+  {
+    "key": "andrewyng/translation-agent",
+    "commit": "e0fc605acbb5d78cb7a58a98bc8bd8f0056df49c",
+    "input_hash": "950d5515c9b59916d38bdd8abeb2497ccc3ebe8704cfa4f3c28d367ce7035754",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [
+      "3"
+    ],
+    "usage": {
+      "prompt_tokens": 19658,
+      "completion_tokens": 240,
+      "total_tokens": 19898,
+      "completion_tokens_details": {
+        "reasoning_tokens": 219
+      }
+    }
+  },
+  {
+    "key": "artrajz/vits-simple-api",
+    "commit": "c3d179ffabff711e6697c6eb16298ac66a250406",
+    "input_hash": "9506c1f797e0eb79c4c2c96dc3634065afd57a3da82fc9b87a70bb390f125473",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "4"
+    ],
+    "rules": [],
+    "refined": [
+      "2",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20082,
+      "completion_tokens": 179,
+      "total_tokens": 20261,
+      "completion_tokens_details": {
+        "reasoning_tokens": 157
+      }
+    }
+  },
+  {
+    "key": "binary-husky/gpt_academic",
+    "commit": "d6bde0fa54373309bd05823a49bda8da019d2c77",
+    "input_hash": "1eb26229874ea824580b48592a366077fb82a6dfc7d12311b7b8585fa14ecd9f",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 6567,
+      "completion_tokens": 249,
+      "total_tokens": 6816,
+      "completion_tokens_details": {
+        "reasoning_tokens": 216
+      }
+    }
+  },
+  {
+    "key": "blinkdl/ai-writer",
+    "commit": "d7e23c7ffb42fdde3fd14c88abb4d865544d88a4",
+    "input_hash": "62adc76fb662b7acc99f0d5dd97c8a35313fe4a1638bae499180ac1331357435",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "1",
+      "2"
+    ],
+    "rules": [
+      "1",
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 20451,
+      "completion_tokens": 210,
+      "total_tokens": 20661,
+      "completion_tokens_details": {
+        "reasoning_tokens": 190
+      }
+    }
+  },
+  {
+    "key": "browser-use/browser-use",
+    "commit": "211fd14d6db10abbe843c2da8b567274776910f0",
+    "input_hash": "c6f6f81a60330c194333899f3de90b8b4ffd3c6d1be8aa33ac279dff7446c7d8",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19964,
+      "completion_tokens": 220,
+      "total_tokens": 20184,
+      "completion_tokens_details": {
+        "reasoning_tokens": 193
+      }
+    }
+  },
+  {
+    "key": "casia-iva-lab/anomalygpt",
+    "commit": "f21c51b93de1094440172051e48f114fb630a389",
+    "input_hash": "5e2be8cf6c900738cfcbae27e910d8a9ba76fd5992778710490802b4ca3e1c9f",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "1",
+      "2"
+    ],
+    "rules": [],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 5591,
+      "completion_tokens": 152,
+      "total_tokens": 5743,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 130
+      }
+    }
+  },
+  {
+    "key": "cjangcjengh/moegoe",
+    "commit": "60c8e750e5a0a0bf2a8f5edf839702257084c688",
+    "input_hash": "869eb42f828af49d8167ab7c580cb7bf43e65d914bd0232b19356ed727ea7e93",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "1",
+      "2"
+    ],
+    "rules": [],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 19993,
+      "completion_tokens": 116,
+      "total_tokens": 20109,
+      "completion_tokens_details": {
+        "reasoning_tokens": 98
+      }
+    }
+  },
+  {
+    "key": "codelion/optillm",
+    "commit": "11c83e3e9cbbb3ff25ec0266bca7d44666be251e",
+    "input_hash": "742ccec9305ff9cd1584ed2f3a1385eaa983d6a161f268df80bb6c458bf631f6",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2",
+      "3"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20089,
+      "completion_tokens": 172,
+      "total_tokens": 20261,
+      "completion_tokens_details": {
+        "reasoning_tokens": 143
+      }
+    }
+  },
+  {
+    "key": "cvs-health/uqlm",
+    "commit": "f54f0c26fd6f5ec88039670c28e4692bae0b8c1d",
+    "input_hash": "c4a48bb963a56f88bd203910375b92f490314eb8349d092e3ba91d2fdfe34cde",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19780,
+      "completion_tokens": 324,
+      "total_tokens": 20104,
+      "completion_tokens_details": {
+        "reasoning_tokens": 297
+      }
+    }
+  },
+  {
+    "key": "darrenburns/elia",
+    "commit": "3236532d20370317819d7023b832e9064c0e6eb0",
+    "input_hash": "821576ebb10b0cc5fec103b7385ed31412230846f967d03cb15c83cf2c61e32b",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2",
+      "3"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 5741,
+      "completion_tokens": 82,
+      "total_tokens": 5823,
+      "completion_tokens_details": {
+        "reasoning_tokens": 55
+      }
+    }
+  },
+  {
+    "key": "ddean2009/moneyprinterplus",
+    "commit": "d2c6f397731586de6cdcfed2e325fa68e74e3959",
+    "input_hash": "90130b71238b1e6d13a25de92fecafae15e325455aa63e67c00d948e1efe670d",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2",
+      "4"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20458,
+      "completion_tokens": 198,
+      "total_tokens": 20656,
+      "completion_tokens_details": {
+        "reasoning_tokens": 169
+      }
+    }
+  },
+  {
+    "key": "deepseek-ai/deepseek-v3",
+    "commit": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
+    "input_hash": "02a4a1f9984043ef345e2efa53e8acfafbc73f911ffc19209925ba6708fbe7a3",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 19525,
+      "completion_tokens": 134,
+      "total_tokens": 19659,
+      "completion_tokens_details": {
+        "reasoning_tokens": 114
+      }
+    }
+  },
+  {
+    "key": "deepsense-ai/ragbits",
+    "commit": "32074a71324239ba677234a67737ed65fb678eeb",
+    "input_hash": "41c2ee1875183cf300cb63425a35da43278e949c77d30f9acf1d2cd793c6c247",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 6056,
+      "completion_tokens": 177,
+      "total_tokens": 6233,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 148
+      }
+    }
+  },
+  {
+    "key": "dmayboroda/minima",
+    "commit": "e6cc03f38be4c1019987aeb9ef8b6cf3ab5634a5",
+    "input_hash": "bb74788e9070a181adc8d74d9bdff3bc1d20d9ff0bff6f08f01c6ae4f3553cdd",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2",
+      "4"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19472,
+      "completion_tokens": 139,
+      "total_tokens": 19611,
+      "completion_tokens_details": {
+        "reasoning_tokens": 110
+      }
+    }
+  },
+  {
+    "key": "doriandarko/make-it-heavy",
+    "commit": "d293cce8b8546cc082fb94b21af5b7626521d810",
+    "input_hash": "a027f0cad9337453b05e6e7cd349d106714dc5343bca9f275f4304773152af0c",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3"
+    ],
+    "usage": {
+      "prompt_tokens": 19820,
+      "completion_tokens": 440,
+      "total_tokens": 20260,
+      "completion_tokens_details": {
+        "reasoning_tokens": 420
+      }
+    }
+  },
+  {
+    "key": "e2b-dev/open-computer-use",
+    "commit": "ee1025911c36e1f28bb3400c7d81170a8482f35d",
+    "input_hash": "1ae7f13bf33c0fd017a50285b08093f5a9bbbc39a03be01e82c90391f58eb265",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19971,
+      "completion_tokens": 119,
+      "total_tokens": 20090,
+      "completion_tokens_details": {
+        "reasoning_tokens": 88
+      }
+    }
+  },
+  {
+    "key": "farizrahman4u/loopgpt",
+    "commit": "17eb6ecc4e20590aaf03714f2a1f9f6b726ef253",
+    "input_hash": "f0aa7009348fdcc783ab15b023aa8b0de3adda21bd416750875c62f51748206e",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19634,
+      "completion_tokens": 128,
+      "total_tokens": 19762,
+      "completion_tokens_details": {
+        "reasoning_tokens": 105
+      }
+    }
+  },
+  {
+    "key": "foundationagents/metagpt",
+    "commit": "11cdf466d042aece04fc6cfd13b28e1a70341b1f",
+    "input_hash": "cea1c384cd8c7e3f4cde6b4a01cfa5f381b35e5a174846e5a5dc957abb286eac",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2",
+      "3"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20365,
+      "completion_tokens": 549,
+      "total_tokens": 20914,
+      "completion_tokens_details": {
+        "reasoning_tokens": 516
+      }
+    }
+  },
+  {
+    "key": "getzep/graphiti",
+    "commit": "700953e0850d582763017d51e2ed674ff10fbc8a",
+    "input_hash": "2c44ae0b031f199f99335274056f97d859d7c26ad40d9f7d883ce85da95b24d2",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2",
+      "3",
+      "4"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20211,
+      "completion_tokens": 264,
+      "total_tokens": 20475,
+      "completion_tokens_details": {
+        "reasoning_tokens": 231
+      }
+    }
+  },
+  {
+    "key": "ggml-org/llama.cpp",
+    "commit": "441d0459869d534e94919e61c2193b4b7e8ef4a4",
+    "input_hash": "08bf3393b9bf94ba8ac5e7ad3faa78331cd0946cb29e36f2d85f937134640e5c",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 6405,
+      "completion_tokens": 71,
+      "total_tokens": 6476,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 51
+      }
+    }
+  },
+  {
+    "key": "h2oai/h2ogpt",
+    "commit": "5af700f5bdd155816de33cf95a41ced8393c48dc",
+    "input_hash": "ee5c5081f8cd50217d834107a39f75e2f783673d054b5d226aa80dad2eb2c19e",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 6093,
+      "completion_tokens": 188,
+      "total_tokens": 6281,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 147
+      }
+    }
+  },
+  {
+    "key": "hitsz-tmg/filmagent",
+    "commit": "16c1ce0b553e30eff90ff1274e8a8a63c1d548a3",
+    "input_hash": "d4e0a7877eb7a48878368a798a8c2230c0555f8fa5f4193f5b932fd5eb18446d",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19589,
+      "completion_tokens": 184,
+      "total_tokens": 19773,
+      "completion_tokens_details": {
+        "reasoning_tokens": 157
+      }
+    }
+  },
+  {
+    "key": "landing-ai/vision-agent",
+    "commit": "545651c8899a81f49fbfa2fac797111e5f0a6be3",
+    "input_hash": "4355a4107f38ab17d10f412e5d1eaba5845a18772e174e735e1f3d93bc4cf63b",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 5668,
+      "completion_tokens": 260,
+      "total_tokens": 5928,
+      "completion_tokens_details": {
+        "reasoning_tokens": 235
+      }
+    }
+  },
+  {
+    "key": "langchain-ai/langmem",
+    "commit": "4beb9c36a40953f09357e5b2dd62ecc726f22d13",
+    "input_hash": "5da033a6b10fb7595e7e0c16862a483688435218cb827d88c8479bcd34b9ffc8",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19668,
+      "completion_tokens": 118,
+      "total_tokens": 19786,
+      "completion_tokens_details": {
+        "reasoning_tokens": 89
+      }
+    }
+  },
+  {
+    "key": "langflow-ai/langflow",
+    "commit": "11a933756e089f53154fa58a9228a6fc938381af",
+    "input_hash": "af0537ae14881137b54582846c34fc0713834aa680bb1037f176451f476bad91",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 5705,
+      "completion_tokens": 198,
+      "total_tokens": 5903,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 163
+      }
+    }
+  },
+  {
+    "key": "mcp-use/mcp-use",
+    "commit": "bc8fb6f30bdf026419f5b12d6984dc43be7d7653",
+    "input_hash": "4d11eaad3799778a15218b02708ccc0cd138f79e1fcf7314d3e21f770a9c6509",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [],
+    "usage": {
+      "prompt_tokens": 19460,
+      "completion_tokens": 239,
+      "total_tokens": 19699,
+      "completion_tokens_details": {
+        "reasoning_tokens": 222
+      }
+    }
+  },
+  {
+    "key": "meta-llama/llama",
+    "commit": "689c7f261b9c5514636ecc3c5fefefcbb3e6eed7",
+    "input_hash": "200a1e31dd708b57753ba0c5f74c4e139ab03ebc509a969ee052abe7bcb87c33",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "1",
+      "2"
+    ],
+    "rules": [],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 5826,
+      "completion_tokens": 74,
+      "total_tokens": 5900,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 56
+      }
+    }
+  },
+  {
+    "key": "microsoft/prompty",
+    "commit": "a4e8dcd2d79d641bb6bb52eb3177777fc55129cb",
+    "input_hash": "e5abc7fd2acb675d9c09720e35c5ff0d9fc6e2b75b00d00089236632b33d529f",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3",
+      "4"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19488,
+      "completion_tokens": 79,
+      "total_tokens": 19567,
+      "completion_tokens_details": {
+        "reasoning_tokens": 56
+      }
+    }
+  },
+  {
+    "key": "microsoft/rd-agent",
+    "commit": "484776c211e4fbbeef03e0ec00d6bbee7362a4f4",
+    "input_hash": "79a363274881fec94c462f7addd2bc0b05fd2db5210e0aef0326aeb7b51ba812",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20162,
+      "completion_tokens": 107,
+      "total_tokens": 20269,
+      "completion_tokens_details": {
+        "reasoning_tokens": 78
+      }
+    }
+  },
+  {
+    "key": "modelscope/data-juicer",
+    "commit": "be927387b2455e003ee7d5078485e34de81fbc0c",
+    "input_hash": "5fd838cba485301d7929178e3e60cd15e5351f4f03ffa5087e6eb3191c6dcd6d",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20109,
+      "completion_tokens": 831,
+      "total_tokens": 20940,
+      "completion_tokens_details": {
+        "reasoning_tokens": 805
+      }
+    }
+  },
+  {
+    "key": "msoedov/agentic_security",
+    "commit": "a308fe48257b374000fc1e6765361a73f7e6cc7c",
+    "input_hash": "8bf0132782a1a273f797fa3e8eaccefd0e78ed442c8849e4b6653cc51a9aea59",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19714,
+      "completion_tokens": 257,
+      "total_tokens": 19971,
+      "completion_tokens_details": {
+        "reasoning_tokens": 228
+      }
+    }
+  },
+  {
+    "key": "nomic-ai/gpt4all",
+    "commit": "b666d16db5aeab8b91aaf7963adcee9c643734d7",
+    "input_hash": "f16717249c338f1af0f32e7a0a225ede18e19dfb7b77627f0630cafb6c6429a1",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "4"
+    ],
+    "rules": [
+      "1",
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 19537,
+      "completion_tokens": 217,
+      "total_tokens": 19754,
+      "completion_tokens_details": {
+        "reasoning_tokens": 195
+      }
+    }
+  },
+  {
+    "key": "openai/whisper",
+    "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+    "input_hash": "cb5737f5dff90c1fc9e4f4f41aabaf3e14b0f7ce58bdf0321136d93c516b7bab",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "1",
+      "2"
+    ],
+    "rules": [],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 19697,
+      "completion_tokens": 209,
+      "total_tokens": 19906,
+      "completion_tokens_details": {
+        "reasoning_tokens": 189
+      }
+    }
+  },
+  {
+    "key": "openbmb/agentcpm-gui",
+    "commit": "2168ae21b1bed1cdb88736d422934825795a9fd7",
+    "input_hash": "c2e9f25b070647ba9cf19ad12eeff9d40336f4623b30bd6316c1e82d6f56f9c5",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 5720,
+      "completion_tokens": 157,
+      "total_tokens": 5877,
+      "completion_tokens_details": {
+        "reasoning_tokens": 131
+      }
+    }
+  },
+  {
+    "key": "opendcai/dataflow",
+    "commit": "bd91976d78dd088c27efa1cc9ceab0674e7bf13f",
+    "input_hash": "7960d6575f268456cbf6b1ecfb44b5d00902529ea667c6360215dc679b881e59",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2",
+      "3"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 20237,
+      "completion_tokens": 403,
+      "total_tokens": 20640,
+      "completion_tokens_details": {
+        "reasoning_tokens": 370
+      }
+    }
+  },
+  {
+    "key": "openinterpreter/open-interpreter",
+    "commit": "c1723324cfd000481e3746b72d2d0143fab7ed25",
+    "input_hash": "a1e97471ff0d4100b08e13b25b991f98cccb23fe60371f02e4effebcd478c2c9",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "4"
+    ],
+    "refined": [
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19719,
+      "completion_tokens": 102,
+      "total_tokens": 19821,
+      "completion_tokens_details": {
+        "reasoning_tokens": 80
+      }
+    }
+  },
+  {
+    "key": "plasma-umass/chatdbg",
+    "commit": "8ca3cd61c000548596095c721faed8269c93cc39",
+    "input_hash": "b5e5599a630e7ccf03223e3be46aee28812e4a9693ac83102c80ffbb5c7aa837",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "3"
+    ],
+    "refined": [
+      "3"
+    ],
+    "usage": {
+      "prompt_tokens": 20136,
+      "completion_tokens": 103,
+      "total_tokens": 20239,
+      "completion_tokens_details": {
+        "reasoning_tokens": 82
+      }
+    }
+  },
+  {
+    "key": "qhjqhj00/memorag",
+    "commit": "7c23dfa855289a2a99fe72c98e024105196ce01e",
+    "input_hash": "395f175ae37f442de2ae06165c58387fd11ccffd867a429def9ef7442303f0ce",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3"
+    ],
+    "rules": [],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 5670,
+      "completion_tokens": 188,
+      "total_tokens": 5858,
+      "completion_tokens_details": {
+        "reasoning_tokens": 159
+      }
+    }
+  },
+  {
+    "key": "qwenlm/qwen2.5-math",
+    "commit": "a45202bd16f1ec06f433442dc1152d0074773465",
+    "input_hash": "07a4461fb78464054836421f15ab2cd645db9e80c4010fc72be6be0b7c295e94",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 19507,
+      "completion_tokens": 198,
+      "total_tokens": 19705,
+      "completion_tokens_details": {
+        "reasoning_tokens": 178
+      }
+    }
+  },
+  {
+    "key": "significant-gravitas/autogpt",
+    "commit": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
+    "input_hash": "c2f37beb14234a6acedb5c0c979ac0986411d8048e045d965e0ea89b6ece2dd5",
+    "group": "pilot16",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [],
+    "usage": {
+      "prompt_tokens": 19535,
+      "completion_tokens": 126,
+      "total_tokens": 19661,
+      "completion_tokens_details": {
+        "reasoning_tokens": 109
+      }
+    }
+  },
+  {
+    "key": "strnad/crewai-studio",
+    "commit": "8b123b34624f06c1630465fa23e537b02ecaa6eb",
+    "input_hash": "7afa0c53b447a7024e89c48b189becc9cff21c288920be0a61d6306ba7d12433",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 19850,
+      "completion_tokens": 136,
+      "total_tokens": 19986,
+      "completion_tokens_details": {
+        "reasoning_tokens": 105
+      }
+    }
+  },
+  {
+    "key": "wangrongsheng/xrayglm",
+    "commit": "a30173b61645fdc91eb746d17f8d85e909d08fdd",
+    "input_hash": "1ce3a0ffb38d7f827208df31a90c4f4439e1951720f61b390fc8d103bb7ebeec",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "2",
+      "3",
+      "4"
+    ],
+    "rules": [],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 20348,
+      "completion_tokens": 184,
+      "total_tokens": 20532,
+      "completion_tokens_details": {
+        "reasoning_tokens": 160
+      }
+    }
+  },
+  {
+    "key": "xtekky/gpt4free",
+    "commit": "940be805498fe21f0b97ce25f408e41df6553d7b",
+    "input_hash": "6e1a0a816402bad337d5f93ec32bb6d73ca7692a80a627853de0c0869153edf4",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "4"
+    ],
+    "refined": [
+      "2",
+      "3",
+      "4"
+    ],
+    "usage": {
+      "prompt_tokens": 5896,
+      "completion_tokens": 166,
+      "total_tokens": 6062,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 137
+      }
+    }
+  },
+  {
+    "key": "zstar1003/ragflow-plus",
+    "commit": "25adda5af65c9add0252358f6a9f329fcd831164",
+    "input_hash": "ce7eac315d20c2421034d9e9c216cca6a6de741280d65453f886347ce10d6ddc",
+    "group": "additional30",
+    "model": "gpt-6-sol",
+    "reference": [
+      "3",
+      "4"
+    ],
+    "rules": [
+      "2"
+    ],
+    "refined": [
+      "2"
+    ],
+    "usage": {
+      "prompt_tokens": 6516,
+      "completion_tokens": 223,
+      "total_tokens": 6739,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 201
+      }
+    }
+  }
+]

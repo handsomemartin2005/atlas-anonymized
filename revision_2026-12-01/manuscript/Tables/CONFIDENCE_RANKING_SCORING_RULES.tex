@@ -1,0 +1,22 @@
+\begin{table}[t]
+  \centering
+  \small
+  \caption{Confidence scoring rules.}
+  \label{tab:confidence-scoring}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{p{0.34\linewidth} p{0.24\linewidth} p{0.22\linewidth}}
+    \toprule
+    \textbf{Dimension / Variable} & \textbf{Rule} & \textbf{Increment} \\
+    \midrule
+    Static evidence present & $3\cdot \mathbf{1}[H_s>0]$ & +3 (one-time) \\
+    Static hits $H_s$       & $2\cdot \min(H_s,3)$       & +2 per hit \\
+    Dynamic hits $H_c$      & $\min(H_c,2)$              & +1 per hit \\
+    Interactive hits $H_i$  & $3\cdot \min(H_i,5)$       & +3 per hit \\
+    Issue hit ratio $R_i$   & $2\cdot R_i$               & continuous \\
+    Freshness $\mathrm{Fr}$ & $\mathrm{Fr}$       & +1 (one-time) \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{2pt}
+  \parbox{0.96\linewidth}{\footnotesize\emph{Note.} Theoretical maximum row-wise contributions are $+3$, $+6$, $+2$, $+15$, $+2$, and $+1$, respectively.}
+\end{table}

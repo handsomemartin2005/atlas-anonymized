@@ -1,0 +1,297 @@
+{
+  "all46": {
+    "rules": {
+      "tp": 38,
+      "fp": 5,
+      "fn": 67,
+      "precision": 0.8837209302325582,
+      "recall": 0.3619047619047619,
+      "f1": 0.5135135135135135,
+      "per_label": {
+        "bundled_runtime": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.5,
+          "recall": 0.16666666666666666,
+          "f1": 0.25
+        },
+        "separate_runtime": {
+          "tp": 15,
+          "fp": 4,
+          "fn": 12,
+          "precision": 0.7894736842105263,
+          "recall": 0.5555555555555556,
+          "f1": 0.6521739130434783
+        },
+        "cloud_api": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 21,
+          "precision": 1.0,
+          "recall": 0.43243243243243246,
+          "f1": 0.6037735849056604
+        },
+        "configurable_backend": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 29,
+          "precision": 1.0,
+          "recall": 0.17142857142857143,
+          "f1": 0.2926829268292683
+        }
+      },
+      "macro_f1": 0.44965760619460177,
+      "exact_repos": 3
+    },
+    "refined": {
+      "tp": 80,
+      "fp": 7,
+      "fn": 25,
+      "precision": 0.9195402298850575,
+      "recall": 0.7619047619047619,
+      "f1": 0.8333333333333334,
+      "per_label": {
+        "bundled_runtime": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "separate_runtime": {
+          "tp": 23,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.7931034482758621,
+          "recall": 0.8518518518518519,
+          "f1": 0.8214285714285714
+        },
+        "cloud_api": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.8108108108108109,
+          "f1": 0.8955223880597015
+        },
+        "configurable_backend": {
+          "tp": 27,
+          "fp": 1,
+          "fn": 8,
+          "precision": 0.9642857142857143,
+          "recall": 0.7714285714285715,
+          "f1": 0.8571428571428571
+        }
+      },
+      "macro_f1": 0.6435234541577826,
+      "exact_repos": 21
+    },
+    "edits": {
+      "add_correct": 44,
+      "add_wrong": 3,
+      "remove_correct": 1,
+      "remove_wrong": 2
+    },
+    "tokens": 715134,
+    "paired_bootstrap_micro_f1_difference_95": [
+      0.2410393247319472,
+      0.40625248015873006
+    ]
+  },
+  "pilot16": {
+    "rules": {
+      "tp": 14,
+      "fp": 1,
+      "fn": 25,
+      "precision": 0.9333333333333333,
+      "recall": 0.358974358974359,
+      "f1": 0.5185185185185185,
+      "per_label": {
+        "bundled_runtime": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "separate_runtime": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.8333333333333334,
+          "recall": 0.5,
+          "f1": 0.625
+        },
+        "cloud_api": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 9,
+          "precision": 1.0,
+          "recall": 0.4375,
+          "f1": 0.6086956521739131
+        },
+        "configurable_backend": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 11,
+          "precision": 1.0,
+          "recall": 0.15384615384615385,
+          "f1": 0.26666666666666666
+        }
+      },
+      "macro_f1": 0.5001207729468599,
+      "exact_repos": 0
+    },
+    "refined": {
+      "tp": 30,
+      "fp": 3,
+      "fn": 9,
+      "precision": 0.9090909090909091,
+      "recall": 0.7692307692307693,
+      "f1": 0.8333333333333334,
+      "per_label": {
+        "bundled_runtime": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "separate_runtime": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8
+        },
+        "cloud_api": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.8125,
+          "f1": 0.896551724137931
+        },
+        "configurable_backend": {
+          "tp": 9,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.9,
+          "recall": 0.6923076923076923,
+          "f1": 0.782608695652174
+        }
+      },
+      "macro_f1": 0.8263868065967017,
+      "exact_repos": 6
+    },
+    "edits": {
+      "add_correct": 16,
+      "add_wrong": 2,
+      "remove_correct": 0,
+      "remove_wrong": 0
+    },
+    "tokens": 236855
+  },
+  "additional30": {
+    "rules": {
+      "tp": 24,
+      "fp": 4,
+      "fn": 42,
+      "precision": 0.8571428571428571,
+      "recall": 0.36363636363636365,
+      "f1": 0.5106382978723404,
+      "per_label": {
+        "bundled_runtime": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.5,
+          "recall": 0.16666666666666666,
+          "f1": 0.25
+        },
+        "separate_runtime": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 7,
+          "precision": 0.7692307692307693,
+          "recall": 0.5882352941176471,
+          "f1": 0.6666666666666666
+        },
+        "cloud_api": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 12,
+          "precision": 1.0,
+          "recall": 0.42857142857142855,
+          "f1": 0.6
+        },
+        "configurable_backend": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 18,
+          "precision": 1.0,
+          "recall": 0.18181818181818182,
+          "f1": 0.3076923076923077
+        }
+      },
+      "macro_f1": 0.4560897435897436,
+      "exact_repos": 3
+    },
+    "refined": {
+      "tp": 50,
+      "fp": 4,
+      "fn": 16,
+      "precision": 0.9259259259259259,
+      "recall": 0.7575757575757576,
+      "f1": 0.8333333333333334,
+      "per_label": {
+        "bundled_runtime": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "separate_runtime": {
+          "tp": 15,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.7894736842105263,
+          "recall": 0.8823529411764706,
+          "f1": 0.8333333333333334
+        },
+        "cloud_api": {
+          "tp": 17,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.8095238095238095,
+          "f1": 0.8947368421052632
+        },
+        "configurable_backend": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.8181818181818182,
+          "f1": 0.9
+        }
+      },
+      "macro_f1": 0.6570175438596492,
+      "exact_repos": 15
+    },
+    "edits": {
+      "add_correct": 28,
+      "add_wrong": 1,
+      "remove_correct": 1,
+      "remove_wrong": 2
+    },
+    "tokens": 478279
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "10.1145/3643991.3644907": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1145/3643991.3644907",
+    "title": "PeaTMOSS: A Dataset and Initial Analysis of Pre-Trained Models in Open-Source Software",
+    "abstract": "The development and training of deep learning models have become increasingly costly and complex. Consequently, software engineers are adopting pre-trained models (PTMs) for their downstream applications. The dynamics of the PTM supply chain remain largely unexplored, signaling a clear need for structured datasets that document not only the metadata but also the subsequent applications of these models. Without such data, the MSR community cannot comprehensively understand the impact of PTM adoption and reuse. This paper presents the PeaTMOSS dataset, which comprises metadata for 281,638 PTMs and detailed snapshots for all PTMs with over 50 monthly downloads (14,296 PTMs), along with 28,575 open-source software repositories from GitHub that utilize these models. Additionally, the dataset includes 44,337 mappings from 15,129 downstream GitHub repositories to the 2,530 PTMs they use. To enhance the dataset's comprehensiveness, we developed prompts for a large language model to automatically extract model metadata, including the model's training datasets, parameters, and evaluation metrics. Our analysis of this dataset provides the first summary statistics for the PTM supply chain, showing the trend of PTM development and common shortcomings of PTM package documentation. Our example application reveals inconsistencies in software licenses across PTMs and their dependent projects. PeaTMOSS lays the foundation for future research, offering rich opportunities to investigate the PTM supply chain. We outline mining opportunities on PTMs, their downstream usage, and cross-cutting questions. Our artifact is available at https://github.com/PurdueDualityLab/PeaTMOSS-Artifact. Our dataset is available at https://transfer.rcac.purdue.edu/file-manager?origin_id=ff978999-16c2-4b50-ac7a-947ffdc3eb1d&origin_path=%2F.",
+    "authors": [
+      "Wenxin Jiang",
+      "Jerin Yasmin",
+      "Jason Jones",
+      "Nicholas M. Synovic",
+      "Jiashen Kuo",
+      "Nathaniel Bielanski",
+      "Yuan Tian",
+      "George K. Thiruvathukal",
+      "James C. Davis"
+    ],
+    "year": 2024
+  },
+  "10.1109/ICSE55347.2025.00006": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1109/ICSE55347.2025.00006",
+    "title": "The Product Beyond the Model - An Empirical Study of Repositories of Open-Source ML Products",
+    "abstract": "Machine learning (ML) components are increasingly incorporated into software products for end-users, but developers face challenges in transitioning from ML prototypes to products. Academics have limited access to the source of commercial ML products, hindering research progress to address these challenges. In this study, first and foremost, we contribute a dataset of 262 open-source ML products for end users (not just models), identified among more than half a million ML-related projects on GitHub. Then, we qualitatively and quantitatively analyze 30 open-source ML products to answer six broad research questions about development practices and system architecture. We find that the majority of the ML products in our sample represent more startup-style development than reported in past interview studies. We report 21 findings, including limited involvement of data scientists in many open-source ML products, unusually low modularity between ML and non-ML code, diverse architectural choices on incorporating models into products, and limited prevalence of industry best practices such as model testing, pipeline automation, and monitoring. Additionally, we discuss seven implications of this study on research, development, and education, including the need for tools to assist teams without data scientists, education opportunities, and open-source-specific research for privacy-preserving telemetry.",
+    "authors": [
+      "Nadia Nahar",
+      "Haoran Zhang",
+      "Grace A. Lewis",
+      "Shurui Zhou",
+      "Christian Kästner"
+    ],
+    "year": 2025
+  },
+  "10.1109/ICSE55347.2025.00185": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1109/ICSE55347.2025.00185",
+    "title": "A Large-Scale Study of Model Integration in ML-Enabled Software Systems",
+    "abstract": "The rise of machine learning (ML) and its integration into software systems has drastically changed development practices. While software engineering traditionally focused on manually created code artifacts with dedicated processes and architectures, ML-enabled systems require additional data-science methods and tools to create ML artifacts-especially ML models and training data. However, integrating models into systems, and managing the many different artifacts involved, is far from trivial. ML-enabled systems can easily have multiple ML models that interact with each other and with traditional code in intricate ways. Unfortunately, while challenges and practices of building ML-enabled systems have been studied, little is known about the characteristics of real-world ML-enabled systems beyond isolated examples. Improving engineering processes and architectures for ML-enabled systems requires imnroving the empirical understanding of these systems. We present a large-scale study of 2,928 open-source ML-enabled software systems. We classified and analyzed them to determine system characteristics, model and code reuse practices, and architectural aspects of integrating ML models. Our findings show that these systems still mainly consist of traditional source code, and that ML model reuse through code duplication or pre-trained models is common. We also identified different ML integration patterns and related implementation practices. We hope that our results help improve practices for integrating ML models, bringing data science and software engineering closer together.",
+    "authors": [
+      "Yorick Sens",
+      "Henriette Knopp",
+      "Sven Matthias Peldszus",
+      "Thorsten Berger"
+    ],
+    "year": 2025
+  },
+  "10.1145/3605098.3636056": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1145/3605098.3636056",
+    "title": "A Large-Scale Study of ML-Related Python Projects",
+    "abstract": "The rise of machine learning (ML) for solving current and future problems increased the production of ML-enabled software systems. Unfortunately, standardized tool chains for developing, employing, and maintaining such projects are not yet mature, which can mainly be attributed to a lack of understanding of the properties of ML-enabled software. For instance, it is still unclear how to manage and evolve ML-specific assets together with other software-engineering assets. In particular, ML-specific tools and processes, such as those for managing ML experiments, are often perceived as incompatible with practitioners' software engineering tools and processes. To design new tools for developing ML-enabled software, it is crucial to understand the properties and current problems of developing these projects by eliciting empirical data from real projects, including the evolution of the different assets involved. Moreover, while studies in this direction have recently been conducted, identifying certain types of ML-enabled projects (e.g., experiments, libraries and software systems) remains a challenge for researchers. We present a large-scale study of over 31,066 ML projects found on GitHub, with an emphasis on their development stages and evolution. Our contributions include a dataset, together with empirical data providing an overview of the existing project types and analysis of the projects' properties and characteristics, especially regarding the implementation of different ML development stages and their evolution. We believe that our results support researchers, practitioners, and tool builders conduct follow-up studies and especially build novel tools for managing ML projects, ideally unified with traditional software-engineering tools.",
+    "authors": [
+      "Samuel Idowu",
+      "Yorick Sens",
+      "Thorsten Berger",
+      "Jacob Krüger",
+      "Michael Vierhauser"
+    ],
+    "year": 2024
+  },
+  "10.1109/icse-seip52600.2021.00033": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1109/icse-seip52600.2021.00033",
+    "title": "Unveiling the Mystery of API Evolution in Deep Learning Frameworks: A Case Study of Tensorflow 2",
+    "abstract": "API developers have been working hard to evolve APIs to provide more simple, powerful, and robust API libraries. Although API evolution has been studied for multiple domains, such as Web and Android development, API evolution for deep learning frameworks has not yet been studied. It is not very clear how and why APIs evolve in deep learning frameworks, and yet these are being more and more heavily used in industry. To fill this gap, we conduct a large-scale and in-depth study on the API evolution of Tensorflow 2, which is currently the most popular deep learning framework. We first extract 6,329 API changes by mining API documentation of Tensorflow 2 across multiple versions and mapping API changes into functional categories on the Tensorflow 2 framework to analyze their API evolution trends. We then investigate the key reasons for API changes by referring to multiple information sources, e.g., API documentation, commits and StackOverflow. Finally, we compare API evolution in non-deep learning projects to that of Tensorflow 2, and identify some key implications for users, researchers, and API developers.",
+    "authors": [
+      "Zejun Zhang",
+      "Yanming Yang",
+      "Xin Xia",
+      "David Lo",
+      "Xiaoxue Ren",
+      "John Grundy"
+    ],
+    "year": 2021
+  },
+  "10.1145/3643916.3644412": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1145/3643916.3644412",
+    "title": "How do Hugging Face Models Document Datasets, Bias, and Licenses? An Empirical Study",
+    "abstract": "Pre-trained Machine Learning (ML) models help to create ML-intensive systems without having to spend conspicuous resources on training a new model from the ground up. However, the lack of transparency for such models could lead to undesired consequences in terms of bias, fairness, trustworthiness of the underlying data, and, potentially even legal implications. Taking as a case study the transformer models hosted by Hugging Face, a popular hub for pre-trained ML models, this paper empirically investigates the transparency of pre-trained transformer models. We look at the extent to which model descriptions (i) specify the datasets being used for their pre-training, (ii) discuss their possible training bias, (iii) declare their license, and whether projects using such models take these licenses into account. Results indicate that pre-trained models still have a limited exposure of their training datasets, possible biases, and adopted licenses. Also, we found several cases of possible licensing violations by client projects. Our findings motivate further research to improve the transparency of ML models, which may result in the definition, generation, and adoption of Artificial Intelligence Bills of Materials.",
+    "authors": [
+      "Federica Pepe",
+      "Vittoria Nardone",
+      "Antonio Mastropaolo",
+      "Gabriele Bavota",
+      "Gerardo Canfora",
+      "Massimiliano Di Penta"
+    ],
+    "year": 2024
+  },
+  "10.1007/s10664-017-9589-y": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10664-017-9589-y",
+    "title": "An empirical comparison of dependency network evolution in seven software packaging ecosystems",
+    "abstract": "Nearly every popular programming language comes with one or more package managers. The software packages distributed by such package managers form large software ecosystems. These packaging ecosystems contain a large number of package releases that are updated regularly and that have many dependencies to other package releases. While packaging ecosystems are extremely useful for their respective communities of developers, they face challenges related to their scale, complexity, and rate of evolution. Typical problems are backward incompatible package updates, and the risk of (transitively) depending on packages that have become obsolete or inactive. This manuscript uses the libraries.io dataset to carry out a quantitative empirical analysis of the similarities and differences between the evolution of package dependency networks for seven packaging ecosystems of varying sizes and ages: Cargo for Rust , CPAN for Perl , CRAN for R , npm for JavaScript , NuGet for the .NET platform, Packagist for PHP , and RubyGems for Ruby . We propose novel metrics to capture the growth, changeability, reusability and fragility of these dependency networks, and use these metrics to analyze and compare their evolution. We observe that the dependency networks tend to grow over time, both in size and in number of package updates, while a minority of packages are responsible for most of the package updates. The majority of packages depend on other packages, but only a small proportion of packages accounts for most of the reverse dependencies. We observe a high proportion of “fragile” packages due to a high and increasing number of transitive dependencies. These findings are instrumental for assessing the quality of a package dependency network, and improving it through dependency management tools and imposed policies.",
+    "authors": [
+      "Alexandre Decan",
+      "Tom Mens",
+      "Philippe Grosjean"
+    ],
+    "year": 2018
+  },
+  "10.1145/2597073.2597074": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1145/2597073.2597074",
+    "title": "The promises and perils of mining GitHub",
+    "abstract": "With over 10 million git repositories, GitHub is becoming one of the most important source of software artifacts on the Internet. Researchers are starting to mine the information stored in GitHub's event logs, trying to understand how its users employ the site to collaborate on software. However, so far there have been no studies describing the quality and properties of the data available from GitHub. We document the results of an empirical study aimed at understanding the characteristics of the repositories in GitHub and how users take advantage of GitHub's main features---namely commits, pull requests, and issues. Our results indicate that, while GitHub is a rich source of data on software development, mining GitHub for research purposes should take various potential perils into consideration. We show, for example, that the majority of the projects are personal and inactive; that GitHub is also being used for free storage and as a Web hosting service; and that almost 40% of all pull requests do not appear as merged, even though they were. We provide a set of recommendations for software engineering researchers on how to approach the data in GitHub.",
+    "authors": [
+      "Eirini Kalliamvakou",
+      "Georgios Gousios",
+      "Kelly Blincoe",
+      "Leif Singer",
+      "Daniel M. Germán",
+      "Daniela Damian"
+    ],
+    "year": 2014
+  },
+  "10.1109/ICSA-C65153.2025.00006": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1109/ICSA-C65153.2025.00006",
+    "title": "A Functional Software Reference Architecture for LLM-Integrated Systems",
+    "abstract": "The integration of large language models into software systems is transforming capabilities such as natural language understanding, decision-making, and autonomous task execution. However, the absence of a commonly accepted software reference architecture hinders systematic reasoning about their design and quality attributes. This gap makes it challenging to address critical concerns like privacy, security, modularity, and interoperability, which are increasingly important as these systems grow in complexity and societal impact. In this paper, we describe our emerging results for a preliminary functional reference architecture as a conceptual framework to address these challenges and guide the design, evaluation, and evolution of large language model-integrated systems. We identify key architectural concerns for these systems, informed by current research and practice. We then evaluate how the architecture addresses these concerns and validate its applicability using three open-source large language model-integrated systems in computer vision, text processing, and coding.",
+    "authors": [
+      "Alessio Bucaioni",
+      "Martin Weyssow",
+      "Junda He",
+      "Yunbo Lyu",
+      "David Lo"
+    ],
+    "year": 2025
+  }
+}

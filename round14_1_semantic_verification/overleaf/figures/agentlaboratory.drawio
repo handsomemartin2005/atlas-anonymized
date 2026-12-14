@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="case-routes" name="AgentLaboratory">
+    <mxGraphModel page="1" pageWidth="820" pageHeight="323" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="head1" value="Feature entry" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="0" y="0" width="157" height="30" />
+        </mxCell>
+        <mxCell id="head2" value="Model selector and client" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="209" y="0" width="238" height="30" />
+        </mxCell>
+        <mxCell id="head3" value="Code-level target and method" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="487" y="0" width="298" height="30" />
+        </mxCell>
+        <mxCell id="query" value="query_model&#10;(model_str, …)" style="rounded=0;whiteSpace=wrap;align=center;fontSize=19;fontStyle=1;strokeColor=#667789;fillColor=#F0F3F6;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="2" y="135" width="151" height="55" />
+        </mxCell>
+        <mxCell id="branch0" value="gpt-4o-mini&#10;OpenAI()" style="rounded=0;align=center;fontSize=17;strokeColor=#8D9CAC;fillColor=#FFFFFF;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="208" y="36" width="240" height="53" />
+        </mxCell>
+        <mxCell id="target0" value="OpenAI&#10;chat.completions.create" style="rounded=0;align=center;fontSize=17;strokeColor=#5878B0;strokeWidth=1.7;fillColor=#F9FAFB;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="487" y="36" width="298" height="53" />
+        </mxCell>
+        <mxCell id="dispatch0" source="query" target="branch0" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="179" y="162.5" />
+              <mxPoint x="179" y="62.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="call0" source="branch0" target="target0" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="branch1" value="deepseek-chat&#10;OpenAI(base_url=…)" style="rounded=0;align=center;fontSize=17;strokeColor=#8D9CAC;fillColor=#FFFFFF;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="208" y="104" width="240" height="53" />
+        </mxCell>
+        <mxCell id="target1" value="DeepSeek&#10;chat.completions.create" style="rounded=0;align=center;fontSize=17;strokeColor=#9CAF83;strokeWidth=1.7;fillColor=#F9FAFB;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="487" y="104" width="298" height="53" />
+        </mxCell>
+        <mxCell id="dispatch1" source="query" target="branch1" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="179" y="162.5" />
+              <mxPoint x="179" y="130.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="call1" source="branch1" target="target1" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="branch2" value="claude-3.5-sonnet&#10;anthropic.Anthropic(…)" style="rounded=0;align=center;fontSize=17;strokeColor=#8D9CAC;fillColor=#FFFFFF;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="208" y="172" width="240" height="53" />
+        </mxCell>
+        <mxCell id="target2" value="Anthropic&#10;messages.create" style="rounded=0;align=center;fontSize=17;strokeColor=#6FAAC0;strokeWidth=1.7;fillColor=#F9FAFB;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="487" y="172" width="298" height="53" />
+        </mxCell>
+        <mxCell id="dispatch2" source="query" target="branch2" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="179" y="162.5" />
+              <mxPoint x="179" y="198.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="call2" source="branch2" target="target2" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="branch3" value="gemini-2.0-pro&#10;genai.GenerativeModel(…)" style="rounded=0;align=center;fontSize=17;strokeColor=#8D9CAC;fillColor=#FFFFFF;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="208" y="240" width="240" height="53" />
+        </mxCell>
+        <mxCell id="target3" value="Gemini&#10;generate_content" style="rounded=0;align=center;fontSize=17;strokeColor=#86BED0;strokeWidth=1.7;fillColor=#F9FAFB;fontFamily=Times New Roman;fontColor=#18202B;html=0;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="487" y="240" width="298" height="53" />
+        </mxCell>
+        <mxCell id="dispatch3" source="query" target="branch3" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="179" y="162.5" />
+              <mxPoint x="179" y="266.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="call3" source="branch3" target="target3" parent="1" edge="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=7;strokeColor=#566575;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

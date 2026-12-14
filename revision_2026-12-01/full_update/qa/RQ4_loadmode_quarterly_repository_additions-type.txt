@@ -1,0 +1,8 @@
+Nature Figure PDF Text Audit
+pdf: D:\PyCharmPojects\atlas\revision_2026-12-01\full_update\source\Figures\RQ4_loadmode_quarterly_repository_additions.pdf
+minimum required: 5 pt
+minimum found: 11.04 pt
+text runs: 4
+below minimum: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)

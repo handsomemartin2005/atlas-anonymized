@@ -1,0 +1,214 @@
+[
+  {
+    "path": "full_update/source/Data/archived_vs_submission_counts.csv",
+    "sha256": "72dfeee2e58daec91cde6121037d069671d3ea00df2451cc9626de487e82f0d4"
+  },
+  {
+    "path": "full_update/source/Data/attribute_file_index.csv",
+    "sha256": "1ddfd1d1769f1f9553b3fd9512533f063609186ad1b3c2cb2b7b30ec25230ea4"
+  },
+  {
+    "path": "full_update/source/Data/audit_counts.csv",
+    "sha256": "f9a8bd1cac8a57d2f3aa6b2919e2cc44f67ff01cb18cb689e2f7a7f1fb1c811b"
+  },
+  {
+    "path": "full_update/source/Data/benchmark_december_predictions.csv",
+    "sha256": "f057c7c631f6927af3ea6429f5b25fe0e1294b7b49547ed76854b148c8856a20"
+  },
+  {
+    "path": "full_update/source/Data/benchmark_disagreement_ledger.csv",
+    "sha256": "5b75747e31c6360b83034f8636157ea893e6c862ef2eb4f8023648b9e4893fb1"
+  },
+  {
+    "path": "full_update/source/Data/benchmark_macro.csv",
+    "sha256": "244d660161a440439cb82a343b8897de3b24dc7622ba7e2887f3e1cb2c7505a5"
+  },
+  {
+    "path": "full_update/source/Data/benchmark_predictions_normalized.csv",
+    "sha256": "86f37b1ff8657abcca0ffeb95d94a2582f2860cb5d8ff428b596a2c8e735bd23"
+  },
+  {
+    "path": "full_update/source/Data/benchmark_reference.csv",
+    "sha256": "eee031421de0537e713eed656ec9cdaab2d91e851873427fd6445c5a9a372035"
+  },
+  {
+    "path": "full_update/source/Data/benchmark_same_snapshot_checks.csv",
+    "sha256": "a8fb1451f33c1c157042bab203600e17299ad4b50dfb3f7f357ce5560205e120"
+  },
+  {
+    "path": "full_update/source/Data/benchmark_snapshots.csv",
+    "sha256": "1a7fda099a43bc8cc5858a2009ef77e095a934672c83c0f1c80f9f07f44c92db"
+  },
+  {
+    "path": "full_update/source/Data/call_argument_audit.csv",
+    "sha256": "a372c1a8fc2c02880e74e72c9c2f4b17f78bdeadc4c0503d47aea520d673ae7b"
+  },
+  {
+    "path": "full_update/source/Data/case_evidence.csv",
+    "sha256": "4346a4d502a0b3f1e8ecf6945dba584c43e956a1fbce86e79ce2796c9baa989d"
+  },
+  {
+    "path": "full_update/source/Data/cohort_attributes.csv",
+    "sha256": "036d9701ed01c3691030b05c43450f3badfda893e605f65c52d2c06d14810162"
+  },
+  {
+    "path": "full_update/source/Data/cohort_metadata.csv",
+    "sha256": "c7d0e349bdb59b00e4ddeb8c6a1fa57af83c9444620fe013361193b22fe134e5"
+  },
+  {
+    "path": "full_update/source/Data/context_calls.csv",
+    "sha256": "7781c9705fecd71dfc5fb1af1770639025ea9d1af17f91ad37c138f6045a8300"
+  },
+  {
+    "path": "full_update/source/Data/context_files.csv",
+    "sha256": "4770c60af0f369e9b9bcbbef8464c701845e1a82f58bb0e8ba74cab6c887c2d4"
+  },
+  {
+    "path": "full_update/source/Data/core_label_paths.csv",
+    "sha256": "9cdf18c882dc733f1d531282dc4041e20a919eb33f4b1f0fa89bd5731aecc037"
+  },
+  {
+    "path": "full_update/source/Data/depth_audit_files.csv",
+    "sha256": "d506bc75a5f25c4d35108699777b5adf31a7bc177bd3fcd30618b0876deee549"
+  },
+  {
+    "path": "full_update/source/Data/depth_audit_repositories.csv",
+    "sha256": "a91f0674c121dd33b37572912a2f5feaab9955f5ad2d5466f80524f7a9f9f194"
+  },
+  {
+    "path": "full_update/source/Data/extras_coverage_audit.csv",
+    "sha256": "a3587a8b55304499e08c9a2756af668dd7948735765ac2929704c6ce1f74b42a"
+  },
+  {
+    "path": "full_update/source/Data/extras_field_audit.csv",
+    "sha256": "b9fb7478f4c63c40582c306edc4945766202f0423b039cf640cfbe859f911cb7"
+  },
+  {
+    "path": "full_update/source/Data/fixed_path_audit.csv",
+    "sha256": "3d3b73aba0ad5f842eea7048652899cdf7d7322861d60b2f4a7aedc45917f4c7"
+  },
+  {
+    "path": "full_update/source/Data/function_mode_joint.csv",
+    "sha256": "6428e559024a6ef770bda3c858a3e63f499f00a93bf1bb0816e794d489c8166f"
+  },
+  {
+    "path": "full_update/source/Data/historical_commits.csv",
+    "sha256": "bc16ed111c4573e77616dcbaa4b5840af518360ea7e3e73541dca259ed12196b"
+  },
+  {
+    "path": "full_update/source/Data/historical_path_evidence.csv",
+    "sha256": "bac132d8c2bf67949bd64fae8449d5d471caa5b9b982f74db974d592515688f7"
+  },
+  {
+    "path": "full_update/source/Data/historical_repo_observations.csv",
+    "sha256": "9d40e0f20206f6ed6b26dd7627ab7ae3aeaf0eb3b656012ef71cb92f4856a3de"
+  },
+  {
+    "path": "full_update/source/Data/implementation_by_repo.csv",
+    "sha256": "3f1271f73b5f0a0367427a6f11d9a2504a15be1c6fc24e54a3875480b0066387"
+  },
+  {
+    "path": "full_update/source/Data/implementation_files.csv",
+    "sha256": "fb490167a134bab5dfe26cc2c3f533233a2d86c3591c71b21205fe9084ca67e3"
+  },
+  {
+    "path": "full_update/source/Data/implementation_markers.csv",
+    "sha256": "9277a8b36321768be85a3d13389be6932715b04758ae9a847eaf53f73a2c7343"
+  },
+  {
+    "path": "full_update/source/Data/implementation_summary.csv",
+    "sha256": "526b8d2e5ea189a6fc1b161daf15235d0cca72f27562be90875608e9cb3d8fdc"
+  },
+  {
+    "path": "full_update/source/Data/integration_strategy.csv",
+    "sha256": "9eac7767124d63aba612bf945a8e56ed3cff975a77a00c355d32d47772d6fde8"
+  },
+  {
+    "path": "full_update/source/Data/manifest_changes.csv",
+    "sha256": "0083a9c8d339ae32f44651c0baf03017bb7b66ccf118f9e5b30d40a439d87657"
+  },
+  {
+    "path": "full_update/source/Data/path_move_checks.csv",
+    "sha256": "14b0f4021455038f45a49410a568ba48b9129832c7bf539e526c8f57fc1734a5"
+  },
+  {
+    "path": "full_update/source/Data/readme_boundary_by_repo.csv",
+    "sha256": "6ff8a9a9bfae626ba477ac67903025f98e91fde7089e188e015f8360d850f223"
+  },
+  {
+    "path": "full_update/source/Data/readme_boundary_summary.csv",
+    "sha256": "28fb3cb5b9c1773d8226f434a3a38fbd29a4e6794e6526349f6ebbebe16818c4"
+  },
+  {
+    "path": "full_update/source/Data/repository_screening.csv",
+    "sha256": "c3c8906834a4b2cb92f448e0c5c0ba9d28ec0a2fd1d988e77026ab1ac2510b1c"
+  },
+  {
+    "path": "full_update/source/Data/rq1_december_per_label.csv",
+    "sha256": "b9939a47fe1f8cceb9ad2f008f516c5fcc7e346e7f8a22fe257b235b5e2b57f0"
+  },
+  {
+    "path": "full_update/source/Data/rq1_metrics.csv",
+    "sha256": "f3a9d2060a9bd9911bde5c5ba5a7c4d5ef70ee3123ab382682628c0499393735"
+  },
+  {
+    "path": "full_update/source/Data/rq2_geography.csv",
+    "sha256": "18f7df7b97aa6874d6a324cb6793b0384f0bf3e3e3e933899194d1be27bc125e"
+  },
+  {
+    "path": "full_update/source/Data/rq2_rq3_attributes.csv",
+    "sha256": "018ff455bc8c0358b02008d90faaa47683f2c3a521512fa4b31a995c129757b3"
+  },
+  {
+    "path": "full_update/source/Data/rq4_modes.csv",
+    "sha256": "698b3184f282b8ce0d0bca8f8e443152dd0062a1611686996158f6a45c6b5910"
+  },
+  {
+    "path": "full_update/source/Data/rq4_quarterly_first_observations.csv",
+    "sha256": "a1bc865da3bc2a1b3efa0003a08632ce076b9f97b7f19017f7cc70fa719f6286"
+  },
+  {
+    "path": "full_update/source/Data/rq4_timepoints.csv",
+    "sha256": "2b5e2cd0947d9de41af7f542160047914255a55b658a775e276847057bbbda58"
+  },
+  {
+    "path": "full_update/source/Data/rq5_governance.csv",
+    "sha256": "cc74604d94450b1e682bb1943ed667b6a887b779c46f8490f69878322020cf7c"
+  },
+  {
+    "path": "full_update/source/Data/screening_by_language.csv",
+    "sha256": "7051c22e2ce4edc984c35dfc0fbc94e40ff1c3a9b707f2db17abb282fc0dd0d4"
+  },
+  {
+    "path": "full_update/source/Figures/overview.pdf",
+    "sha256": "d1b7bff7789e3fc49a9e2037e5dc362c07934373839f835eedb2ddf32e625f06"
+  },
+  {
+    "path": "full_update/source/Figures/overview.svg",
+    "sha256": "6dae9e079923f52c3a6db32af4eb266b5d49f0a494992fdbe3d3555d57beba84"
+  },
+  {
+    "path": "released_static/atlas/__init__.py",
+    "sha256": "b288905cfebacd1cc58fe32f71764ea1f07064844fdf9942ca80e8f0aa7a8576"
+  },
+  {
+    "path": "released_static/atlas/evidence.py",
+    "sha256": "6d58243c33639bcef4eb1304a958c9f62ce926e83fa6585177caefbf4c00fbe3"
+  },
+  {
+    "path": "released_static/atlas/io.py",
+    "sha256": "73057461de01b14c4e19b3a6ddf383f0a47d5da8c9d49a85bc1d22e46dc10e99"
+  },
+  {
+    "path": "released_static/atlas/rules.py",
+    "sha256": "cbd862ab7f869a3b5fff6972501516671e46402485ae98fa94ebdbd7c8b4f660"
+  },
+  {
+    "path": "released_static/atlas/security.py",
+    "sha256": "453eed5e9eee210028c7df5197fa25b79254721ba8e231deb17706cf0b073d50"
+  },
+  {
+    "path": "released_static/atlas/usage.py",
+    "sha256": "425f86c94d4c42110e8ee253ec46967084b5ca3b21a18e4f745eaffcceb5f241"
+  }
+]

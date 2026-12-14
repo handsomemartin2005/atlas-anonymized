@@ -1,0 +1,47 @@
+﻿URL,full_name,加载方式,m2_pred_loadmode_ids,m2_reason
+https://github.com/Significant-Gravitas/AutoGPT,Significant-Gravitas/AutoGPT,3|4,3|4,"Based on widespread knowledge of AutoGPT, it defaults to OpenAI API and allows provider configuration through environment variables or plugins. No local inferen"
+https://github.com/langflow-ai/langflow,langflow-ai/langflow,2|3|4,2|3|4,"Langflow acts as an orchestration layer; it supports both cloud APIs and local runtimes but all are user-configured. No default cloud provider is enforced, and "
+https://github.com/deepseek-ai/DeepSeek-V3,deepseek-ai/DeepSeek-V3,2|3,2,仓库是 DeepSeek-V3 模型权重的发布页，不提供云端 API 调用功能，也不内置权重（需从 Hugging Face 等下载）。虽然提供了多种推理后端示例，但并非统一的可配置加载接口，因此不符合 user_configurable。
+https://github.com/openai/whisper,openai/whisper,1|2,2,Whisper 模型权重需手动下载，仓库只包含模型定义和推理脚本，属典型的本地运行推理方式。
+https://github.com/ggml-org/llama.cpp,ggml-org/llama.cpp,2,2,"llama.cpp is a pure local inference engine (C++), loading model files locally. No cloud API backends, no bundled models (users supply their own weights), and no"
+https://github.com/nomic-ai/gpt4all,nomic-ai/gpt4all,2|4,2,GPT4All 是一个本地 LLM 运行平台，不提供云 API 访问，也不内置模型权重（需下载）。用户仅可选择不同本地模型，但这不是加载方式的可配置后端接口，故 user_configurable 置信度低。
+https://github.com/browser-use/browser-use,browser-use/browser-use,3|4,3|4,推断基于项目常见用法；未实际浏览仓库文件，不能完全确定是否支持本地推理或有无内置权重。
+https://github.com/binary-husky/gpt_academic,binary-husky/gpt_academic,2|3|4,2|3|4,该工具提供可配置的模型后端接口，既支持云端 API（如 OpenAI），也支持本地推理（如 ChatGLM）。默认需要用户提供自己的 API 密钥或本地模型配置，未内嵌默认云服务，因此 user_configurable_not_default 为 true。未内置模型权重，因此 bundled 为假。置信度基于对项目
+https://github.com/xtekky/gpt4free,xtekky/gpt4free,3|4,3|4,gpt4free 是一个通过反向代理免费调用云大模型 API 的项目，不包含本地推理或内置模型，云 API 是核心加载方式；同时因为用户可以在多个提供商之间切换，具有可配置性，但默认即接入云 API。
+https://github.com/All-Hands-AI/OpenHands,All-Hands-AI/OpenHands,3|4,2|3|4,该仓库本身不内置模型权重；支持多种后端，本地推理可通过 Ollama 等实现，因此 local_runtime 标记为支持但需外部部署。
+https://github.com/openinterpreter/open-interpreter,openinterpreter/open-interpreter,3|4,3|4,Open Interpreter 本身是一个客户端，不直接执行本地模型推理，因此 local_runtime 置信度很低。bundled 权重不存在。用户可配置多种后端，但默认接入 OpenAI 云 API。
+https://github.com/meta-llama/llama,meta-llama/llama,1|2,2,该仓库仅提供本地推理的示例代码，模型权重需单独下载，无内置模型，也无云端API调用。没有提供多种后端选择接口，因此user_configurable为false。
+https://github.com/FoundationAgents/MetaGPT,FoundationAgents/MetaGPT,2|3|4,3|4,Analysis based on public knowledge of MetaGPT; no repository files were inspected. Local_runtime probability is low because MetaGPT does not bundle inference en
+https://github.com/strnad/CrewAI-Studio,strnad/CrewAI-Studio,3|4,2|3|4,"Without direct repository inspection, assumptions are based on the nature of CrewAI ecosystem. The 'studio' is likely a frontend that expects users to provide m"
+https://github.com/QwenLM/Qwen2.5-Math,QwenLM/Qwen2.5-Math,3,2|3,仓库是模型权重发布页，README 预期提供多种推理方式示例，不具备可配置后端接口，因此不考虑 user_configurable。
+https://github.com/Doriandarko/make-it-heavy,Doriandarko/make-it-heavy,3|4,,无法访问仓库内容，无法判断模型加载方式。
+https://github.com/cvs-health/uqlm,cvs-health/uqlm,3|4,,Cannot determine model loading method from repository URL alone without inspecting contents.
+https://github.com/CASIA-IVA-Lab/AnomalyGPT,CASIA-IVA-Lab/AnomalyGPT,1|2,2,Weight files not bundled; user must download and configure paths. No configurable backend selection detected.
+https://github.com/zstar1003/ragflow-plus,zstar1003/ragflow-plus,3|4,,仅通过仓库名称无法确定模型加载方式。'ragflow-plus' 可能是对 RAGFlow 的扩展，RAGFlow 本身支持多种模型后端，但扩展部分的具体加载策略无法从 URL 推断。
+https://github.com/dmayboroda/minima,dmayboroda/minima,2|3|4,,"The repository 'dmayboroda/minima' is not a well-known model-serving or inference project. Without access to its README, source files, or dependencies, it is im"
+https://github.com/langchain-ai/langmem,langchain-ai/langmem,3|4,,无法仅通过URL确定模型加载方式。
+https://github.com/Artrajz/vits-simple-api,Artrajz/vits-simple-api,2|4,2|4,基于仓库名称推断，VITS 需要本地加载模型权重，通常依赖用户提供模型文件；未实际抓取 README，cloud_api 和 bundled 可能性极低，user_configurable 因为模型路径/变体配置而具备较高可能性。
+https://github.com/OpenBMB/AgentCPM-GUI,OpenBMB/AgentCPM-GUI,2|3,,Unable to determine model loading method from repository URL alone. No specific information about backend integration is available. The repository may be a GUI 
+https://github.com/plasma-umass/ChatDBG,plasma-umass/ChatDBG,3|4,3|4,Based on typical ChatDBG design: an AI-powered debugger that calls remote LLMs. No evidence of local model loading or bundled weights. User configuration is for
+https://github.com/HITsz-TMG/FilmAgent,HITsz-TMG/FilmAgent,2|3|4,,"Cannot determine model loading method from URL alone. The repository HITsz-TMG/FilmAgent appears to be a film-related agent system from a university lab, but wi"
+https://github.com/WangRongsheng/XrayGLM,WangRongsheng/XrayGLM,2|3|4,2,"Based on common pattern of GLM-based fine-tuned models (like VisualGLM), it requires local runtime to load model weights. No indication of cloud API usage or bu"
+https://github.com/microsoft/prompty,microsoft/prompty,3|4,3|4,prompty本身不绑定具体推理服务，最终调用云端模型但必须由用户提供后端配置，因此归为cloud_api和user_configurable，且默认无直接可用的云API。
+https://github.com/modelscope/data-juicer,modelscope/data-juicer,2|3|4,2|3|4,"Based on general knowledge of the data-juicer project, which supports configurable model backends including ModelScope local models and remote API services."
+https://github.com/msoedov/agentic_security,msoedov/agentic_security,3|4,3|4,"Based on public knowledge of the repository; exact defaults may vary. No local runtime bundled, as the tool does not embed model weights or local inference engi"
+https://github.com/mcp-use/mcp-use,mcp-use/mcp-use,3|4,3|4,"Default cloud API integration with Anthropic is assumed, hence user_configurable_not_default is false. No local weights or bundled models are expected in a clie"
+https://github.com/landing-ai/vision-agent,landing-ai/vision-agent,3|4,3,No direct evidence of local runtime or bundled weights. Could offer configurable backends but default is cloud-based.
+https://github.com/h2oai/h2ogpt,h2oai/h2ogpt,2|3|4,2|3|4,"Based on well-known h2oGPT features: local runtime via transformers/llama.cpp, cloud API integration, and fully user-selectable backends. No bundled weights."
+https://github.com/getzep/graphiti,getzep/graphiti,3|4,3|4,The project itself does not bundle models or run local inference engines; it relies on external APIs or configurable endpoints. Local runtime would only be used
+https://github.com/farizrahman4u/loopgpt,farizrahman4u/loopgpt,3|4,3,LoopGPT是依赖OpenAI API的自主代理框架，没有本地运行时或内置权重，无多后端配置。
+https://github.com/e2b-dev/open-computer-use,e2b-dev/open-computer-use,2|3|4,2|3|4,默认后端为 Anthropic Claude 云 API，但通过配置可切换至其他云端服务或本地 Ollama 等推理后端，因此同时存在 cloud_api、local_runtime 和 user_configurable。未发现内置权重。
+https://github.com/ddean2009/MoneyPrinterPlus,ddean2009/MoneyPrinterPlus,2|3|4,2|3|4,根据项目文档推断，MoneyPrinterPlus 是一个集成多模型、需用户自行配置的 AI 短视频生成工具，未发现内置模型权重，默认未接入具体 API。
+https://github.com/deepsense-ai/ragbits,deepsense-ai/ragbits,2|3|4,3|4,推断基于仓库名称和典型 RAG 框架惯例，未实际验证依赖项或代码。若查看源码可能发现默认仅为抽象接口（则 user_configurable_not_default 会为 true），或包含本地推理支持。
+https://github.com/darrenburns/elia,darrenburns/elia,2|3|4,3|4,"It is a frontend/UI, not a runtime. It uses external APIs (cloud or local inference servers) configurable by the user."
+https://github.com/codelion/optillm,codelion/optillm,2|3|4,,"Cannot determine model loading methods from URL alone. The repository name 'optillm' suggests it may be an LLM optimization tool, but the actual implementation "
+https://github.com/andrewyng/translation-agent,andrewyng/translation-agent,2|3|4,3,基于项目名称和作者经验推测，未查看代码，存在不确定性。
+https://github.com/qhjqhj00/MemoRAG,qhjqhj00/MemoRAG,2|3,2|3|4,判断基于对仓库的公开知识和一般实现惯例，未实时爬取代码确认。
+https://github.com/2noise/ChatTTS,2noise/ChatTTS,1|2,2,"ChatTTS is a local TTS model; users download weights from Hugging Face and run inference on their own machine. No cloud API, bundled weights, or configurable ba"
+https://github.com/BlinkDL/AI-Writer,BlinkDL/AI-Writer,1|2,2,"Based on author's known projects, AI-Writer almost certainly uses local RWKV inference. No indication of cloud API or bundled weights. Slight possibility of use"
+https://github.com/CjangCjengh/MoeGoe,CjangCjengh/MoeGoe,1|2,2,"Based on typical usage; no cloud API, no bundled weights, minimal configurability of backend."
+https://github.com/OpenDCAI/DataFlow,OpenDCAI/DataFlow,2|3|4,,无法仅从 URL 判断模型加载方式，该仓库很可能不是 AI 模型推理项目，因此无明确标签。
+https://github.com/microsoft/RD-Agent,microsoft/RD-Agent,3|4,3|4,No built-in model weights; purely API-driven with provider configuration.

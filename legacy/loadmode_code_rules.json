@@ -1,0 +1,78 @@
+{
+  "cloud_api": {
+    "domains": [
+      "api\\.openai\\.com",
+      "api\\.anthropic\\.com",
+      "bedrock\\.amazonaws\\.com",
+      "mistral\\.ai",
+      "googleapis\\.com",
+      "cohere\\.ai",
+      "azure\\.com",
+      "replicate\\.com",
+      "perplexity\\.ai"
+    ],
+    "sdk": [
+      "\\bOpenAI\\(",
+      "\\banthropic\\.Anthropic\\(",
+      "\\bMistralClient\\(",
+      "\\bVertexAI\\(",
+      "\\bCohere\\(",
+      "\\bboto3\\.client\\(\\s*['\\\"]bedrock-runtime['\\\"]",
+      "\\bopenai\\.[A-Za-z_]+\\(",
+      "\\bfetch\\(\\s*['\\\"][^'\\\"]*api\\.(openai|anthropic)\\.com"
+    ],
+    "http": [
+      "\\brequests\\.(post|get|put|patch)\\(\\s*['\\\"][^'\\\"]*(api\\.(openai|anthropic)\\.com|googleapis\\.com|cohere\\.ai|azure\\.com|mistral\\.ai|replicate\\.com)"
+    ]
+  },
+  "local_runtime": {
+    "backends": [
+      "\\bllama_cpp\\b",
+      "\\bllama-cpp-python\\b",
+      "\\bvllm\\b",
+      "\\btext[-_]?generation[-_]?inference\\b",
+      "\\bctransformers\\b",
+      "\\bexllamav2\\b",
+      "\\bAutoGPTQ\\b",
+      "\\bAWQ\\b"
+    ],
+    "endpoints": [
+      "http://localhost:",
+      "127\\.0\\.0\\.1:"
+    ],
+    "weights_ext": [
+      "\\.gguf\\b",
+      "\\.pt\\b",
+      "\\.pth\\b",
+      "\\.onnx\\b",
+      "\\.safetensors\\b",
+      "\\.tflite\\b",
+      "\\.bin\\b"
+    ],
+    "model_path_hint": [
+      "\\bmodel_path\\b",
+      "\\bfrom_pretrained\\([^)]*['\\\"][./]"
+    ]
+  },
+  "user_configurable": {
+    "env_vars": [
+      "\\bOPENAI_API_KEY\\b",
+      "\\bANTHROPIC_API_KEY\\b",
+      "\\bGOOGLE_API_KEY\\b",
+      "\\bAZURE_OPENAI_ENDPOINT\\b",
+      "\\bOLLAMA_BASE_URL\\b",
+      "\\bVLLM_API_URL\\b",
+      "\\bMODEL_PROVIDER\\b",
+      "\\bPROVIDER\\b"
+    ],
+    "multi_provider": [
+      "provider[^A-Za-z0-9_]*[:=]\\s*['\\\"]?(openai|anthropic|mistral|ollama|google|azure)['\\\"]?",
+      "--provider\\s+(openai|anthropic|mistral|ollama|google|azure)"
+    ]
+  },
+  "scoring": {
+    "hard": 50,
+    "soft": 10,
+    "user": 20
+  }
+}

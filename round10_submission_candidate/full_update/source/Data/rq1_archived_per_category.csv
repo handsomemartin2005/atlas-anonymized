@@ -1,0 +1,91 @@
+task,method,fixture,label,label_name,n,gold,detected,tp,fp,fn,exact,precision,recall,f1
+binary,RuleRegEx,llm_binary_method1_regex,1,LLM-enabled,200,50,59,46,13,4,183,0.7796610169491526,0.92,0.8440366972477065
+binary,VanillaLLM,llm_binary_method2_llm_readme,1,LLM-enabled,200,50,71,44,27,6,167,0.6197183098591549,0.88,0.7272727272727273
+binary,ATLAS,llm_binary_method3_llm_readme,1,LLM-enabled,200,50,51,45,6,5,189,0.8823529411764706,0.9,0.8910891089108911
+function,RuleRegEx,func_eval_method1_regex,1,Dialogue / text generation,46,34,35,26,9,8,29,0.7428571428571429,0.7647058823529411,0.7536231884057971
+function,RuleRegEx,func_eval_method1_regex,2,Retrieval / embeddings,46,15,14,8,6,7,33,0.5714285714285714,0.5333333333333333,0.5517241379310345
+function,RuleRegEx,func_eval_method1_regex,3,Document parsing / OCR,46,7,3,2,1,5,40,0.6666666666666666,0.2857142857142857,0.4
+function,RuleRegEx,func_eval_method1_regex,4,Image recognition / detection,46,5,2,1,1,4,41,0.5,0.2,0.2857142857142857
+function,RuleRegEx,func_eval_method1_regex,5,Image generation / editing,46,3,5,1,4,2,40,0.2,0.3333333333333333,0.25
+function,RuleRegEx,func_eval_method1_regex,6,Video analysis / enhancement,46,2,0,0,0,2,44,0,0.0,0.0
+function,RuleRegEx,func_eval_method1_regex,7,Speech recognition / speaker identification,46,4,4,3,1,1,44,0.75,0.75,0.75
+function,RuleRegEx,func_eval_method1_regex,8,Speech synthesis,46,6,5,4,1,2,43,0.8,0.6666666666666666,0.7272727272727273
+function,RuleRegEx,func_eval_method1_regex,9,Audio processing,46,1,0,0,0,1,45,0,0.0,0.0
+function,RuleRegEx,func_eval_method1_regex,10,Translation / summary / extraction,46,15,23,12,11,3,32,0.5217391304347826,0.8,0.631578947368421
+function,RuleRegEx,func_eval_method1_regex,11,Safety / moderation,46,3,0,0,0,3,43,0,0.0,0.0
+function,RuleRegEx,func_eval_method1_regex,12,Agents / tool use,46,31,23,21,2,10,34,0.9130434782608695,0.6774193548387096,0.7777777777777778
+function,RuleRegEx,func_eval_method1_regex,13,Training / fine-tuning / distillation,46,9,15,8,7,1,38,0.5333333333333333,0.8888888888888888,0.6666666666666666
+function,RuleRegEx,func_eval_method1_regex,14,Inference / serving / acceleration,46,16,11,7,4,9,33,0.6363636363636364,0.4375,0.5185185185185185
+function,RuleRegEx,func_eval_method1_regex,15,Web scraping / cleaning,46,0,5,0,5,0,41,0.0,0,0.0
+function,RuleRegEx,func_eval_method1_regex,16,Network traffic / logs,46,0,9,0,9,0,37,0.0,0,0.0
+function,RuleRegEx,func_eval_method1_regex,17,Recommendation / search / ranking,46,4,5,1,4,3,39,0.2,0.25,0.2222222222222222
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,1,Dialogue / text generation,46,34,22,19,3,15,28,0.8636363636363636,0.5588235294117647,0.6785714285714286
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,2,Retrieval / embeddings,46,15,5,5,0,10,36,1.0,0.3333333333333333,0.5
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,3,Document parsing / OCR,46,7,1,0,1,7,38,0.0,0.0,0.0
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,4,Image recognition / detection,46,5,2,2,0,3,43,1.0,0.4,0.5714285714285714
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,5,Image generation / editing,46,3,1,0,1,3,42,0.0,0.0,0.0
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,6,Video analysis / enhancement,46,2,2,1,1,1,44,0.5,0.5,0.5
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,7,Speech recognition / speaker identification,46,4,1,1,0,3,43,1.0,0.25,0.4
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,8,Speech synthesis,46,6,4,3,1,3,42,0.75,0.5,0.6
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,9,Audio processing,46,1,0,0,0,1,45,0,0.0,0.0
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,10,Translation / summary / extraction,46,15,3,3,0,12,34,1.0,0.2,0.3333333333333333
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,11,Safety / moderation,46,3,1,1,0,2,44,1.0,0.3333333333333333,0.5
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,12,Agents / tool use,46,31,17,17,0,14,32,1.0,0.5483870967741935,0.7083333333333334
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,13,Training / fine-tuning / distillation,46,9,5,4,1,5,40,0.8,0.4444444444444444,0.5714285714285714
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,14,Inference / serving / acceleration,46,16,5,5,0,11,35,1.0,0.3125,0.47619047619047616
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,15,Web scraping / cleaning,46,0,2,0,2,0,44,0.0,0,0.0
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,16,Network traffic / logs,46,0,0,0,0,0,46,0,0,0
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,17,Recommendation / search / ranking,46,4,0,0,0,4,42,0,0.0,0.0
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,1,Dialogue / text generation,46,34,21,19,2,15,29,0.9047619047619048,0.5588235294117647,0.6909090909090909
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,2,Retrieval / embeddings,46,15,8,7,1,8,37,0.875,0.4666666666666667,0.6086956521739131
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,3,Document parsing / OCR,46,7,6,5,1,2,43,0.8333333333333334,0.7142857142857143,0.7692307692307693
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,4,Image recognition / detection,46,5,3,2,1,3,42,0.6666666666666666,0.4,0.5
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,5,Image generation / editing,46,3,2,2,0,1,45,1.0,0.6666666666666666,0.8
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,6,Video analysis / enhancement,46,2,0,0,0,2,44,0,0.0,0.0
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,7,Speech recognition / speaker identification,46,4,3,3,0,1,45,1.0,0.75,0.8571428571428571
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,8,Speech synthesis,46,6,6,4,2,2,42,0.6666666666666666,0.6666666666666666,0.6666666666666666
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,9,Audio processing,46,1,0,0,0,1,45,0,0.0,0.0
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,10,Translation / summary / extraction,46,15,4,4,0,11,35,1.0,0.26666666666666666,0.42105263157894735
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,11,Safety / moderation,46,3,2,2,0,1,45,1.0,0.6666666666666666,0.8
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,12,Agents / tool use,46,31,24,23,1,8,37,0.9583333333333334,0.7419354838709677,0.8363636363636363
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,13,Training / fine-tuning / distillation,46,9,4,3,1,6,39,0.75,0.3333333333333333,0.46153846153846156
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,14,Inference / serving / acceleration,46,16,4,3,1,13,32,0.75,0.1875,0.3
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,15,Web scraping / cleaning,46,0,1,0,1,0,45,0.0,0,0.0
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,16,Network traffic / logs,46,0,0,0,0,0,46,0,0,0
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,17,Recommendation / search / ranking,46,4,1,1,0,3,43,1.0,0.25,0.4
+load,RuleRegEx,loadmode_eval_method1_local_rules,1,Bundling,46,6,14,4,10,2,34,0.2857142857142857,0.6666666666666666,0.4
+load,RuleRegEx,loadmode_eval_method1_local_rules,2,Runtime/loading,46,27,42,26,16,1,29,0.6190476190476191,0.9629629629629629,0.7536231884057971
+load,RuleRegEx,loadmode_eval_method1_local_rules,3,API access,46,37,44,36,8,1,37,0.8181818181818182,0.972972972972973,0.8888888888888888
+load,RuleRegEx,loadmode_eval_method1_local_rules,4,Backend configuration,46,35,42,34,8,1,37,0.8095238095238095,0.9714285714285714,0.8831168831168831
+load,VanillaLLM,loadmode_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,1,Bundling,46,6,0,0,0,6,40,0,0.0,0.0
+load,VanillaLLM,loadmode_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,2,Runtime/loading,46,27,21,18,3,9,34,0.8571428571428571,0.6666666666666666,0.75
+load,VanillaLLM,loadmode_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,3,API access,46,37,26,26,0,11,35,1.0,0.7027027027027027,0.8253968253968254
+load,VanillaLLM,loadmode_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,4,Backend configuration,46,35,23,22,1,13,32,0.9565217391304348,0.6285714285714286,0.7586206896551724
+load,ATLAS,loadmode_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,1,Bundling,46,6,0,0,0,6,40,0,0.0,0.0
+load,ATLAS,loadmode_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,2,Runtime/loading,46,27,27,21,6,6,34,0.7777777777777778,0.7777777777777778,0.7777777777777778
+load,ATLAS,loadmode_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,3,API access,46,37,30,30,0,7,39,1.0,0.8108108108108109,0.8955223880597015
+load,ATLAS,loadmode_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,4,Backend configuration,46,35,32,31,1,4,41,0.96875,0.8857142857142857,0.9253731343283582
+supplier,RuleRegEx,api_eval_method1_local_regex,1,OpenAI,36,35,27,27,0,8,28,1.0,0.7714285714285715,0.8709677419354839
+supplier,RuleRegEx,api_eval_method1_local_regex,2,Anthropic,36,20,11,10,1,10,25,0.9090909090909091,0.5,0.6451612903225806
+supplier,RuleRegEx,api_eval_method1_local_regex,3,Google Gemini,36,18,8,7,1,11,24,0.875,0.3888888888888889,0.5384615384615384
+supplier,RuleRegEx,api_eval_method1_local_regex,4,Amazon Bedrock,36,6,8,3,5,3,28,0.375,0.5,0.42857142857142855
+supplier,RuleRegEx,api_eval_method1_local_regex,5,Mistral,36,6,1,1,0,5,31,1.0,0.16666666666666666,0.2857142857142857
+supplier,RuleRegEx,api_eval_method1_local_regex,6,Cohere,36,8,1,0,1,8,27,0.0,0.0,0.0
+supplier,RuleRegEx,api_eval_method1_local_regex,7,DeepSeek,36,12,6,5,1,7,28,0.8333333333333334,0.4166666666666667,0.5555555555555556
+supplier,RuleRegEx,api_eval_method1_local_regex,8,Perplexity,36,1,0,0,0,1,35,0,0.0,0.0
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,1,OpenAI,36,35,29,29,0,6,30,1.0,0.8285714285714286,0.90625
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,2,Anthropic,36,20,21,15,6,5,25,0.7142857142857143,0.75,0.7317073170731707
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,3,Google Gemini,36,18,17,11,6,7,23,0.6470588235294118,0.6111111111111112,0.6285714285714286
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,4,Amazon Bedrock,36,6,7,1,6,5,25,0.14285714285714285,0.16666666666666666,0.15384615384615385
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,5,Mistral,36,6,8,1,7,5,24,0.125,0.16666666666666666,0.14285714285714285
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,6,Cohere,36,8,9,3,6,5,25,0.3333333333333333,0.375,0.35294117647058826
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,7,DeepSeek,36,12,15,8,7,4,25,0.5333333333333333,0.6666666666666666,0.5925925925925926
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,8,Perplexity,36,1,7,0,7,1,28,0.0,0.0,0.0
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,1,OpenAI,36,35,30,30,0,5,31,1.0,0.8571428571428571,0.9230769230769231
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,2,Anthropic,36,20,17,15,2,5,29,0.8823529411764706,0.75,0.8108108108108109
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,3,Google Gemini,36,18,11,9,2,9,25,0.8181818181818182,0.5,0.6206896551724138
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,4,Amazon Bedrock,36,6,5,2,3,4,29,0.4,0.3333333333333333,0.36363636363636365
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,5,Mistral,36,6,2,2,0,4,32,1.0,0.3333333333333333,0.5
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,6,Cohere,36,8,3,1,2,7,27,0.3333333333333333,0.125,0.18181818181818182
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,7,DeepSeek,36,12,5,4,1,8,27,0.8,0.3333333333333333,0.47058823529411764
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,8,Perplexity,36,1,1,0,1,1,34,0.0,0.0,0.0

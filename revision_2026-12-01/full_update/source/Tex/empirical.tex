@@ -1,0 +1,87 @@
+\subsection{Study Design}
+We address five questions. RQ1 evaluates repository identification and attribute recognition. RQ2 examines the screen, functional indicators and geography of the resulting cohort. RQ3 asks which deployment modes and suppliers appear in repository artifacts. RQ4 tracks changes in these artifacts over time. RQ5 examines credential configuration and licensing evidence.
+
+On 1 December 2026 we collected public repositories returned by the Python, Java and C++ GitHub searches with at least 1,000 stars and a most recent push between 1 December 2023 and 1 December 2026 (UTC dates, inclusive). We partitioned the REST searches by star count and deduplicated by GitHub repository ID~\cite{github-rest-api}. Each record identifies the default-branch commit used for the README and source measurements. The README screen read up to 500,000 bytes. It used the released case-insensitive substring matcher (Table~\ref{tab:ai_keywords}). A second screen also included the repository name and topics.
+
+For each candidate, we inspected 11 named root manifests and deployment files and up to ten source files, in filename order, first at the root and then directly under \texttt{src}. Static analysis read the first 400,000 bytes of each selected file. We formed the downstream cohort from repositories with a named package declaration, SDK or runtime import, or a supported header inclusion. The artifact records the package list, syntax rules and evidence locations. Optional and development dependencies qualify. We report the three search languages as recorded at collection and use one count per distinct repository and label.
+
+\subsection{RQ1: Performance on the Fixed Benchmark}
+The fixed reference contains 200 repositories, with 50 designated positives and 150 negatives drawn from an earlier low-confidence pool. Of the positives, 46 have scorable function labels, 46 have deployment labels and 36 have supplier labels. These groups contain 155, 105 and 106 reference pairs respectively. We evaluate each attribute on the positive repositories with a nonempty reference for that task. Precision and recall pool repository--label pairs. Binary metrics use the positive class.
+
+\input{Tables/rq1_current}
+We retrieved December commits for 197 benchmark repositories, including all 50 reference positives. Three reference negatives were unavailable. Table~\ref{tab:rq1_current} shows agreement between the released rules on the new files and the fixed labels. Medium or High repository confidence counted as a positive prediction. The rules recovered 49 reference positives and flagged 77 reference negatives. For supplier identification, 29 of 31 predicted pairs matched the reference, while 77 of 106 reference pairs were missed. The median time to score one repository's materialized text was \ScanMillis{} ms on this run. This measures the static extraction and classification step after loading the file bytes. Repository changes since labeling and the benchmark's sampling procedure both affect interpretation.
+
+\input{Tables/rq1_archived}
+Table~\ref{tab:rq1_archived} reports a separate recomputation from saved model and baseline predictions. For the attribute comparison we used the common DeepSeek V4 Pro thinking-enabled setting in the URL-based and evidence-assisted fixtures. The binary comparison uses the three saved identification files. Complete per-run counts and metrics accompany the paper. These predictions predate the December snapshots. The reference set has no independent December reannotation or new model predictions.
+
+\subsection{RQ2: Screening, Functional Roles and Geography}
+The README was available for \ScreenReadmes{} of \ScreenTotal{} eligible repositories. The original screen selected \ScreenReadmeHits{} (\ScreenReadmePct{}). Repository names and topics added \ScreenExtra{} candidates (Table~\ref{tab:dec-screening}). We repeated the complete matcher allowing \texttt{yi}, \texttt{rag} and \texttt{phi} only when immediately adjacent characters, if present, fell outside ASCII letters and digits. All other terms kept their original matching rules. The count fell to \BoundTotal{} (\BoundPct{}). Of the \ScreenShortHits{} originally matched only by these short terms, \BoundShort{} remained, including 17 in which suppressing \texttt{rag} uncovered an overlapping \texttt{agent} match. Common words such as \texttt{coverage} and \texttt{graphics} explain why the original rule can select ordinary project documentation.
+\input{Tables/december_screening}
+\begin{figure}[t]
+  \centering
+  \begin{subfigure}{0.49\linewidth}
+    \centering\includegraphics[width=\linewidth]{Figures/RQ2_all_repo_pies.pdf}
+    \caption{All eligible repositories.}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}{0.49\linewidth}
+    \centering\includegraphics[width=\linewidth]{Figures/RQ2_llm_repo_pies.pdf}
+    \caption{Repositories with package markers.}
+  \end{subfigure}
+  \caption{GitHub search language among all \ScreenTotal{} eligible repositories and the \ImplAny{} repositories with a package declaration or source import. C/C++ denotes the C++ search.}\label{fig:screen}
+\end{figure}
+
+The bounded sample yielded \ImplFiles{} files from \ImplCovered{} of the \ScreenExtended{} candidates. We found package declarations in \ImplManifest{} repositories, source imports in \ImplSource{}, and both in \ImplBoth{}. Their union gives the \ImplAny{} repositories used below. Figure~\ref{fig:screen} compares the language composition before and after screening and marker detection. In \ImplZero{} candidates the sampling rule selected no files. The marker yield was \ImplShortPct{} for short-term-only candidates and \ImplOtherPct{} for other README candidates. Even among the \BoundLost{} removed by the boundary rule, \ImplBoundaryLost{} had a declaration or import. For example, \texttt{Netflix/dispatch} listed \texttt{openai} as a project dependency and \texttt{gunthercox/ChatterBot} listed it in an optional development group.
+\input{Tables/december_implementation}
+
+\paragraph*{Functional indicators.} Among the \ImplAny{} repositories, 1,243 were in the Python search, ten in Java and five in C++. Figure~\ref{fig:roles} shows eight of the 17 function labels by language, in the same order as the original analysis. Text generation matched 1,053 repositories across all artifact types, including 633 with a matching manifest or source file. Inference and serving matched 1,044, including 798 with an implementation-file match. The rules accept broad terms such as \texttt{server} and \texttt{latency}. These counts measure the vocabulary accompanying a named integration, and a single repository may support several labels. The companion data give all 17 labels separately by language. The small Java and C++ cohorts provide little basis for language-level specialization claims.
+Table~\ref{tab:rq2_languages} gives the language breakdown for the five leading labels.
+\input{Tables/rq2_languages}
+\begin{figure}[t]
+  \centering\includegraphics[width=0.95\textwidth]{Figures/RQ2_language_functions.pdf}
+  \caption{Distinct repositories with each functional indicator in any sampled artifact, by search language. Columns cover text generation, translation, training, inference, agent tools, retrieval, image recognition and image generation. A repository can match multiple columns.}\label{fig:roles}
+\end{figure}
+
+\paragraph*{Geography.} We mapped explicitly named countries or territories in the public owner's location field. We used exact, case-insensitive terms and a documented alias list. City-only strings were left unresolved. Of \ImplAny{} repositories, 377 had a resolved location, 670 had a blank field and 211 had an unresolved entry. Within the 377, 136 listed the United States, 91 China and 22 Singapore. Each observation refers to a repository owner's public profile at collection time. Multiple repositories can share an owner. The field cannot locate the entire contributor team.
+
+\subsection{RQ3: Deployment and Supplier Indicators}
+We replayed the released load-mode and supplier rules on the pinned cohort, retaining the file type and path behind each assignment. A repository can match several modes and suppliers. Separate-runtime indicators appeared in 788 repositories, including 591 with a manifest or source match. Cloud-API indicators appeared in 559, including 214 with implementation-file evidence (Table~\ref{tab:rq3_modes}). Local-loading terms, including CUDA, can accompany general ML software. A filename extension can activate the bundled category without establishing that the project distributes the weights.
+\input{Tables/rq3_modes}
+
+OpenAI-related identifiers occurred in 486 repositories, followed by Anthropic in 168 and Google Gemini in 145 (Figure~\ref{fig:suppliers}). Restricting to implementation files yielded 190, 52 and 60, respectively. A shared client library or an example configuration can name a supplier even when the deployed endpoint belongs to another provider. Counts therefore describe supplier references in artifacts and carry no inference about traffic or market share.
+\begin{figure}[t]
+  \centering\includegraphics[width=0.82\linewidth]{Figures/RQ3_vendors_top.pdf}
+  \caption{Distinct repositories matching each supplier rule across sampled artifacts, including README files. A repository can match multiple suppliers.}\label{fig:suppliers}
+\end{figure}
+
+\subsection{RQ4: Evolution of Integration Evidence}
+For each of the \ImplAny{} December repositories we followed the history reachable from its pinned commit. At quarter ends from March 2022 through September 2026, at 31 May 2026, and at the December observation, we inspected the same paths that contained a December package marker. We selected the first reachable commit returned by GitHub's history query with the cutoff and recorded its SHA and commit time. A repository created later or without a reachable commit at a cutoff contributes no positive observation. When the only potential evidence was in an unparseable manifest, we omitted the transition from gain and loss counts. This affected one repository at the March and June 2025 cutoffs. At each cutoff we reran the package detector and the deployment and supplier rules on available path contents. This fixed-path design measures persistence in projects selected in December. Renamed or deleted paths, repositories outside the December cohort, and changes between observation dates are outside its scope.
+
+On 31 May, 1,179 of the December repositories had a reachable snapshot, and 1,096 had package evidence in the tracked paths. By 1 December all \ImplAny{} met the inclusion rule. Of the 162 additional marker-positive observations at the endpoint, 79 concerned repositories with no reachable May snapshot and 83 concerned already-observable projects whose tracked paths had no May marker. Table~\ref{tab:rq4_history} gives the recent observations. Gains and losses compare adjacent observations in the complete series. A loss can reflect a dependency edit in a tracked file while another file elsewhere continues to use the component.
+\input{Tables/rq4_history}
+\begin{figure}[!t]
+  \centering
+  \begin{subfigure}{\linewidth}
+    \centering\includegraphics[width=0.95\linewidth]{Figures/RQ4_loadmode_cumulative_repositories.pdf}
+    \caption{Cumulative repository counts within each deployment mode.}
+  \end{subfigure}
+  \vspace{-0.5em}
+
+  \begin{subfigure}{\linewidth}
+    \centering\includegraphics[width=0.95\linewidth]{Figures/RQ4_loadmode_quarterly_repository_additions.pdf}
+    \caption{First observations by deployment mode and repository creation quarter.}
+  \end{subfigure}
+  \vspace{-0.5em}
+  \caption{First observations of repository--mode pairs in the tracked paths. Each pair enters once, including pairs present at the initial cutoff. Lines show quarterly additions by mode. Bars split the same additions between repositories created in the observation quarter and those created earlier. The last quarter ends on 1 December.}\label{fig:histmodes}
+\end{figure}
+By 1 December, the dated snapshots contained \ModePairTotal{} distinct repository--mode pairs observed at least once (Figure~\ref{fig:histmodes}). Of these, \ModePairNew{} were first observed in the repository's creation quarter and \ModePairExisting{} in a later quarter. A repository can enter once for each mode. At the December cutoff itself, 531 repositories matched the separate-runtime rule, 134 the cloud rule, 41 the configurable-backend rule and 22 the bundled-runtime rule. RQ3 also includes README and other sampled files, giving it broader coverage.
+
+For supplier concentration we computed $H=\sum_j(n_j/\sum_k n_k)^2$, where $n_j$ counts repositories with supplier label $j$ in the tracked paths at that cutoff~\cite{rhoades1993hhi}. Figure~\ref{fig:hhi} shows the quarterly series. In May, 165 repositories supplied 213 associations and $H=0.363$. In December, 186 supplied 239 and $H=0.346$. Small early denominators can produce large index movements. The full timepoint table includes both the number of observable repositories and the supplier-pair denominator for each estimate.
+\begin{figure}[t]\centering\includegraphics[width=0.9\linewidth]{Figures/RQ4_qtr_metrics_trend_cumulative.pdf}
+\caption{Supplier concentration in tracked paths at the last observation of each quarter. The final point is 1 December 2026.}\label{fig:hhi}\end{figure}
+
+\subsection{RQ5: Credential Configuration and License Evidence}
+\paragraph*{Credential handling.} We counted source text matching environment-variable access syntax for eight named provider credential variables, including Python environment lookups and JavaScript \texttt{process.env} references. The measure uses variable names and access forms. In 71 of \ImplAny{} repositories such syntax appeared in sampled source. All 71 also triggered the cloud rule, which itself recognizes several of the same names. The overlap follows in part from the definitions. These observations measure how projects refer to provider configuration. Credential values, validity, exposure incidents, and maintainer responses were not measured.
+
+\input{Tables/rq5_governance}
+\paragraph*{Licensing.} We checked for regular root files named \texttt{LICENSE}, \texttt{LICENCE}, or \texttt{COPYING}, including suffixed variants, and compared the result to GitHub's license classification. A named file was present in 1,186 repositories, and GitHub identified a license in 1,061. In 72, neither source supplied a declaration under these rules. A separate bounded comparison found no repository with both a permissive top-level identifier and an explicit GPL-family SPDX header in the sampled implementation files. Dependencies, model artifacts and releases can carry additional terms. Determining license obligations requires a component-level review of the distributed material.

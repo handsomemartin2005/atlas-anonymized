@@ -1,0 +1,1 @@
+The second-round manuscript project is in source. From that directory run python reproduce.py. See the package-level README.md and REVISION.md for the inputs, collection scope, study changes and outstanding human validation.

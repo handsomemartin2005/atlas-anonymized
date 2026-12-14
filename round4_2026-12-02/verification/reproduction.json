@@ -1,0 +1,11 @@
+{
+  "command": "python reproduce.py",
+  "input": "freshly extracted ATLAS_Round4_replication.zip",
+  "exit_code": 0,
+  "pages": 15,
+  "tables": 12,
+  "figures": 6,
+  "compared_files": 86,
+  "all_pages_pixel_equal": true,
+  "pdf_sha256": "b083ecdca0d33e2078d06b902cc64835b076febee0020cd4da324e90434ed815"
+}

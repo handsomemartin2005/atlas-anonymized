@@ -1,0 +1,85 @@
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Implications of LLM-Centric OSS Evolution.}
+% Our findings suggest that LLM integration is reshaping the OSS ecosystem. 
+% Traditional OSS projects are primarily organized around source code and third-party libraries,
+%     whereas AI-enhanced OSS increasingly combines models, prompts, datasets, inference frameworks, cloud APIs, and model wrappers. 
+% As a result,
+%     modern OSS projects are evolving from code-centric software systems into complex AI-centric integration systems.
+
+% The results also challenge traditional repository-level analysis paradigms. 
+% Critical information such as LLM suppliers,
+%     deployment modes, licensing boundaries, and security risks is often distributed, making it difficult to infer reliably from repository metadata alone. 
+% At the same time,
+%     cloud-API integration causes OSS projects to increasingly depend on external AI infrastructure, introducing new forms of coupling related to provider lock-in, API evolution, inference cost, and credential exposure.
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Emerging Security and Governance Challenges in LLM-Enhanced OSS.}
+% Our study further reveals a range of security and governance challenges that are uncommon in traditional OSS ecosystems. 
+% In particular,
+%     cloud-API-based LLM integration introduces economically sensitive credentials as a new attack surface.
+% Since mainstream LLM services commonly adopt token-based pricing models, 
+%     credential leakage may lead not only to API misuse but also to substantial financial losses.
+
+% License compliance also becomes substantially more complex in AI-enhanced OSS. 
+% Modern AI repositories increasingly integrate heterogeneous artifacts,
+%     each potentially associated with different licensing constraints. 
+% Under such conditions,
+%     repository-level \texttt{LICENSE} files are often insufficient to accurately reflect actual compliance boundaries.
+% These findings suggest that AI-enhanced OSS is not merely extending traditional OSS functionality, 
+%     but is also reshaping OSS governance itself.
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Limitations and Future Work.}
+% Despite the promising results and broad empirical findings, 
+%     this study still has several limitations. 
+% Although \sysname achieves high accuracy through multi-source evidence aggregation, 
+%     some LLM-related functionality may remain difficult to identify due to implicit invocation or encapsulated external services. 
+% In addition,
+%     our analysis focuses on public GitHub repositories, while the current security and license analyses still partly rely on rule-based heuristics and manual validation.
+
+% Future work will extend \sysname toward finer-grained analysis of emerging AI artifacts and AI supply-chain risks, including license propagation, 
+%     external service dependencies, and security issues in AI-enhanced OSS ecosystems.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Implications of LLM-Centric OSS Evolution.}
+Our findings suggest that LLM integration is fundamentally reshaping the OSS ecosystem.
+Unlike traditional OSS projects centered on source code and software libraries,
+    modern LLM-integrated OSS increasingly depends on models,
+    prompts,
+    inference frameworks,
+    cloud APIs,
+    and external AI infrastructure.
+This shift challenges conventional repository-level analysis paradigms,
+    as critical information such as deployment semantics,
+    supplier dependencies,
+    and security risks is often distributed across heterogeneous repository artifacts.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Emerging Security and Governance Challenges.}
+Our study further reveals emerging security and governance challenges in LLM-integrated OSS.
+In particular,
+    cloud-API integration introduces economically sensitive credentials as a new attack surface,
+    while heterogeneous AI artifacts substantially complicate license compliance and dependency governance.
+These findings suggest that LLM integration is reshaping not only OSS functionality,
+    but also the security,
+    compliance,
+    and governance boundaries of OSS ecosystems.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Limitations and Future Work.}
+The December counts measure keyword and static file evidence. Root-level manifests and shallow source sampling favor projects that expose their dependencies at the top of the tree. A declaration may support an optional feature, and an import may occur in an example or test. Establishing runtime use requires further evidence. The original 3,631 screening decisions are unavailable at repository level, which precludes attributing the difference between the two candidate totals to a change in LLM adoption.
+% This study still has several limitations.
+Some LLM functionality may remain difficult to identify due to implicit invocation or encapsulated external services,
+    while the current security and license analyses still partly rely on rule-based heuristics and manual validation.
+Future work will extend \sysname toward finer-grained analysis of AI artifacts,
+    external AI dependencies,
+    and emerging AI supply-chain risks in OSS ecosystems.

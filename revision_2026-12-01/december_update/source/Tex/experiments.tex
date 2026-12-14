@@ -1,0 +1,1072 @@
+\subsection{Empirical Study Design}
+
+Building upon \sysname, 
+    we conduct a large-scale empirical study to systematically investigate the adoption, evolution, and potential risks of LLM components in real-world OSS. 
+Specifically,
+    we aim to address the following research questions (RQs):
+
+\begin{itemize}
+    \item \textbf{RQ1: System Performance.}
+    How effective and efficient is \sysname in identifying and analyzing LLM components in open-source software?
+
+    % \item \textbf{RQ2: Adoption Landscape.}
+    % How are LLM components adopted across the open-source software ecosystem?
+    % % Region difference is incorporated
+
+    % \item \textbf{RQ3: Usage and Deployment Patterns.}
+    % How are LLM components used and deployed in open-source projects, and what common patterns emerge?
+    \item \textbf{RQ2: Adoption Landscape.}
+    How often does the README screen select repositories in each language, and which functional roles occur in the original candidate cohort?
+
+    \item \textbf{RQ3: Implementation Patterns.}
+    What are the implementation and deployment patterns of LLM components in open-source software?
+
+    \item \textbf{RQ4: Evolution Dynamics.}
+    What evolution patterns do LLM components exhibit within open-source software?
+    
+    \item \textbf{RQ5: Security and Compliance Risks.}
+    What security and compliance issues arise from the use of LLM components in open-source software?
+
+    % \item \textbf{RQ6: Regional Variations.}
+    % What differences exist in the adoption and usage patterns of LLM components across different regions?
+\end{itemize}
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Dataset.}
+To systematically evaluate the effectiveness of \sysname and to conduct the investigation of how LLM components are adopted and evolve in real-world OSS,
+    we construct two datasets, namely a \textbf{benchmark dataset} and an \textbf{in-the-wild dataset}.
+    
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Load-mode Taxonomy.}
+% We characterize how LLM components are deployed or accessed using four load modes.
+
+% \texttt{Separate Model Runtime} refers to repositories that rely on an external or separately launched local model runtime rather than packaging the model directly into the project.
+
+% \texttt{Bundled Model Runtime} refers to repositories that include model files, weights, or runtime assets as part of the repository or release package.
+
+% \texttt{Cloud-based API} refers to repositories that access LLM capabilities through remote service APIs.
+
+% \texttt{Configurable Backend} refers to repositories that allow users to select or configure different backends, such as local runtimes, cloud APIs, or other compatible providers.
+
+
+\begin{itemize}
+    % \item \textbf{Benchmark Dataset:}
+    % To evaluate the accuracy of \sysname, we construct a manually annotated benchmark dataset consisting of 52 repositories sampled from the collected OSS projects. For each repository, we manually inspect its README files, dependency manifests, configuration files, source code snippets, and documentation to identify LLM-related evidence. Based on this evidence, we annotate four types of information: whether the repository incorporates LLM components, the functional roles of these components, their load or deployment modes, and the corresponding API suppliers when applicable.
+
+    % In total, the benchmark dataset contains 52 repository-level binary relevance labels, including 46 positive repositories and 6 negative repositories. It further contains 155 function label assignments covering 15 function categories, 105 load-mode label assignments covering four load-mode categories, and 106 API-supplier label assignments covering eight API suppliers. These manually curated annotations serve as the ground truth for evaluating the effectiveness of \sysname.
+
+    \item \textbf{Benchmark Dataset:}
+To evaluate \sysname,
+    we construct a manually annotated benchmark dataset of 200 OSS repositories with over 1K GitHub stars.
+For each repository,
+    we inspect AI-related evidence, including LLM SDK/API usage, inference dependencies, model identifiers, and deployment configurations, to determine whether it incorporates LLM components.
+The annotation is independently conducted by two experienced OSS researchers, with disagreements resolved through collaborative review.
+Among the 200 repositories,
+    50 are identified as LLM-enabled and 150 as non-LLM repositories.
+For the positive repositories,
+    we further annotate component functions, load modes, and API suppliers, yielding 155 function annotations across 15 categories, 105 load-mode annotations across four categories, and 107 API-supplier annotations covering eight suppliers.
+These annotations serve as the ground truth for evaluating \sysname.
+% To evaluate \sysname,
+%     we construct a manually annotated benchmark dataset of 200 OSS repositories with over 1K GitHub stars.
+% For each repository,
+%     we inspect AI-related evidence, including LLM SDK/API usage, inference dependencies, model identifiers, and deployment configurations, to determine whether it incorporates AI components.
+% The annotation is independently performed by two experienced OSS researchers, 
+%     with conflicts resolved through collaborative review.
+
+% The benchmark contains 46 positive and 154 negative repositories.
+% For positive repositories,
+%     we further annotate component functions, load modes, and API suppliers, yielding 155 function annotations, 105 load-mode annotations, and 106 API-supplier annotations.
+% These annotations serve as the ground truth for evaluating \sysname.\sysname.
+
+% The dataset contains 52 repository-level relevance labels (46 positive and 6 negative repositories), 155 function annotations across 15 categories, 105 load-mode annotations across four categories, and 106 API-supplier annotations covering eight suppliers, which serve as the ground truth for evaluating \sysname.
+
+    \item \textbf{In-the-Wild Dataset.}
+    We repeated the GitHub collection on 1 December 2026. Eligible public repositories had at least 1,000 stars, appeared in a Python, Java, or C++ language search, and had a most recent push between 1 December 2023 and 1 December 2026 (UTC dates, inclusive). We partitioned the GitHub REST searches~\cite{github-rest-api} by star count to accommodate the search result limit and deduplicated by GitHub repository ID.
+    For each repository, we recorded the default-branch commit and screened up to 500,000 bytes of README text using the terms in Table~\ref{tab:ai_keywords}. The released matcher uses case-insensitive substring matching. In a sensitivity analysis we required the characters immediately before and after \texttt{yi}, \texttt{rag}, or \texttt{phi}, when present, to fall outside the ASCII letters and digits. We retained the original matching rule for all other terms. We report the README screen and the released implementation's additional matches in repository names or topics. The original study reported 3,631 candidates from 12,991 repositories at the screening stage and retained 1,036 candidates after \sysname analysis. We inspected the December candidates at their recorded commits, following the released fetcher's scope of 11 named root manifests and up to ten source files from the root and its immediate \texttt{src} directory. We scanned the first 400,000 bytes of each selected file. A second, narrower rule accepted named LLM-related packages in dependency declarations or named SDK and runtime imports in parsed source. The artifact lists the package names, import forms, and evidence locations. Development and optional dependencies count as declarations. The original cohort supplies the functional, deployment, supplier, historical, and risk analyses.
+\end{itemize}
+
+\vspace{0.05cm}
+\noindent
+\textbf{Experimental Environment.}
+All experiments are conducted on a workstation running Windows 11, 
+    equipped with an AMD Ryzen 7 9700X, 32 GB of RAM, and 2 TB of storage.
+
+
+\subsection{RQ1: System Performance}
+% To evaluate the effectiveness of \sysname,
+%     we use the benchmark dataset to assess its performance on:
+% repository identification,
+%     determining whether a repository incorporates LLM components;
+% component role recognition,
+%     identifying the functional roles of LLM components;
+% load-mode identification,
+%     determining how LLM components are deployed or accessed; and
+% LLM supplier recognition,
+%     identifying the corresponding AI service providers when applicable.
+% We further evaluate efficiency to assess \sysname.
+To evaluate \sysname,
+    we use the benchmark dataset to assess its performance on repository identification, component role recognition, load-mode identification, and LLM supplier recognition, along with its overall analysis efficiency.
+
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Metrics.}
+We report \texttt{\#Detected(\#Dt)} and \texttt{\#Confirmed(\#Cf)}, 
+    where \texttt{\#Detected} denotes the number of predicted labels and \texttt{\#Confirmed} denotes the number of predictions consistent with human annotations.
+We further use \texttt{Micro-Precision(P,\%)},
+    \texttt{Micro-Recall(R,\%)}, and \texttt{Micro-F1(F1,\%)} to evaluate prediction correctness and completeness at the repository, role, load-mode, and API-supplier levels.
+% We evaluate \sysname using the following metrics.
+
+% \begin{itemize}
+%     \item \textbf{Match.}
+%     Match measures repository-level agreement with human annotations. For binary judgement, it is the proportion of repositories whose relevance decisions are correctly predicted. For multi-label characterization tasks, it measures the repository-level coverage of human annotations: it rewards the proportion of ground-truth labels recovered by the method and is capped at 1 once all human labels are covered.
+
+%     \item \textbf{Micro-Precision.}
+%     Micro-Precision measures the correctness of predicted labels by aggregating true positives and false positives across all repositories and labels. It penalizes over-prediction when a method produces extra labels that are not supported by human annotations.
+
+%     \item \textbf{Micro-Recall.}
+%     Micro-Recall measures the completeness of recovered labels by aggregating true positives and false negatives across all repositories and labels. It reflects how many human-annotated labels are successfully identified.
+
+%     \item \textbf{Micro-F1.}
+%     Micro-F1 is the harmonic mean of Micro-Precision and Micro-Recall, providing a balanced measure of correctness and completeness for multi-label annotation tasks.
+
+%     \item \textbf{Efficiency.}
+%     We report the average analysis time per repository and the total processing time on the benchmark dataset to assess whether \sysname can support scalable repository-level analysis beyond manual inspection.
+% \end{itemize}
+
+% \begin{itemize}
+%     \item \textbf{\#Detected(\#D) \& \#Confirmed(\#C).}
+%     \#Detected denotes the number of labels predicted by a method, while \#Confirmed denotes the number of predictions consistent with human annotations.
+
+%     \item \textbf{Micro-Precision \& Recall \& F1 (\%).}
+%     We use Micro-Precision, Micro-Recall, and Micro-F1 to evaluate prediction correctness and completeness at the repository, functional-role, load-mode, and API-supplier levels, respectively.
+
+%     \item \textbf{Time Cost.}
+%     We report the average analysis time per repository (in seconds) and the total processing time on the benchmark dataset.
+% \end{itemize}
+
+\vspace{0.05cm}
+\noindent
+\textbf{Baselines.}
+Since no prior work has specifically studied LLM-component identification and characterization in OSS repositories, 
+    there are no directly comparable baselines.
+We therefore compare \sysname with two representative approaches:
+% \zd{Since prior work has not provided a directly reusable benchmark or tool for jointly identifying and characterizing LLM components in OSS repositories, we then compare \sysname with two representative baseline strategies that reflect common lightweight analysis practices: rule-based matching and direct LLM prompting.}
+
+\begin{itemize}
+    \item \textbf{Rule-Based Method (\tool{RuleRegEx}).}
+    A heuristic baseline based on keyword and regular-expression matching over repository artifacts, including README files, dependency manifests, configuration files, source code, and issue texts.
+    The rules cover LLM components, functions, frameworks, load modes, API suppliers, and secret-leakage patterns for repository identification and metadata inference.
+    Detailed rule groups are provided in our anonymous replication repository~\cite{anonymous_atlas}.
+    % \item \textbf{Rule-Based Method (\tool{RuleRegEx}).}
+    % A heuristic baseline based on keyword and regular-expression matching over repository artifacts.~\dk{What are the specifcl keywords and rules?}
+    % \zd{A heuristic baseline based on deterministic keyword and regular-expression matching over repository artifacts, including README files, dependency manifests, configuration files, Docker/build scripts, source code, and issue texts.
+    % The rule set is organized into eight categories: AI component keywords, AI function keywords, hard issue keywords, secret-leakage patterns, LLM/DL framework keywords, file-level load-mode rules, code-level load-mode rules, and API supplier rules.
+    % These categories cover the main evidence required by our benchmark tasks, including repository-level AI component identification, function labeling, load-mode inference, API supplier recognition, issue-oriented filtering, and plaintext secret exposure detection.
+    % To avoid overloading the main text with low-level regular expressions, we summarize the complete rule groups and their statistics in Appendix~\ref{app:local-regex-keyword-rules}.}
+
+    \item \textbf{Vanilla LLM-Based Method (\tool{VanillaLLM}).}
+    A prompting-based baseline that provides the repository URL to the LLM for LLM-component analysis, without the structured evidence aggregation and conflict-resolution mechanisms of \sysname.
+    The corresponding prompts are provided in our anonymous artifact repository to support reproducibility~\cite{anonymous_atlas}.
+\end{itemize}
+% \textbf{Baselines.}
+
+% For the binary judgement task, we only report Match, since each repository-level decision is either correct or incorrect. For the three characterization tasks, namely AI function identification, load-mode inference, and API supplier recognition, we report Match, Micro-Precision, Micro-Recall, and Micro-F1.
+
+% We compare \sysname with two baselines. The first baseline is a rule-based method that relies on keyword and regular-expression matching over repository artifacts. The second baseline is a direct LLM-based method, which uses repository-level textual evidence to infer labels without the structured evidence aggregation and conflict-resolution design of \sysname.
+
+
+% \input{Tables/RQ1_BMRESULT_BINARY}
+\input{Tables/rq1_repo_role}
+
+% \vspace{0.05cm}
+\noindent
+\textbf{(1) Repository Identification.}
+As shown in the \textit{Repository Identification} part of Table~\ref{tab:rq1_repo_role},
+    \sysname achieves the best overall performance in identifying LLM-enabled software, reaching 88.24\% precision and 89.11\% F1 score while maintaining 90.00\% recall. RuleRegEx obtained 92.00\% recall (46 of 50 reference positives).
+In contrast,
+    \tool{RuleRegEx} is easily affected by weak signals such as keywords, model names, and documentation mentions, while \tool{VanillaLLM} tends to over-infer repository capabilities from repository-level textual evidence, resulting in substantially lower Precision.
+
+% \dk{
+% Further analysis shows that the false positives of \sysname mainly stem from TBD, while its false negatives are primarily caused by TBD,
+%     indicating remaining challenges when LLM-related evidence is sparse or implicit.
+% For cases where \sysname fails but the baselines succeed, the main reason is TBD.
+% Conversely,
+%     \sysname outperforms the baselines in cases involving TBD, benefiting from its structured evidence aggregation, component-level validation, and conflict-resolution mechanisms, which help distinguish actual LLM integration from weak AI-related signals.
+% }
+
+% Further analysis shows that the false positives of \sysname mainly stem from misleading or insufficient repository-level evidence, including weak README mentions, external LLM-related links, and name-only signals when README content is missing, while its false negatives are primarily caused by overly strict evidence requirements for implicit LLM integration, especially in agent-oriented projects and auxiliary RAG components. This indicates remaining challenges when LLM-related evidence is sparse, indirect, or implicit.
+% For cases where \sysname fails but the baselines succeed, the main reason is that the baselines rely on looser keyword or name-level signals, which can recall some implicit cases but do not verify whether the repository itself implements or integrates an LLM component.
+% Conversely,
+%     \sysname outperforms the baselines in cases involving ambiguous or context-dependent LLM signals, benefiting from its structured evidence aggregation, component-level validation, and conflict-resolution mechanisms, which help distinguish actual LLM integration from weak AI-related signals.
+
+Further analysis shows that the false positives of \sysname mainly arise from weak or misleading repository-level evidence, 
+    such as superficial README mentions, external LLM-related links, and name-only signals.
+Its false negatives are primarily caused by implicit integration patterns with limited observable evidence,
+    especially in agent-oriented projects and auxiliary RAG components.
+These cases indicate that,
+    although \sysname substantially improves repository-scale LLM integration analysis, sparse and indirect integration signals remain challenging in highly implicit scenarios.
+Compared with the baselines,
+    \sysname performs better on ambiguous and context-dependent cases by leveraging structured evidence aggregation, component-level validation, and conflict-resolution mechanisms, while the baselines mainly rely on loose keyword matching without verifying actual LLM integration.
+
+
+Overall,
+    \sysname achieves the strongest performance, particularly in precision and F1.
+High precision is especially important for large-scale repository analysis,
+    as excessive false positives substantially increase the cost of downstream manual validation and component inspection.
+
+
+% \dk{To be determined...}
+
+% As shown in Table~\ref{tab:rq1_bmresult_binary}, on the benchmark dataset of 52 repositories, \sysname correctly judges XX repositories, achieving a Match of XX. In comparison, Rule-RegEx and LLM-URL correctly judge XX and XX repositories, respectively. This result shows that \sysname is more reliable in distinguishing repositories that actually incorporate AI components from those that only contain superficial AI-related mentions.
+
+% The remaining mismatches mainly come from ambiguous evidence. Some repositories mention AI-related terms only in peripheral documents, examples, or dependency descriptions, but do not actually integrate AI components into their core functionality. In contrast, some repositories use AI components through indirect wrappers, compatibility layers, or weakly documented configuration files, making the evidence difficult to capture. Compared with the baselines, \sysname reduces such errors by combining README descriptions, dependency manifests, and implementation-level evidence.
+
+% \dk{??? what are the details? how many are succfully identified by \sysname and baselines? what are the reasons of both failed cases? always introduce the experimental results (number) firstly.}
+
+
+% \zd{second:Function Recognition}
+
+% \vspace{0.05cm}
+\noindent
+\textbf{(2) Component Role Recognition.}
+Compared with repository identification,
+    component role recognition is more challenging, as it requires understanding the functional roles of LLM components within repository workflows rather than merely detecting their presence.
+As shown in the \textit{Component Role Recognition} part of Table~\ref{tab:rq1_repo_role},
+    \sysname achieves the best overall performance with an F1 score of 70.42\%,
+    outperforming \tool{RuleRegEx} and \tool{VanillaLLM} while maintaining balanced Precision (77.52\%) and Recall (64.52\%).
+This demonstrates the effectiveness of jointly reasoning over multi-source repository evidence. 
+% \dk{Further discuss the remaining failure cases of \sysname, e.g., repositories with implicit workflows or weak functional signals.}
+
+Further analysis shows that the remaining errors of \sysname mainly come from implicit workflows and overlapping functional semantics. \sysname may miss auxiliary roles when their evidence is scattered across examples or configuration files, and may over-predict roles when broad cues such as memory, workflow, embedding, or tool use do not correspond to distinct implemented functions.
+
+\tool{RuleRegEx} achieves moderate recall (60.65\%) but relatively low precision
+(59.12\%), suggesting that rule-based matching can capture explicit functional
+cues but is vulnerable to over-classification caused by keyword overlap across roles. In contrast, VanillaLLM attains higher precision (84.88\%) but lower
+recall (47.10\%), indicating that prompt-only reasoning tends to infer roles
+conservatively unless explicit functional descriptions are available.
+
+Overall, 
+    the results suggest that accurate role recognition requires joint reasoning over implementation logic, configuration context, and repository workflows, which cannot be reliably captured by rules or repository-level prompting alone.
+
+% \input{Tables/RQ1_BMRESULT_FUNCTION}
+
+% As shown in Table~\ref{tab:rq1-function}, \sysname achieves the best Micro-F1 of 0.704 and the highest Micro-Precision of 0.843 in function recognition. Compared with M1 Regex and M2 LLM-URL, \sysname improves Micro-F1 by 0.115 and 0.089, respectively. This indicates that \sysname is more effective at avoiding unsupported function labels while still recovering a substantial portion of human-annotated functions.
+
+% The performance gap mainly comes from the limitation of single-source evidence. M1 Regex can recover explicit function keywords but is prone to noisy matches when terms appear in unrelated contexts. M2 LLM-URL achieves relatively high precision but misses functions whose evidence is scattered across README files, dependency manifests, configuration files, and source code. By aggregating heterogeneous evidence across repository artifacts, \sysname provides more reliable function recognition than isolated keyword matching or direct LLM inspection alone.
+
+% \zd{third:Load-Mode Identification}
+
+
+\input{Tables/rq1_load_vendor}
+
+% \vspace{0.05cm}
+\noindent
+\textbf{(3) Load-Mode Identification.}
+Load-mode identification requires analyzing how LLM components are deployed and executed within repositories, 
+    including local model inference, cloud API invocation, and hybrid deployment strategies. 
+However,
+    many repositories support multiple backends or runtime-configurable execution modes, causing deployment evidence to be scattered across heterogeneous repository artifacts.
+As indicated in the \textit{Load-Mode Identification} part of Table~\ref{tab:rq1_load_supplier}, 
+    \sysname achieves the best performance with an F1 score of 84.97\%, substantially outperforming both baselines. 
+In particular,
+    \sysname improves Recall to 78.10\% while maintaining high Precision (93.18\%), indicating its ability to identify implicit and dispersed load-mode signals from multi-source repository evidence. 
+% \dk{Further discuss the remaining failure cases of Atlas, e.g., hybrid deployment strategies, configurable backends, or framework-level abstractions.}
+
+The remaining errors of \sysname mainly arise from hybrid or configurable deployment designs. It may miss backends whose evidence is hidden in configuration files, provider registries, or examples, and may over-predict local or configurable modes when framework abstractions mention optional backends without showing that they are actually used.
+
+\tool{RuleRegEx} also achieves high Precision (82.22\%) but suffers from very low Recall (35.24\%).
+This suggests that rule-based methods can reliably capture explicit deployment patterns but fail to generalize to configuration-driven, 
+    dynamically selected, or indirectly wrapped backends.
+In contrast,
+    \tool{VanillaLLM} achieves moderate precision (83.56\%) and recall (58.10\%), but still struggles to integrate dispersed
+implementation evidence. Overall, Atlas provides the best balance between
+precision and recall, demonstrating its effectiveness in recovering implicit and
+scattered load-mode signals.
+
+Overall, 
+    the results suggest that accurate and comprehensive load-mode identification requires jointly reasoning over dispersed implementation and deployment evidence across repositories, which cannot be reliably achieved through surface-level rules.
+% \dk{
+% Similarly, what are the specific experimental results?
+% }
+% We further evaluate load-mode identification, which characterizes how LLM components are integrated into repositories, including modes such as cloud API access, local runtime, bundled artifacts, and user-configurable backends. 
+% \dk{This target is particularly important because it reflects not only technical integration patterns but also the deployment implications and operational risks of AI-enabled OSS.
+% }
+% \dk{
+% Remove this, do not emphasize the experiment importance in the results, just mention this in the RQ design, or the first paragraph in this part.
+% }
+
+% As shown in Table~\ref{tab:rq1-loadmode}, \sysname achieves the best overall performance for load-mode identification. It obtains a Match of 0.80, Micro-F1 of 0.82, and Macro-F1 of 0.63. Compared with M1 Local-Rules and M2 LLM-URL, \sysname improves Match by 0.39 and 0.41, respectively, and improves Micro-F1 by 0.29 and 0.34. These results show that \sysname can identify load-mode labels more accurately and completely than the baselines.
+
+% The main limitation of the baselines lies in their incomplete evidence coverage. M1 achieves reasonable precision but low recall, indicating that explicit rules miss many implicit load-mode signals. M2 obtains high precision but even lower recall, suggesting that README- or URL-level inspection cannot capture evidence scattered across dependency files, configuration files, scripts, and source code. By aggregating heterogeneous repository evidence, \sysname achieves a better balance between precision and recall.
+% \input{Tables/RQ1_BMRESULT_LOADMODE}
+
+% \zd{fourth:API Supplier Recognition}
+
+% \vspace{0.05cm}
+% \dk{Further discuss the remaining failure cases of Atlas, e.g., provider abstraction layers, dynamically configurable suppliers, or multi-provider orchestration.}
+\noindent
+\textbf{(4) LLM Supplier Recognition.}
+LLM supplier recognition aims to identify the API or model providers adopted by
+repositories, where supplier evidence is often implicit and dispersed across
+repository artifacts. \sysname achieves the best overall performance with an F1
+score of 71.74\%, benefiting from high precision (85.71\%) while maintaining the
+highest recall (61.68\%) among the compared methods.
+
+The remaining errors of \sysname mainly stem from provider abstraction and
+configurable supplier designs. It may miss suppliers hidden behind adapters,
+provider registries, or OpenAI-compatible interfaces, and may over-predict
+suppliers when examples, tests, optional dependencies, or endpoint mentions do
+not correspond to actually supported providers.
+
+\tool{RuleRegEx} achieves high precision (82.26\%) but lower recall (47.66\%),
+suggesting that rule-based matching can reliably capture explicit supplier
+indicators but struggles with providers hidden behind abstractions, wrappers, or
+configuration mechanisms. In contrast, \tool{VanillaLLM} achieves lower precision
+(53.49\%) and recall (42.99\%), indicating that repository-level prompting alone
+is insufficient for recovering dispersed or implicit supplier evidence.
+
+Overall,
+    the results indicate that supplier recognition remains challenging when provider information is indirectly exposed, while the high precision of \sysname supports reliable downstream ecosystem analysis.
+
+% \dk{Similarly, what are the quantitative results?}
+% Finally, we assess API supplier recognition, which aims to identify the cloud AI vendors adopted by repositories when external AI services are used. 
+% This task provides the foundation for later ecosystem analysis of supplier concentration and vendor-function relationships.
+% ~\dk{Also, do not mention the importance here, you should only introduce the results in this part.}
+
+% As shown in Table~\ref{tab:rq1-api}, \sysname achieves the best overall performance for API supplier recognition. It obtains a Match of 0.68, Micro-F1 of 0.68, and Macro-F1 of 0.46. Compared with M1 Local-Regex and M2 LLM-URL, \sysname improves Match by 0.19 and 0.38, respectively, and improves Micro-F1 by 0.08 and 0.47. These results show that \sysname can identify API suppliers more accurately and completely than the baselines.
+
+% The main limitation of the baselines lies in their incomplete evidence coverage. M1 Local-Regex achieves reasonable precision but misses many supplier signals that are not expressed through explicit vendor names or URL patterns. M2 LLM-URL performs even worse in recall, suggesting that direct URL- or README-level inspection often fails when supplier evidence is hidden behind SDK dependencies, compatibility layers, proxy services, or configuration files. By aggregating heterogeneous repository evidence, \sysname captures supplier usage more reliably and achieves the highest Micro-F1.
+% \input{Tables/RQ1_BMRESULT_API}
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Baselines.}
+% To the best of our knowledge, 
+%     there is currently no dedicated tool for analyzing the deployment of LLM components in open-source software, and thus no direct baseline exists. 
+% Regarding this gap, 
+%     we adopt the following heuristic approaches as reference baselines, which are potentially applicable to this task:
+% \begin{itemize}
+%     \item \textbf{Rule-based Regular Expression Matching (Rule-RegEx):} \dk{TBD}
+
+%     \item \textbf{LLM-based Repository URL Analysis (LLM-URL):}
+%     This approach directly queries an LLM with the repository URL, allowing the model to infer the project functionality and identify potential usage of LLM components based on the accessible repository context.
+%     \dk{which llm is employed?}
+%     \zd{GPT-5.1}
+% \end{itemize}
+
+% \dk{TBD...}
+
+
+\subsection{RQ2: Repository Screening and Functional Roles}
+
+\textbf{(1) December 2026 repository screen.}
+On 1 December, \ScreenReadmes{} of the \ScreenTotal{} eligible repositories had a retrievable README at the recorded commit. The other \ScreenMissing{} had no README. Using all eligible repositories as the denominator, the README screen retained \ScreenReadmeHits{} (\ScreenReadmePct{}). Including repository names and topics added \ScreenExtra{} candidates, bringing the combined count to \ScreenExtended{} (Table~\ref{tab:dec-screening}).
+
+\input{Tables/december_screening}
+
+\noindent
+\textbf{(2) Language and keyword composition.}
+Figure~\ref{fig:rq2-repo-pies} compares the two README screens on the same commits. Of the \ScreenShortHits{} candidates that matched only \texttt{yi}, \texttt{rag}, or \texttt{phi}, just \BoundShort{} retained a match after applying the boundary rule. In 17 of these, the full matcher recovered an overlapping \texttt{agent} match previously consumed by \texttt{rag}. The overall count fell from \ScreenReadmeHits{} (\ScreenReadmePct{}) to \BoundTotal{} (\BoundPct{}). Ordinary project vocabulary explains some of this sensitivity. For example, \texttt{coverage} contains \texttt{rag} and \texttt{graphics} contains \texttt{phi}. Python still had the highest match rate under the revised rule.
+
+\begin{figure}[tb]
+  \centering
+  \includegraphics[width=\linewidth]{Figures/december_screening.pdf}
+  \caption{Share of eligible repositories with a README keyword match in December 2026. Panel a uses the released substring matcher. Panel b adds alphanumeric boundaries to three short terms. Each pair of bars uses the same repositories and denominator within a language (Table~\ref{tab:dec-screening}).}
+  \label{fig:rq2-repo-pies}
+\end{figure}
+
+\vspace{0.05cm}
+\noindent
+\textbf{(3) Dependency and source evidence at the December commits.}
+Across \ScreenExtended{} candidates, the sampling rule retrieved \ImplFiles{} files from \ImplCovered{} repositories. The released substring rule matched a manifest or source file in \ImplBroad{} candidates. The named-package rule identified \ImplManifest{} repositories with a dependency declaration and \ImplSource{} with a source import. The two sets overlapped in \ImplBoth{} repositories, giving \ImplAny{} distinct candidates with either marker (Table~\ref{tab:dec-implementation}). A marker appeared in \ImplShortPct{} of the short-term-only group and \ImplOtherPct{} of the other README candidates. Among the \BoundLost{} README candidates removed by the three-term boundary rule, \ImplBoundaryLost{} had a declaration or import in the sampled files. For example, \texttt{Netflix/dispatch} listed \texttt{openai} as a project dependency, while \texttt{gunthercox/ChatterBot} listed it in an optional development group.
+
+\input{Tables/december_implementation}
+
+\noindent
+\textbf{(4) Functional roles in the original cohort.}
+As shown in Figure~\ref{fig:rq2-language-function}, 
+    the eight displayed roles contribute 4,262 Python, 181 Java, and 167 C++ repository--role pairs. Across all 17 roles in the stored 974-repository table, the respective totals are 4,929, 209, and 187. 
+Python projects broadly cover major functionality categories, including 
+    \textit{Text Generation} (845), 
+    \textit{Translation/Summarization} (726),
+    \textit{Training} (714),
+    \textit{Agent} (517), 
+    and \textit{Retrieval} (463).
+By contrast,
+    Java and C/C++ projects appear at substantially smaller scales and exhibit more concentrated functional distributions:
+Java is more commonly associated with backend-oriented tasks such as \textit{Retrieval} and \textit{Inference}, 
+    whereas C/C++ mainly appears in performance-sensitive scenarios including \textit{Inference} and \textit{Image Recognition}.
+These patterns suggest that LLM capabilities are not integrated uniformly across software ecosystems, 
+    but are gradually evolving toward distinct functional specialization.
+
+We attribute these differences primarily to the technical positioning of programming ecosystems.
+Python dominates modern AI frameworks, 
+    model tooling, and agent ecosystems, making it well suited for rapid LLM application development and workflow orchestration.
+Java aligns more naturally with enterprise backend services,
+    while C/C++ remains closely associated with system-level and performance-critical software. 
+Overall,
+    LLM adoption is not only reshaping the scale of OSS ecosystems, but also driving differentiated functional roles across software ecosystems.
+
+% \zd{updated}
+
+% To further understand whether major programming languages play similar roles in AI-enhanced OSS, we examine their functional composition from two complementary views: the \emph{within-language function share} and the \emph{language--function distribution matrix}. Together, these results show that programming languages are not merely interchangeable implementation choices, but are associated with distinct functional roles in the ecosystem.
+
+% \begin{figure}[t]
+%   \centering
+%   \begin{subfigure}{0.38\textwidth}
+%     \centering
+%     \includegraphics[width=\linewidth]{Figures/RQ2_lang_function_stacked.png}
+%     \caption{Function share within major programming languages.}
+%     \label{fig:rq2-function-share}
+%   \end{subfigure}
+%   \hfill
+%   \begin{subfigure}{0.58\textwidth}
+%     \centering
+%     \includegraphics[width=\linewidth]{Figures/RQ2_language_functions.png}
+%     \caption{Language--function distribution across major programming languages.}
+%     \label{fig:rq2-language-function}
+%   \end{subfigure}
+%   \caption{Function distribution across major programming languages.}
+%   \label{fig:rq2-language-function-combined}
+% \end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.95\textwidth]{Figures/figure3_recomputed.pdf}
+  \caption{Original cohort. Repository counts for eight function roles in the stored function table. The table covers 896 Python, 41 Java, and 37 C++ repositories. A repository may contribute to multiple roles.}
+  \label{fig:rq2-language-function}
+\end{figure}
+
+
+% Figure~\ref{fig:rq2-function-share} shows the internal functional composition of Python, Java, and C/C++. Python presents the broadest and most balanced functional profile, while still remaining strongly centered on text generation and closely related tasks. Java also exhibits broad coverage, but its distribution is more concentrated in text-centric functions, training/fine-tuning, service integration, and orchestration-related tasks. By contrast, C/C++ shows a narrower functional profile overall, with relatively larger shares in inference/acceleration, image recognition/detection, and other performance-sensitive or systems-oriented roles. This difference suggests that the three languages are embedded into the ecosystem in different ways: Python serves as the main general-purpose carrier of AI capabilities, Java is more aligned with backend integration and application orchestration, and C/C++ is more closely associated with execution efficiency and infrastructure-level support.
+
+
+
+% Figure~\ref{fig:rq2-language-function} provides a more fine-grained view of language--function specialization. Python spans all 17 function categories and dominates nearly every major function, including dialogue/text generation (845), translation/summarization/information extraction (726), training/fine-tuning/distillation (714), agent/tool-use workflows (517), inference service/acceleration (510), and retrieval/embedding (463). Java maintains a moderate but still broad presence, with its activity concentrated in text processing, retrieval, service-oriented integration, and automation-related functions. C/C++, although covering fewer categories overall, remains comparatively more associated with inference acceleration, image recognition/detection, and systems-oriented analysis tasks. 
+
+% Taken together, these findings indicate that language choice in AI-enhanced OSS reflects more than ecosystem popularity alone. It also corresponds to differentiated functional positioning. Python acts as the dominant and most functionally comprehensive language, Java occupies an intermediate role in application integration and orchestration, and C/C++ remains important in efficiency-critical and lower-level execution scenarios. In this sense, the language distribution of AI-enhanced OSS is not only uneven in scale, but also structured by a visible division of functional labor.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{(5) Geographic distribution in the original cohort.}
+We further analyze the geographic distribution of LLM-integrated OSS repositories. Among the 792 repositories with valid country metadata, China and the United States account for 45.1\% and 31.9\%, respectively, substantially exceeding all other countries. France (5.3\%), Japan (5.1\%), Singapore (4.2\%), Germany (3.8\%), India (3.4\%), and Korea (1.3\%) contribute comparatively smaller shares. These results reveal a highly concentrated geographic distribution, with China and the United States jointly dominating the current LLM-integrated OSS ecosystem.
+
+We attribute this concentration primarily to the distribution of AI models, cloud platforms, and AI infrastructure within the current LLM ecosystem. China and the United States host a large proportion of major model providers, cloud services, and open-source AI communities, while also playing central roles in LLM frameworks, inference services, and agent ecosystems. Although global participation is increasing, the current LLM-driven OSS ecosystem remains concentrated around a small number of leading countries.
+% \zd{updated}
+% We analyze the distribution of AI-enhanced OSS repositories across countries and regions by comparing the number of identified projects with valid country metadata. Among the 792 repositories with valid country information, China and the United States account for 45.1\% and 31.9\%, respectively, followed by France (5.3\%), Japan (5.1\%), Singapore (4.2\%), Germany (3.8\%), India (3.4\%), and Korea (1.3\%). This reveals a markedly concentrated regional distribution:
+
+% \begin{itemize}
+%     \item \textbf{China is the largest regional source of AI-enhanced OSS repositories.} With 357 repositories, it contributes nearly half of the valid-country sample, indicating particularly strong participation in the current ecosystem.
+
+%     \item \textbf{The United States is the second largest contributor and remains a major ecosystem center.} Its 253 repositories show that it continues to play a central role in AI-enhanced OSS development.
+
+%     \item \textbf{Other countries are comparatively underrepresented.} Their much smaller shares suggest that global participation exists, but the ecosystem is still dominated by a few leading countries.
+% \end{itemize}
+
+% We finally compare Chinese and U.S. AI-enhanced OSS projects from three complementary perspectives: programming language composition, functional breadth and functional emphasis, and API usage patterns. Unlike the previous research questions, which focus on ecosystem-wide global patterns, RQ6 aims to reveal whether regional OSS ecosystems exhibit systematically different technical orientations, functional structures, and external AI-service integration styles. We first examine language composition as a visible signal of ecosystem orientation. We then compare function diversity through function-type count, Shannon entropy, the effective number of functions, and normalized entropy, together with dominant function shares. Finally, we analyze API usage patterns through function coverage explained by used APIs and repository-level supplier adoption, while using the vendor-specialization findings from RQ4 as interpretive background.
+
+% \subsubsection{Programming Language Composition.}
+% Figure~\ref{fig:rq2-language} compares the language shares of Chinese and U.S. AI-enhanced OSS projects. A clear regional contrast is visible. The U.S. ecosystem shows a stronger presence of Python and TS/JS, whereas the Chinese ecosystem exhibits higher shares of C/C++, Java, CUDA, and Vue. This difference suggests that the U.S. ecosystem is more platform- and web-oriented, while the Chinese ecosystem is more engineering- and deployment-oriented. More importantly, language composition here should not be interpreted merely as an implementation preference. Rather, it serves as an indirect signal of ecosystem strategy: Python+TS/JS aligns more naturally with API-first services, web-facing applications, and rapidly iterated AI products, whereas Python+C/C++/Java/CUDA is more consistent with deployment-, delivery-, and integration-driven systems that emphasize performance control and engineering coordination.
+
+% \begin{figure}[htbp]
+%   \centering
+%   \includegraphics[width=\linewidth]{Figures/RQ2_language_share.png}
+%   \caption{Programming language composition of Chinese and U.S. AI-enhanced OSS projects.}
+%   \label{fig:rq2-language}
+% \end{figure}
+
+% \subsubsection{Functional Breadth and Functional Emphasis}
+% Language composition alone cannot reveal whether the two ecosystems organize AI functionality in similar ways. 
+% Therefore, we further compare their function distributions using normalized function entropy:
+% \[
+% D(c)=
+% \frac{-\sum_{i=1}^{K_c} p_{c,i}\log_2 p_{c,i}}
+% {\log_2 K_c},
+% \]
+% where \(c\) denotes a country, \(K_c\) is the number of observed function types in country \(c\), and \(p_{c,i}\) is the proportion of function \(i\) within that country. 
+% The value of \(D(c)\) ranges from 0 to 1. 
+% A higher value indicates that AI functions are distributed more evenly across categories, while a lower value indicates stronger concentration in a few dominant functions.
+
+% Table~\ref{tab:rq2-function-diversity} summarizes both functional diversity and dominant functional emphasis. 
+% In the current dataset, the Chinese ecosystem covers 17 observed function types, compared with 15 in the U.S. ecosystem. 
+% After normalization, China reaches a normalized function entropy of 0.80, slightly higher than 0.76 for the United States. 
+% This suggests that the Chinese ecosystem is not only broader in visible functional scope, but also slightly more balanced in how AI functionality is distributed across categories.
+
+% At the same time, both Chinese and U.S. repositories are still led by Dialogue/Text Generation, accounting for 27.8\% and 27.9\%, respectively. 
+% Thus, the two ecosystems share a common generative-AI core. 
+% However, the normalized function entropy shows that this similarity in the top category does not imply identical overall functional organization. 
+% Instead, the Chinese ecosystem appears to sustain a broader and less concentrated multi-function profile.
+
+% \input{Tables/RQ2_FUNCTION_DIVERSITY}
+
+% \begin{figure}[htbp]
+%   \centering
+%   \includegraphics[width=\linewidth]{Figures/RQ2_function_diversity.png}
+%   \caption{Country-level function diversity comparison between Chinese and U.S. AI-enhanced OSS projects.}
+%   \label{fig:rq2-function-diversity}
+% \end{figure}
+
+% \subsubsection{API Usage Patterns.}
+% We next compare the two ecosystems in terms of how they use external AI APIs. 
+% As shown in RQ4, cloud API suppliers are not functionally homogeneous: different vendors are associated with different functional roles. 
+% Therefore, cross-country differences in supplier adoption are not merely differences in vendor names, but may also imply differences in the kinds of API-mediated functionality that repositories are more likely to inherit. 
+% Against this background, we compare the two ecosystems from two complementary perspectives: repository-level supplier adoption and the extent to which repository functions can be explained by the APIs they use.
+
+% Table~\ref{tab:rq2-api-adoption} shows that the total numbers of repositories with identifiable suppliers are close, with 126 Chinese repositories and 131 U.S. repositories. 
+% However, similar adoption counts do not imply identical integration styles. 
+% OpenAI dominates both ecosystems, with adoption shares of 96.83\% in China and 94.66\% in the United States. 
+% Beyond OpenAI, however, the U.S. ecosystem shows a more diversified supplier structure: Anthropic reaches 57.25\%, Gemini 45.04\%, and Cohere and Mistral each 12.21\%, while Perplexity also appears in 6.87\% of repositories. 
+% In contrast, the Chinese ecosystem remains more concentrated: after OpenAI, the main secondary suppliers are Gemini (32.54\%), Anthropic (23.81\%), and DeepSeek (22.22\%), with the remaining suppliers occupying much smaller shares.
+
+% \input{Tables/RQ2_API_ADOPTION}
+
+% We further estimate how much of each repository's functional profile can be associated with the suppliers it uses. 
+% As shown in Table~\ref{tab:rq2-api-coverage}, U.S. repositories show a higher average API-explained functional proportion than Chinese repositories, 0.75 versus 0.51. 
+% This suggests that U.S. projects are more often organized around API-mediated functionality, whereas Chinese projects more often combine external APIs with local models, self-designed algorithms, or other non-API components.
+
+% \input{Tables/RQ2_API_COVERAGE}
+
+\subsection{RQ3: Implementation Patterns}
+\label{subsec:rq3}
+
+We analyze implementation evidence in the 1,036 candidate repositories from the original study with \sysname,
+    focusing on LLM deployment modes and LLM service suppliers.
+    % , and (3) regional variations in implementation distributions.
+
+\noindent
+\textbf{(1) LLM Deployment Modes.}
+The stored multi-label deployment table covers 974 of the 1,036 candidate repositories. We use the LLM-assigned modes for 747 repositories and fall back to rule-assigned modes for the other 227. In this subset, 635 repositories have evidence of a Separate Model Runtime, 514 of a Cloud-based API, 455 of a Configurable Backend, and 85 of a Bundled Model Runtime. Each repository can contribute multiple supported modes.
+
+% We analyze the deployment patterns of AI-enhanced OSS by examining the primary load mode assigned to each repository. In the current load-mode annotation table (\(n=974\)), 691 repositories receive a valid primary load-mode label, while the remaining 283 repositories do not form a clear primary mode. Among the repositories with a valid primary label, \textit{local\_runtime} is the dominant mode, accounting for 488 repositories (70.6\%), followed by \textit{cloud\_api} with 195 repositories (28.2\%). By contrast, \textit{user\_configurable} and \textit{Bundled Model Runtime} are rare as primary modes, covering only 5 (0.7\%) and 3 (0.4\%) repositories, respectively. This indicates that local execution remains the prevailing deployment pattern, while cloud-based API access constitutes the second major integration path.
+
+% \begin{itemize}
+%     \item \textbf{Local runtime dominates the deployment landscape.} With 488 repositories, it substantially exceeds all other primary load modes, indicating that many OSS projects still prioritize local execution and self-hosted model use.
+
+%     \item \textbf{Cloud API is the second major deployment mode.} The 195 repositories assigned to \textit{Bundled Model Runtime} show that remote model access has become an important, but still secondary, integration strategy.
+
+%     \item \textbf{Bundled Model Runtime and user-configurable setups are uncommon as primary modes.} Their very small counts suggest that most repositories do not package models directly as their main pattern, nor do they primarily present backend switching as the dominant deployment design.
+% \end{itemize}
+
+\vspace{0.05cm}
+\noindent
+\textbf{(2) LLM Service Suppliers.}
+We further analyze the distribution of LLM service suppliers to better understand the functional characteristics and ecosystem dependencies of LLM components. 
+Since the supplier in the \texttt{Separate Model Runtime} mode is determined by user-side model selection, 
+    while the proportions of \texttt{Bundled Model Runtime} and \texttt{Configurable Backend} modes are relatively small, our analysis primarily focuses on supplier distributions under the \texttt{Cloud-based API} load mode.
+Specifically, 
+    this part investigates 
+a. the API usage patterns adopted by LLM-enabled OSS, such as reliance on single-provider versus multi-provider integrations
+b. the prevalence of products from different LLM service suppliers in open-source software, 
+c. whether particular suppliers exhibit distinct associations with specific functional roles of LLM components.
+
+% \begin{figure}[t]
+%   \centering
+
+%   \begin{minipage}[t]{0.36\textwidth}
+%     \centering
+%     \vbox to 0.3\textheight{%
+%       \vfil
+%       \small
+%       \resizebox{\linewidth}{!}{%
+%         \input{Tables/RQ3_USAGE}
+%       }
+%       \vfil
+%     }
+%     \captionof{table}{Cloud API usage patterns among repositories.}
+%     \label{tab:rq3_usage}
+%   \end{minipage}
+%   \hfill
+%   \begin{minipage}[t]{0.60\textwidth}
+%     \centering
+%     \vbox to 0.2\textheight{%
+%       \vfil
+%       \includegraphics[width=\linewidth]{Figures/RQ3_vendors_top.png}
+%       \vfil
+%     }
+%     \captionof{figure}{Top API suppliers among cloud-based AI repositories.}
+%     \label{fig:rq3_vendors}
+%   \end{minipage}
+
+% \end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.82\linewidth]{Figures/RQ3_vendors_top.png}
+  \caption{Major API suppliers in the original study of cloud-based LLM-enabled repositories.}
+  \label{fig:rq3_vendors}
+\end{figure}
+
+
+
+
+\textbf{a. API Usage Patterns.}
+We first analyze API usage patterns among repositories with cloud-API evidence by categorizing their supplier integration strategies. 
+    % as shown in Table~\ref{tab:rq3_usage}.
+The results show that approximately 55\% of repositories integrate multiple suppliers, 
+    36\% rely on a single supplier, and 9\% invoke cloud APIs without clearly exposing vendor identifiers.
+These results suggest that multi-provider orchestration has become common in OSS, 
+    particularly in agent frameworks and platform-style systems, although single-provider dependence remains prevalent in lightweight and application-oriented repositories.
+
+\textbf{b. Supplier Distribution.}
+We further examine the distribution of API suppliers in cloud-based AI repositories.
+As shown in Figure~\ref{fig:rq3_vendors}, OpenAI remains the dominant supplier, with 366 recorded associations, followed by Anthropic (162) and Google Gemini (158).
+Other suppliers,
+    including Amazon Bedrock, DeepSeek, Cohere, Mistral, and Perplexity, form a visible but substantially smaller long-tail ecosystem.
+Overall, 
+    the ecosystem is becoming more diversified, yet remains highly concentrated around a few mainstream providers.
+
+% \input{Tables/RQ3_USAGE}
+
+% \textbf{a. API Usage Patterns.}
+% We first analyze API usage patterns among repositories with cloud-API evidence by categorizing their supplier integration strategies, 
+%     as shown in Table~\ref{tab:rq3_usage}.
+% Approximately 55\% of repositories integrate multiple suppliers, 
+%     36\% rely on a single supplier, and 9\% invoke cloud APIs without clearly exposing vendor identifiers.
+% These results suggest that multi-provider orchestration has become common in OSS, 
+%     particularly in agent frameworks and platform-style systems, although single-provider dependence remains prevalent in lightweight and application-oriented repositories.
+
+% \textbf{b. Supplier Distribution.}
+% We further examine the distribution of API suppliers in cloud-based AI repositories.
+% As shown in Figure~\ref{fig:rq3_vendors}, \textit{OpenAI} remains the dominant supplier, appearing in 31.7\% of repositories, 
+%     followed by \textit{Anthropic} (14.0\%) and \textit{Google Gemini} (13.7\%).
+% Other suppliers,
+%     including \textit{Amazon Bedrock}, \textit{DeepSeek}, \textit{Cohere}, \textit{Mistral}, and \textit{Perplexity}, form a visible but substantially smaller long-tail ecosystem.
+% Overall, 
+%     the ecosystem is becoming more diversified, yet remains highly concentrated around a few mainstream providers.
+
+\textbf{c. Vendor-Function Associations.}
+We then analyze whether different suppliers are associated with distinct functional roles.
+% by computing lift-based vendor-function associations (Table~\ref{tab:rq3-vendor-lift}).
+The results reveal clear specialization patterns:   
+    Anthropic is more associated with \texttt{Agent}, \texttt{Automation} and \texttt{Tool Use}, 
+Cohere with \texttt{Document Parsing}, \texttt{OCR} and \texttt{Tables}, 
+DeepSeek with \texttt{Web Crawling} and \texttt{Cleaning},
+and Google Gemini with \texttt{Image Generation} and \texttt{Editing}.
+In contrast, 
+    OpenAI appears more broadly across repositories and is strongly associated with \texttt{Training}, \texttt{Fine-tuning}  \texttt{Distillation} and \texttt{Video Analysis or Enhancement}.
+These findings suggest that API suppliers exhibit visible functional specialization rather than acting as fully interchangeable endpoints.
+
+% \begin{figure}[htbp]
+%   \centering
+%   \IfFileExists{Figures/RQ3_vendors_top.png}{%
+%     \includegraphics[width=\linewidth]{Figures/RQ3_vendors_top.png}%
+%   }{%
+%     \fbox{\parbox[c][0.28\textheight][c]{0.92\linewidth}{\centering
+%     Placeholder for top-vendor distribution figure\\
+%     Suggested filename: \texttt{Figures/RQ3\_vendors\_top.png}}}%
+%   }
+%   \caption{Top API suppliers among cloud-based AI repositories.}
+%   \label{fig:rq3_vendors}
+% \end{figure}
+
+% \input{Tables/RQ3_VENDOR_FUNCTION_LIFT}
+
+% To further reveal the structural dynamics behind AI integration in OSS,
+% we examine the use of \textbf{cloud-based AI APIs} from several descriptive perspectives:
+% \emph{single-/multi-supplier usage}, \emph{supplier distribution},
+% \emph{regional API-explained functionality}, and \emph{vendor--function association patterns}.
+% Compared with the load-mode analysis above, the focus here is narrower:
+% we consider only repositories that explicitly invoke external AI services,
+% and analyze not only \emph{which vendors are adopted}, but also
+% \emph{whether projects rely on one vendor or several}, how API-mediated functionality varies across countries,
+% and which functional roles are more frequently associated with different suppliers.
+
+% \textbf{API usage pattern: single-vendor dependence coexists with multi-vendor orchestration.}
+% We first classify all repositories with cloud-API evidence by their API usage type
+% (Table~\ref{tab:rq3_usage}).
+
+
+% Among the repositories using cloud APIs, about \textbf{55\%} integrate
+% multiple suppliers, \textbf{36\%} depend on a single supplier, and \textbf{9\%}
+% invoke cloud APIs without clearly exposing recognizable vendor keywords.
+% This indicates that the OSS ecosystem has already moved beyond a purely
+% single-provider paradigm. However, single-vendor dependence remains common,
+% especially in lightweight wrappers and application prototypes,
+% while multi-vendor integration increasingly appears in agent systems,
+% routing frameworks, and platform-style projects.
+% Overall, the ecosystem presents a mixed landscape:
+% vendor lock-in persists, but multi-provider orchestration has become
+% an important emerging pattern since the post-2023 LLM wave.
+
+% \textbf{Supplier concentration remains strong despite visible diversification.}
+% We then examine which API suppliers dominate the ecosystem.
+% The eight most frequent suppliers are
+% \textbf{OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Cohere,
+% Mistral, DeepSeek, and Perplexity}, together accounting for roughly
+% \textbf{90\%} of all cloud-API repositories.
+% OpenAI appears in \textbf{366 (31.7\%)}, Anthropic in \textbf{162 (14.0\%)},
+% and Google Gemini in \textbf{158 (13.7\%)}, forming a clear head-heavy structure.
+
+
+
+% Although the provider landscape is no longer monopolized by a single vendor,
+% adoption is still highly concentrated in a small leading group.
+% In practical terms, this means that OSS developers do explore alternatives,
+% but most integrations remain anchored around a limited number of mainstream providers.
+% Thus, the ecosystem is better characterized as
+% \emph{diversified under concentration} rather than fully decentralized.
+
+% \textbf{Regional API-explained functionality varies substantially.}
+% Beyond supplier adoption, we further examine how much of the observed functionality in cloud-API repositories can be associated with the suppliers they use.
+% Table~\ref{tab:rq3_country_api_coverage} summarizes this country-level pattern.
+
+% \input{Tables/RQ3_COUNTRY_API_COVERAGE}
+
+% The results reveal a clear cross-country gap.
+% \textbf{Japan} shows the highest average API-explained functional proportion (\textbf{0.83}), followed closely by the \textbf{United States} (\textbf{0.75}).
+% \textbf{Singapore} and \textbf{France} occupy a middle tier,
+% while \textbf{China} and \textbf{India} show markedly lower values
+% (\textbf{0.51} and \textbf{0.48}, respectively).
+% This pattern suggests that cloud-API usage is not equally organized across regional OSS ecosystems.
+% Higher values likely reflect more explicit API-mediated functionality and clearer vendor traces,
+% whereas lower values may indicate lighter-weight wrappers, partial disclosure,
+% or stronger reliance on local models, self-designed algorithms, or mixed deployment paths.
+% Therefore, the cloud-API layer in OSS should not be interpreted as a geographically uniform phenomenon;
+% its observability and completeness vary substantially across national contexts.
+
+% \textbf{Different suppliers are associated with different functional roles.}
+% We further examine vendor--function association patterns to understand whether API suppliers are used as interchangeable endpoints or whether they tend to appear in different types of workflows.
+% Rather than treating vendor adoption only as a frequency ranking,
+% we compare the functional categories that are more frequently observed among repositories using each supplier.
+
+% Representative vendor--function association patterns are listed in Table~\ref{tab:rq3-vendor-lift}.
+
+
+% The results reveal clear specialization signals.
+% For example, \textbf{Amazon Bedrock} is more frequently associated with
+% \emph{Safety / Moderation / Filtering},
+% while \textbf{Anthropic} is more visible in
+% \emph{Agent / Automation / Tool Use}.
+% \textbf{Cohere} is closely linked to
+% \emph{Document Parsing / OCR / Tables} and \emph{Search / Embeddings},
+% whereas \textbf{DeepSeek} shows stronger association with
+% \emph{Web Crawling / Cleaning} and
+% \emph{Translation / Summarization / Information Extraction}.
+% \textbf{Google Gemini} stands out in
+% \emph{Image Generation / Editing};
+% \textbf{OpenAI} appears more broadly and is also associated with
+% \emph{Training / Fine-tuning / Distillation} and
+% \emph{Video Analysis / Enhancement};
+% and \textbf{Perplexity} is notably related to
+% \emph{Search / Embeddings}.
+
+% These results suggest that API suppliers are not simply interchangeable endpoints exposing a homogeneous capability pool.
+% Instead, the OSS ecosystem has developed a visible
+% \emph{vendor--function division of labor}.
+% Some providers behave like general backbones,
+% whereas others are more frequently selected for specific workflows or content types.
+% In other words, supplier differences in OSS are expressed not only through adoption frequency,
+% but also through the kinds of functions that developers entrust to each provider.
+
+
+%We further analyze the adoption of cloud-based AI service providers by counting how many repositories are associated with each supplier. In the current supplier table, 388 repositories contain identifiable supplier usage signals. Because one repository may use multiple providers, the following shares should be interpreted as repository-level coverage rather than mutually exclusive market shares. OpenAI is by far the most widely adopted supplier, appearing in 366 repositories (94.3\% of repositories with supplier signals). It is followed by Anthropic (162, 41.8\%), Google Gemini (158, 40.7\%), Amazon Bedrock (102, 26.3\%), and DeepSeek (82, 21.1\%). Cohere (38, 9.8\%), Mistral (37, 9.5\%), and Perplexity (18, 4.6\%) form a smaller long-tail group.
+
+%\begin{itemize}
+   % \item \textbf{OpenAI is overwhelmingly dominant.} Its presence in 366 repositories shows that it serves as the default provider in much of the cloud-connected AI OSS ecosystem.
+
+   % \item \textbf{Anthropic and Google Gemini form a clear second tier.} Their coverage levels are substantially below OpenAI, but still large enough to indicate broad ecosystem relevance.
+
+   % \item \textbf{The supplier landscape is concentrated but multi-provider.} The strong lead of OpenAI coexists with frequent secondary adoption of other providers, suggesting that many repositories are not locked to a single API supplier.
+%\end{itemize}
+
+% \clearpage
+
+\subsection{RQ4: Evolution Dynamics.}
+
+\emph{Revision note. This section records the submitted trends. The analysis requires repository snapshots or commit evidence for the date and attributes of each integration. The trends remain provisional until that evidence is recovered.}
+
+\begin{figure}[!t]
+  \centering
+  \begin{subfigure}{\linewidth}
+    \centering
+    \includegraphics[width=0.95\linewidth]{Figures/RQ4_loadmode_cumulative_repositories.png}
+    \caption{Cumulative repositories.}
+    \label{fig:rq4-loadmode-cumulative}
+  \end{subfigure}
+  \vspace{-0.5em}
+
+  \begin{subfigure}{\linewidth}
+    \centering
+    \includegraphics[width=0.95\linewidth]{Figures/RQ4_loadmode_quarterly_repository_additions.png}
+    \caption{Quarterly repository additions.}
+    \label{fig:rq4-loadmode-quarterly}
+  \end{subfigure}
+  \vspace{-0.5em}
+
+  \caption{Deployment trends reported in the original study (2022--2025).}
+  \label{fig:rq4-loadmode-trend}
+\end{figure}
+
+To better understand the long-term evolution of LLM integration in open-source software, 
+we analyze ecosystem dynamics from three complementary perspectives: 
+the expansion of LLM-enabled OSS repositories, 
+the evolution of deployment modes,
+and the evolution of the supplier ecosystem.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{(1) Evolution of LLM-Integrated OSS.}
+As shown in Figure~\ref{fig:rq4-loadmode-cumulative}, 
+    LLM-enabled OSS grows steadily throughout the observation period, with cumulative deployment instances increasing from only a few projects in early 2022 to more than 1,400 by 2025.
+Quarterly additions remain limited in 2022, but increase substantially after 2023-Q1, as reflected by the higher quarterly bars and the simultaneous rise of multiple deployment-mode curves in Figure~\ref{fig:rq4-loadmode-quarterly}
+    indicating the rapid adoption of LLM capabilities across OSS ecosystems. 
+We attribute this acceleration primarily to the emergence and rapid advancement of LLMs represented by ChatGPT~\cite{chatgpt2022},
+    which lowered the barrier to LLM adoption and accelerated the growth of surrounding frameworks and API ecosystems. 
+Overall,
+    LLM capabilities are evolving from experimental features into increasingly common functionality in OSS projects.
+
+Notably,
+    this growth is not driven solely by newly created AI-native repositories. 
+A substantial proportion 25.3\% of quarterly additions originates from existing repositories progressively integrating LLM components into pre-existing systems.
+This suggests that LLMs are increasingly becoming general-purpose capabilities embedded into diverse software projects rather than remaining confined to standalone AI applications.
+% LLM-enabled OSS shows sustained growth throughout the observation period, with a particularly visible acceleration after 2023. 
+% This trend indicates that LLM integration has moved beyond early experimentation and has become increasingly common in actively maintained open-source projects. 
+% More importantly, the evolution is not limited to repository-level scale expansion: as shown by the increasing deployment-mode counts in Figure~\ref{fig:rq4-loadmode-trend}, projects also become more diverse in how they incorporate and expose LLM capabilities.
+
+\vspace{0.05cm}
+\noindent
+\textbf{(2) Deployment Modes Evolution.}
+As shown in Figure~\ref{fig:rq4-loadmode-quarterly}, 
+    different LLM deployment modes exhibit a relatively stable hierarchical structure throughout the evolution process. 
+\texttt{Separate Model Runtime} consistently maintains the largest cumulative scale,
+    followed by \texttt{Cloud-based API}, while \texttt{Bundled Model Runtime} and \texttt{Configurable Backend} remain comparatively limited. 
+This suggests that the LLM-integrated OSS ecosystem is gradually converging toward two dominant deployment paradigms: 
+    standalone local inference and cloud-based API invocation.
+
+We attribute this trend primarily to the trade-offs among flexibility, 
+    infrastructure cost, and system control. 
+\texttt{Separate Model Runtime} provides stronger local control, 
+    privacy protection, and model customizability, which likely explains its long-term dominance.
+In contrast,
+    \texttt{Cloud-based API} offers lower integration and infrastructure barriers, making it attractive for rapid adoption across OSS projects. 
+Meanwhile,
+    \texttt{Bundled Model Runtime} requires distributing model artifacts together with software systems, introducing substantial storage, deployment, and maintenance overhead.
+Overall,
+    the evolution of LLM deployment modes shows convergence toward a small number of practical integration paradigms rather than increasing fragmentation.
+% \textbf{(2) Evolution of Deployment Modes.}
+% Figure~\ref{fig:rq4-loadmode-trend} summarizes the evolution of LLM component deployment modes from both cumulative and quarterly perspectives. 
+% The upper panel shows that \texttt{Separate Model Runtime} consistently contributes the largest cumulative share, followed by \texttt{Cloud-based API}. 
+% This indicates that separate local execution remains the dominant deployment strategy in LLM-enabled OSS, while cloud-based API invocation forms the second major integration path. 
+% In contrast, \texttt{Bundled Model Runtime} and \texttt{Configurable Backend} remain comparatively smaller throughout the timeline.
+
+% The lower panel further explains where quarterly growth comes from. 
+% The colored lines report quarterly additions for each load mode, while the stacked gray bars separate additions introduced by newly created repositories from those introduced by existing repositories. 
+% Most quarterly additions are contributed by existing repositories, especially during the high-growth quarters in 2023 and 2024. 
+% This pattern suggests that many OSS projects continue to evolve after creation by adding new LLM deployment modes, rather than remaining fixed to their initial integration design. 
+% Overall, LLM-enabled OSS is growing not only in scale, but also in deployment heterogeneity.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\linewidth]{Figures/RQ4_qtr_metrics_trend_cumulative.png}
+  \caption{Cloud-API supplier concentration reported in the original study (2023--2025).}
+  \label{fig:rq4_trend}
+\end{figure}
+
+\vspace{0.05cm}
+\noindent
+\textbf{(3) Evolution of Supplier Ecosystem.}
+As shown in Figure~\ref{fig:rq4_trend}, 
+    we use the \texttt{Herfindahl- Hirschman Index}~\cite{rhoades1993hhi} to measure cloud-API supplier concentration. 
+This metric is widely used to quantify concentration within markets or ecosystems by modeling the distribution of participant shares, 
+    where higher values indicate stronger dominance by a small number of suppliers and lower values indicate a more diversified ecosystem. 
+The index reaches 1.00 in 2023Q1,
+    suggesting that early cloud-API usage was highly concentrated among a few suppliers.
+It then declines continuously and stabilizes around 0.30 after 2024Q2, 
+    indicating the emergence of a more stable multi-supplier ecosystem.
+
+We attribute this transition primarily to the rapid expansion of the LLM ecosystem.
+As commercial model providers,
+    cloud platforms, and open-source inference services beyond OpenAI gradually matured, OSS projects gained access to a broader range of API suppliers, accelerating ecosystem diversification. 
+The subsequent stabilization of the index further suggests that the ecosystem is not evolving toward unlimited fragmentation, 
+    but rather toward a relatively mature structure composed of multiple dominant suppliers.
+Overall,
+    cloud-API integration is evolving from early dependence on a small number of providers toward a more open and stable multi-supplier ecosystem.
+
+
+% \dk{------------------------------}
+
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Evolution of Programming Language Adoption.}
+% Figure~\ref{fig:rq4-language-trend} shows the temporal dynamics of programming language usage in AI-enhanced OSS from 2022 to 2025. Python exhibits by far the fastest cumulative growth and becomes increasingly dominant over time. By contrast, Java and C++ also grow during the observation period, but remain substantially smaller in scale. This pattern suggests that the expansion of AI-enhanced OSS is primarily driven by Python-based projects, while other major languages continue to play secondary but still growing roles.
+% \begin{figure}[h]
+%   \centering
+%   \includegraphics[width=\linewidth]{Figures/RQ4_language_trend.png}
+%   \caption{Temporal dynamics of programming language usage in AI-enhanced OSS (2022--2025).}
+%   \label{fig:rq4-language-trend}
+% \end{figure}
+
+% \zd{add new part:api vendor}
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{API Vendor Usage Dynamics.}
+% We examine the temporal evolution of cloud-API supplier concentration using the Herfindahl--Hirschman Index (HHI). 
+% A higher HHI indicates that supplier usage is more concentrated among a small number of vendors, while a lower HHI indicates a more diversified supplier landscape.
+
+% As shown in Figure~\ref{fig:rq4_trend}, 
+% the cloud-API supplier ecosystem experiences a clear diversification process over time.
+% In \textbf{2023~Q1}, the HHI is \textbf{1.00}, indicating an almost fully concentrated supplier structure at the beginning of the observation window.
+% It then drops sharply to \textbf{0.80} in \textbf{2023~Q2} and further decreases to \textbf{0.47} in \textbf{2023~Q4}, suggesting that repositories increasingly began to adopt a broader set of API suppliers.
+% By \textbf{2024~Q2}, the HHI reaches \textbf{0.30}, showing that supplier usage had become substantially more diversified than in the early stage.
+
+
+
+% After \textbf{2024~Q2}, the HHI remains relatively stable, fluctuating only slightly between approximately \textbf{0.25} and \textbf{0.30}.
+% This pattern suggests that the cloud-API ecosystem does not continue moving toward unlimited diversification.
+% Instead, after an initial expansion of supplier choices, the ecosystem enters a more stable structure in which multiple suppliers coexist, while leading vendors still retain substantial aggregation advantages.
+
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Api Vendor Usage Dynamic.}Temporal dynamics show diversification first, followed by partial re-centralization.
+% To quantify concentration and diversity over time,
+% we use four indicators: the Herfindahl--Hirschman Index (HHI),
+% normalized entropy, API share, and the multi-supplier ratio
+% (Table~\ref{tab:rq4_metrics}).
+% \input{Tables/RQ4_METRICS}
+
+% The quarterly trend (Figure~\ref{fig:rq4_trend}) shows a rapid
+% supplier diversification phase followed by partial re-centralization.
+% From \textbf{2023~Q1 to 2023~Q2}, HHI dropped from \textbf{1.00} to \textbf{0.74},
+% while entropy rose from \textbf{0.00} to \textbf{0.46}, indicating that the cloud-API
+% landscape quickly expanded beyond an initially near-single-vendor state.
+% By \textbf{2024~Q1}, HHI further declined to \textbf{0.21}, entropy climbed to \textbf{0.88},
+% and the multi-supplier ratio reached \textbf{0.80}, marking the peak of ecosystem diversity.
+% However, by \textbf{2024~Q3}, HHI rebounded to \textbf{0.42}, suggesting a visible
+% \emph{re-centralization} process in which leading vendors,
+% most notably OpenAI and Anthropic, regained aggregation advantages.
+
+% \begin{figure}[t]
+%   \centering
+%   \includegraphics[width=\linewidth]{Figures/RQ4_qtr_metrics_trend_cumulative.png}
+%   \caption{Temporal evolution of supplier diversity and concentration.}
+%   \label{fig:rq4_trend}
+% \end{figure}
+
+% This temporal pattern suggests that the cloud-API ecosystem does not evolve in
+% a monotonic direction toward ever-increasing diversity.
+% Instead, it appears to oscillate between two forces:
+% new provider entry and experimentation on the one hand,
+% and renewed consolidation around providers with stronger model quality,
+% developer mindshare, or platform integration advantages on the other.
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Adoption and Transition of LLM Components.}
+
+% \zd{updated}
+
+% We next examine how LLM component load modes evolve in the OSS ecosystem. To this end, we analyze the temporal dynamics of four major load modes, namely \texttt{Separate Model Runtime}, \texttt{Cloud-based API}, \texttt{Bundled Model Runtime}, and \texttt{Configurable Backend}, from both cumulative and incremental perspectives. We further distinguish between contributions from newly created repositories and load-mode extensions introduced by existing repositories.
+
+% \subsubsection{Overall Evolution of Load Modes.}
+% Figure~\ref{fig:rq4-loadmode-trend} presents the temporal evolution of LLM component load modes in OSS. Across the observation period, \texttt{Separate Model Runtime} remains the dominant mode and exhibits the fastest cumulative growth, indicating that separate local execution has become the most prevalent deployment strategy for LLM components in OSS projects. At the same time, \texttt{Cloud-based API} and \texttt{Configurable Backend} also show substantial upward trends, especially in the later stages of the timeline, suggesting that external API invocation and flexible deployment choices are becoming increasingly common. By contrast, \texttt{Bundled Model Runtime} grows more steadily and remains the least prevalent mode among the four, indicating that directly packaging models or related runtime assets into repositories is less frequently adopted than separate local execution or external service integration.
+
+
+% \begin{figure}[t]
+%   \centering
+%   \includegraphics[width=\textwidth]{Figures/RQ4_loadmode_trend_combined.png}
+%   \caption{Trends of LLM component loading modes in OSS under LLM-priority load-mode mappings: (a) cumulative evolution of load modes; (b) quarterly additions of new load modes; (c) contributions from newly created repositories; and (d) existing repositories adding new load modes.}
+%   \label{fig:rq4-loadmode-trend}
+% \end{figure}
+
+% \subsubsection{Quarterly Additions of New Load Modes.}
+% As shown in Figure~\ref{fig:rq4-loadmode-trend}, load-mode growth accelerates noticeably toward the end of the observation window. In particular, \texttt{Separate Model Runtime}, \texttt{Cloud-based API}, and \texttt{Configurable Backend} all experience sharp increases in newly added cases in the final quarters, reflecting a rapid expansion of deployment diversity in recent OSS development. This pattern suggests that AI-enhanced OSS is not only growing in scale, but is also becoming increasingly heterogeneous in how AI capabilities are integrated and exposed.
+
+
+% \subsubsection{Contributions from New and Existing Repositories.}
+% Figure~\ref{fig:rq4-loadmode-trend} further distinguishes between two sources of load-mode growth: newly created repositories and existing repositories that add new load modes over time. The results show that both sources contribute to the expansion of load modes, but existing repositories play an especially important role in the later stages. In particular, the number of existing repositories adding new load modes rises sharply toward the end of the timeline, indicating that many OSS projects are not fixed to a single deployment strategy, but instead continue to evolve by incorporating additional integration modes. Meanwhile, newly created repositories also contribute to the spread of \texttt{Separate Model Runtime}, \texttt{Cloud-based API}, and \texttt{Configurable Backend}, suggesting that recent entrants are born with increasingly diverse deployment patterns.
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{Evolution of Integration Characteristics.}
+
+
+\subsection{RQ5: Security and Compliance Risks.}
+\emph{Revision note. The original study supplies the case totals, which require reconciliation with the repository-level audit ledger and the available maintainer correspondence.}
+To assess the security and license compatibility of LLM component usage in OSS,
+    we focus on two prevalent issues in the open-source ecosystem and conduct a systematic analysis of the identified projects: 
+    plaintext API credential leakage, and license compliance risks.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{(1) Plaintext API Credential Leakage.}
+As cloud APIs become a dominant paradigm for LLM integration, 
+    OSS projects increasingly face credential-exposure risks.
+Prior studies~\cite{liao2024rapidapi,zhang2023dontleakkeys} have shown that leaked API credentials can lead to API abuse and substantial financial losses.
+The submitted audit reported 75 repositories with plaintext credential findings. The proportion depends on the audited repository set, which is pending reconciliation.
+These leakages involve multiple LLM service providers,
+    including OpenAI (17), Google (8), Anthropic (2), and AWS (4). 
+Exposed credentials commonly appear in hard-coded examples,
+    configuration files, initialization scripts, and documentation artifacts.
+
+We argue that credential leakage in the LLM ecosystem introduces greater financial sensitivity than traditional API exposure.
+Mainstream LLM services typically adopt token-based pricing models~\cite{openai-api-pricing};
+once exposed credentials are abused, attackers can rapidly generate large volumes of requests through automated invocation,
+    potentially causing substantial financial losses. 
+As cloud-API integration continues to expand, 
+    such high-value credentials are becoming an increasingly important attack surface within OSS ecosystems.
+\textbf{
+As part of responsible disclosure and ethical research practice, 
+    we reported those API credential leakage cases to the corresponding projects, and maintainers of 8 projects responded with acknowledgements, credential revocations, repository updates, or completed fixes.}
+These responses suggest that the identified leakages represent practical security risks in real-world OSS ecosystems rather than merely experimental findings.
+
+% As discussed, 
+%     cloud API–based deployment is widely adopted for LLM integration; 
+% however,
+%     prior studies~\cite{liao2024rapidapi} have shown that this paradigm can lead to API misuse and potentially significant financial losses.
+% Across the 1,036 repositories in our dataset, 
+%     we identify 75 repositories (7.7\%) exhibiting API key leakage.
+% These leakages involve multiple LLM service suppliers, 
+%     including \dk{xxx (count), xxx, and xxx}.\zd{These leakages involve multiple service providers, including OpenAI (17), Google (8), Anthropic (2), and AWS (4).}
+% The exposures occur through various channels, 
+%     such as hard-coded examples, configuration files, setup scripts, and documentation artifacts.
+
+% These findings indicate that API key leakage that is a long-standing security issue, 
+%     remains prevalent in the LLM era and can lead to significant financial risks.
+% Under the pricing models of mainstream providers (e.g., OpenAI APIs~\cite{openai-api-pricing}),
+%     usage is typically billed based on token consumption. 
+% In the event of key leakage without proper safeguards, 
+%     attackers can rapidly issue large volumes of requests, resulting in potential losses ranging from tens to thousands, or even tens of thousands of US dollars, depending on the scale of abuse and the model used.
+% We have reported \dk{xx}\zd{xxxxxxxxxxx} identified API key leakage cases to the corresponding projects,
+%     among which \dk{xxx}\zd{xxxxxxxxxxx} have received responses,\zd{ranging from acknowledgements and confirmation of the issue to explicit commitments to update the project and, in several cases, completed fixes.}
+% \dk{Is there any other positive response, like ``Acknowledgement''}.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{(2) License Compliance Risks.}
+We further identify 70 LLM-enabled OSS repositories (approximately 7.0\%) with license compliance issues. 
+Among them,
+    50 repositories lack explicit repository-level licensing declarations, i.e., neither a standard \texttt{LICENSE} file nor SPDX-style metadata is provided, resulting in unclear conditions for reuse, redistribution, and downstream integration. 
+The remaining 20 repositories exhibit copyleft compliance conflicts:
+    although their repository-level declarations are typically permissive licenses such as \texttt{Apache-2.0}, \texttt{MIT}, or \texttt{BSD}, the repositories simultaneously contain \texttt{GPL/AGPL}-related components, dependencies, or licensing evidence inconsistent with the declared licensing obligations.
+All reported cases were manually validated following rule-based screening.
+
+We argue that license compliance in LLM-integrated OSS is substantially more complex than in traditional OSS. 
+These repositories increasingly combine heterogeneous artifacts, 
+    including code, models, datasets, prompts, model wrappers, and third-party AI services, while repository-level license declarations often fail to accurately reflect the licensing boundaries of all integrated components. 
+\textbf{As a result,
+    repository-level licensing information alone is often insufficient for reliable compliance assessment in LLM-integrated OSS.
+As part of responsible disclosure and ethical research practice,
+    we notified all 70 affected repositories. 
+By the time of submission,
+    6 repositories had responded, all of which subsequently completed corresponding fixes.}
+These findings suggest that license compliance issues in LLM-integrated OSS represent practical ecosystem risks rather than merely formal declaration problems.
+% We further identify 70 repositories (about 7.0\%) with license inconsistencies or potential violations. 
+% More concretely, 50 of these repositories lack clear repository-level licensing information, i.e., neither a standard LICENSE file nor SPDX-style metadata is available, making reuse and redistribution conditions unclear. 
+% The remaining 20 repositories exhibit stronger compliance risk signals: although the repository-level declaration appears permissive, the collected evidence contains GPL/AGPL-related clues suggesting potentially stronger copyleft obligations. 
+% Among these 20 cases, 19 still provide a repository-level license file, whose declared licenses are predominantly permissive, including 11 Apache-2.0, 5 MIT, 3 BSD-3-Clause, and 1 BSD-2-Clause, while only 1 case lacks a repository-level license file. 
+% Such patterns indicate that license compliance remains underdeveloped in a non-trivial fraction of AI-enhanced OSS projects. Compared with traditional OSS, compliance assessment in AI-enhanced repositories is often more difficult because projects may combine heterogeneous artifacts such as code, wrappers, models, datasets, prompts, and third-party integrations, making repository-level declarations insufficient for reliable compliance judgment. 
+% To improve reliability, suspicious cases were first identified through rule-based screening and then manually verified in anonymized form before inclusion in the final statistics. 
+% To further assess the practical significance of these findings, we contacted 12 repositories with suspected license problems; 6 replied, and all 6 subsequently fixed the reported issue. One representative response stated: ``We have added the MIT License file. Thank you for the feedback!''

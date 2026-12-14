@@ -1,0 +1,201 @@
+{
+  "pdf": "D:\\PyCharmPojects\\atlas\\revision_2026-12-01\\full_update\\source\\Figures\\RQ2_llm_repo_pies.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 9,
+  "text_trace_count": 9,
+  "stroke_path_count": 3,
+  "filled_region_count": 4,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 5,
+    "warn": 2,
+    "contained_fill_overlays": 5,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "Java (10)",
+      "text_bbox": [
+        101.6031265258789,
+        45.73488998413086,
+        158.32772827148438,
+        61.09489059448242
+      ],
+      "other_text": null,
+      "other_bbox": [
+        127.1241226196289,
+        24.165557861328125,
+        327.9501647949219,
+        224.99063110351562
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        1
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 3 stroked path(s)",
+      "text": "0.4%",
+      "text_bbox": [
+        171.65481567382812,
+        34.077083587646484,
+        201.15020751953125,
+        48.237083435058594
+      ],
+      "other_text": null,
+      "other_bbox": [
+        127.1241226196289,
+        24.165557861328125,
+        327.9501647949219,
+        224.99063110351562
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 3 stroked path(s)",
+      "text": "(5)",
+      "text_bbox": [
+        178.13137817382812,
+        48.73958969116211,
+        194.64205932617188,
+        62.89958953857422
+      ],
+      "other_text": null,
+      "other_bbox": [
+        127.1241226196289,
+        24.165557861328125,
+        327.9501647949219,
+        224.99063110351562
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 3 stroked path(s)",
+      "text": "0.8%",
+      "text_bbox": [
+        189.30694580078125,
+        69.8700180053711,
+        218.80233764648438,
+        84.03002166748047
+      ],
+      "other_text": null,
+      "other_bbox": [
+        127.1241226196289,
+        24.165557861328125,
+        327.9501647949219,
+        224.99063110351562
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 3 stroked path(s)",
+      "text": "(10)",
+      "text_bbox": [
+        192.25225830078125,
+        84.53250885009766,
+        215.84292602539062,
+        98.69251251220703
+      ],
+      "other_text": null,
+      "other_bbox": [
+        127.1241226196289,
+        24.165557861328125,
+        327.9501647949219,
+        224.99063110351562
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 2 filled region(s)",
+      "text": "0.4%",
+      "text_bbox": [
+        171.65481567382812,
+        34.077083587646484,
+        201.15020751953125,
+        48.237083435058594
+      ],
+      "other_text": null,
+      "other_bbox": [
+        174.30947875976562,
+        36.61842346191406,
+        227.52000427246094,
+        124.56000518798828
+      ],
+      "object_count": 2,
+      "object_indexes": [
+        2,
+        3
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "(5)",
+      "text_bbox": [
+        178.13137817382812,
+        48.73958969116211,
+        194.64205932617188,
+        62.89958953857422
+      ],
+      "other_text": null,
+      "other_bbox": [
+        178.57928466796875,
+        36.61842346191406,
+        227.52000427246094,
+        124.56000518798828
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        3
+      ]
+    }
+  ]
+}

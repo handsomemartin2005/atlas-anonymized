@@ -1,0 +1,7 @@
+\textbf{Background.} An application can expose the same LLM feature through a hosted service and a local runtime. Which backend choices do projects expose for a feature, and how do their declared integration options change across versions?
+
+\noindent\textbf{Method.} We screened \ScreenTotal{} popular public GitHub repositories on 1 December 2026. In \ImplAny{} repositories, a sampled manifest or source file contained a named LLM package or import. We used \sysname rules to characterize this cohort, linked selected SDK constructions to calls in Python syntax trees, and compared versioned paths at 21 dates.
+
+\noindent\textbf{Results.} Among 798 repositories with an inference or serving indicator in implementation files, 526 also had a runtime/loading indicator and 153 had an API-access indicator. Forty-two projects declared at least two separately named installation options for backend families. In Glances, a single reporting feature uses an OpenAI-compatible client for both OpenAI and Ollama and a different client for Anthropic. Across 10,773 comparable adjacent manifest observations, 551 changes added packages while retaining the previous set. Four of nine disappearances of a tracked marker-bearing file had a recorded rename with markers at the destination.
+
+\noindent\textbf{Conclusions.} Manifests reveal which integrations are packaged together. Source-level dispatch can explain how those choices implement a feature, and rename evidence can preserve its observed history across a change in project layout.

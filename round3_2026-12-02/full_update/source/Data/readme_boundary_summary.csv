@@ -1,0 +1,5 @@
+language,eligible,original_hits,short_only,short_retained,lost,revised_hits,storage,coverage,average,trying,copying,graphics,graphical
+Python,10089,8178,2651,57,2594,5584,305,635,152,152,114,123,113
+Java,2299,1449,997,17,980,469,185,162,33,61,37,44,28
+C++,2911,2028,1377,13,1364,664,214,149,71,77,158,243,119
+All,15299,11655,5025,87,4938,6717,704,946,256,290,309,410,260

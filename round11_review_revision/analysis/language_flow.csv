@@ -1,0 +1,4 @@
+language,eligible,candidate,with_files,manifest_plus_0,manifest_plus_1,manifest_plus_5,manifest_plus_10,source_only_detector,positive
+Python,10089,8216,7098,1146,1200,1235,1243,244,1243
+Java,2299,1461,1198,10,10,10,10,0,10
+C++,2911,2050,1132,3,4,4,5,2,5

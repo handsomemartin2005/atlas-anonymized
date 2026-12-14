@@ -1,0 +1,72 @@
+{
+  "pdf": "D:\\PyCharmPojects\\atlas\\revision_2026-12-01\\full_update\\source\\Figures\\RQ2_all_repo_pies.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 9,
+  "text_trace_count": 9,
+  "stroke_path_count": 3,
+  "filled_region_count": 4,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 2,
+    "contained_fill_overlays": 6,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Java (2,299)",
+      "text_bbox": [
+        75.25856018066406,
+        220.48760986328125,
+        151.18316650390625,
+        235.8476104736328
+      ],
+      "other_text": null,
+      "other_bbox": [
+        124.04224395751953,
+        124.56000518798828,
+        204.72000122070312,
+        224.16000366210938
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "(2,299)",
+      "text_bbox": [
+        158.3092041015625,
+        174.423583984375,
+        199.59988403320312,
+        188.5835723876953
+      ],
+      "other_text": null,
+      "other_bbox": [
+        104.58473205566406,
+        70.9039306640625,
+        204.72000122070312,
+        182.96600341796875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        3
+      ]
+    }
+  ]
+}

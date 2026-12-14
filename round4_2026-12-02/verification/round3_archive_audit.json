@@ -1,0 +1,38 @@
+{
+  "archive": "ATLAS_Round3_replication.zip",
+  "sha256": "25fadec9a9d24ac2866cdcd9a430c4b82f132314140796626011bb4dd6f36d34",
+  "rebuilt_pages": 15,
+  "pages_pixel_equal": true,
+  "compared_files": 86,
+  "all_files_match": true,
+  "aggregates": {
+    "options": 42,
+    "manifests": 832,
+    "extras": 547,
+    "calls": 54,
+    "call_repos": 28,
+    "base_sites": 27,
+    "base_repos": 17,
+    "inference_runtime": 526,
+    "same_file": 504,
+    "separate_files": 22,
+    "expansions": 551,
+    "changes": 1129,
+    "disappearances": 9,
+    "rename_with_shared": 4
+  },
+  "forms": {
+    "adjudication.csv": {
+      "rows": 265,
+      "filled": 0
+    },
+    "reviewer_A.csv": {
+      "rows": 265,
+      "filled": 0
+    },
+    "reviewer_B.csv": {
+      "rows": 265,
+      "filled": 0
+    }
+  }
+}

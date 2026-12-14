@@ -1,0 +1,7 @@
+method,tp,fp,fn,tn,precision,recall,f1,reviewed_positive_22,unresolved_flagged_22
+Package marker,27,5,23,142,84.4,54.0,65.9,0,0
+Generation-call rule,28,5,22,142,84.8,56.0,67.5,16,0
+Keyword rule,48,60,2,87,44.4,96.0,60.8,21,18
+"GPT, README",45,47,5,100,48.9,90.0,63.4,20,7
+"GPT, README + files",45,48,5,99,48.4,90.0,62.9,22,7
+"GPT, implementation quote",33,13,17,134,71.7,66.0,68.8,22,4

@@ -1,0 +1,116 @@
+{
+  "benchmark": {
+    "reference": 200,
+    "reference_positive": 50,
+    "reference_negative": 150,
+    "prediction_files": 31,
+    "known_reference_repositories": {
+      "function": 46,
+      "load": 46,
+      "supplier": 36
+    },
+    "reference_pairs": {
+      "function": 155,
+      "load": 105,
+      "supplier": 106
+    }
+  },
+  "ecosystem": {
+    "stage_rows": {
+      "raw_legacy": 4667,
+      "raw_intermediate": 1036,
+      "benchmark_input": 3898,
+      "legacy_score": 1036,
+      "working": 1036,
+      "high": 1006,
+      "functions": 974,
+      "function_review": 974,
+      "mode_compare": 974,
+      "mode_code": 874,
+      "model_review": 1036,
+      "risk_model_review": 874,
+      "released": 1036
+    },
+    "stage_counts": {
+      "raw_legacy": 3898,
+      "raw_intermediate": 1036,
+      "benchmark_input": 3898,
+      "legacy_score": 1036,
+      "working": 1036,
+      "high": 1006,
+      "functions": 974,
+      "function_review": 974,
+      "mode_compare": 974,
+      "mode_code": 874,
+      "model_review": 1036,
+      "risk_model_review": 874,
+      "released": 1036
+    },
+    "raw_ids_match_benchmark_input": true,
+    "working_join_counts": {
+      "raw_legacy": 1036,
+      "raw_intermediate": 1036,
+      "benchmark_input": 1036,
+      "legacy_score": 1036,
+      "working": 1036,
+      "high": 1006,
+      "functions": 974,
+      "function_review": 974,
+      "mode_compare": 974,
+      "mode_code": 874,
+      "model_review": 1036,
+      "risk_model_review": 874,
+      "released": 1036
+    },
+    "functions_without_high": 0,
+    "confidence": {
+      "High": 1006,
+      "Low": 29,
+      "Medium": 1
+    },
+    "working_languages": {
+      "C++": 42,
+      "Python": 939,
+      "Java": 55
+    },
+    "function_rows_by_language": {
+      "Python": 896,
+      "C++": 37,
+      "Java": 41
+    },
+    "function_pairs_by_language": {
+      "Python": 4929,
+      "C++": 187,
+      "Java": 209
+    },
+    "function_rows_with_no_labels": 4,
+    "llm_modes_present": 747,
+    "code_primary_valid": 771,
+    "code_primary_counts": {
+      "user_configurable": 203,
+      "local_runtime": 339,
+      "cloud_api": 229,
+      "missing": 103
+    },
+    "mode_pair_counts": {
+      "local_runtime": 635,
+      "cloud_api": 514,
+      "user_configurable": 455,
+      "bundled": 85
+    },
+    "unique_repos_with_modes": 974,
+    "mode_pairs_with_pushed_at": 1689,
+    "model_review": {
+      "N/A": 972,
+      "False": 30,
+      "True": 34
+    },
+    "risk_model_review_levels": {
+      "no_issue": 855,
+      "high": 15,
+      "low": 3,
+      "medium": 1
+    },
+    "risk_model_review_repos_with_findings": 20
+  }
+}

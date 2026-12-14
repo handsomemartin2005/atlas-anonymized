@@ -1,0 +1,2383 @@
+{
+  "10.1145/3643991.3644907": {
+    "DOI": "10.1145/3643991.3644907",
+    "title": [
+      "PeaTMOSS: A Dataset and Initial Analysis of Pre-Trained Models in Open-Source Software"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-2608-8576",
+        "authenticated-orcid": false,
+        "given": "Wenxin",
+        "family": "Jiang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, United States"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-9831-714X",
+        "authenticated-orcid": false,
+        "given": "Jerin",
+        "family": "Yasmin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Queen's University, Kingston, Ontario, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-7088-0597",
+        "authenticated-orcid": false,
+        "given": "Jason",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0413-4594",
+        "authenticated-orcid": false,
+        "given": "Nicholas",
+        "family": "Synovic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Loyola University Chicago, Chicago, Illinois, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-1431-2249",
+        "authenticated-orcid": false,
+        "given": "Jiashen",
+        "family": "Kuo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-1453-9168",
+        "authenticated-orcid": false,
+        "given": "Nathaniel",
+        "family": "Bielanski",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2208-3893",
+        "authenticated-orcid": false,
+        "given": "Yuan",
+        "family": "Tian",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Queen's University, Kingston, Ontario, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0452-5571",
+        "authenticated-orcid": false,
+        "given": "George K.",
+        "family": "Thiruvathukal",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Loyola University Chicago, Chicago, Illinois, United States of America"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2495-686X",
+        "authenticated-orcid": false,
+        "given": "James C.",
+        "family": "Davis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, United States of America"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "page": "431-443",
+    "container-title": [
+      "Proceedings of the 21st International Conference on Mining Software Repositories"
+    ],
+    "abstract": null,
+    "volume": null,
+    "issue": null
+  },
+  "10.1109/ICSE55347.2025.00006": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          4
+        ]
+      ],
+      "date-time": "2026-11-04T18:02:21Z",
+      "timestamp": 1793815341358,
+      "version": "4.6.1"
+    },
+    "reference-count": 121,
+    "publisher": "IEEE",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              4,
+              26
+            ]
+          ],
+          "date-time": "2025-04-26T00:00:00Z",
+          "timestamp": 1745625600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              4,
+              26
+            ]
+          ],
+          "date-time": "2025-04-26T00:00:00Z",
+          "timestamp": 1745625600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "DOI": "10.1109/icse55347.2025.00006",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          23
+        ]
+      ],
+      "date-time": "2025-06-23T17:24:29Z",
+      "timestamp": 1750699469000
+    },
+    "page": "1540-1552",
+    "source": "Crossref",
+    "is-referenced-by-count": 5,
+    "title": [
+      "The Product Beyond the Model - An Empirical Study of Repositories of Open-Source ML Products"
+    ],
+    "prefix": "10.1109",
+    "author": [
+      {
+        "given": "Nadia",
+        "family": "Nahar",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haoran",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Grace",
+        "family": "Lewis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon Software Engineering Institute"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shurui",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Toronto"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian",
+        "family": "Kästner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3510003.3510209"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SEAA.2018.00018"
+      },
+      {
+        "key": "ref3",
+        "first-page": "2503",
+        "article-title": "Hidden Technical Debt in Machine Learning Systems",
+        "volume-title": "Adv. in Neu. Info. Proc. Sys.",
+        "volume": "28",
+        "author": "Sculley",
+        "year": "2015"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ESEM.2019.8870157"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSME52107.2021.00071"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/REW.2019.00050"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CESSER-IP.2019.00009"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-030-19034-7_14"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSE.2019.2937083"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3292500.3330744"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2213836.2213958"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/2053951720939605"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3274405"
+      },
+      {
+        "key": "ref14",
+        "article-title": "Machine Learning Software Engineering in Practice: An Industrial Case Study",
+        "author": "Rahman",
+        "year": "2019",
+        "journal-title": "arXiv [cs.SE]"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1882362.1882397"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/FOSM.2008.4659248"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2786805.2786850"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2568225.2568260"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3318162"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10664-022-10177-8"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSE-SEIP.2019.00039"
+      },
+      {
+        "key": "ref22",
+        "first-page": "163",
+        "article-title": "State of mutation testing at google",
+        "volume-title": "Proc. 40th ICSE-SEIP",
+        "author": "Petrović",
+        "year": "2018"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/FIE.2018.8658908"
+      },
+      {
+        "key": "ref24",
+        "volume": "1",
+        "author": "Brown",
+        "year": "2011",
+        "journal-title": "The Architecture of Open Source Applications"
+      },
+      {
+        "key": "ref25",
+        "volume-title": "Contributing to Eclipse: Principles, Patterns, and Plug-ins",
+        "author": "Gamma",
+        "year": "2004"
+      },
+      {
+        "key": "ref26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3453478"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MSR.2019.00077"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3552490.3552496"
+      },
+      {
+        "key": "ref29",
+        "volume-title": "Faceswap"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3544902.3546237"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3531146.3533779"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SANER56733.2023.00063"
+      },
+      {
+        "key": "ref33",
+        "article-title": "Comparative analysis of real bugs in open-source Machine Learning projects",
+        "author": "Lai",
+        "year": "2022",
+        "journal-title": "arXiv [cs.SE]"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3540250.3549088"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3379597.3387473"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SEAA56994.2022.00025"
+      },
+      {
+        "key": "ref37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-030-58793-2_2"
+      },
+      {
+        "key": "ref38",
+        "volume-title": "Designing Interactive Systems: A Comprehensive Guide to HCI and Interaction Design",
+        "author": "Benyon",
+        "year": "2010"
+      },
+      {
+        "key": "ref39",
+        "first-page": "321",
+        "article-title": "The Handbook of Human-Machine Interaction: A Human-Centered Design Approach",
+        "author": "Robert",
+        "year": "2017",
+        "journal-title": "Designing and Evaluating User Experience"
+      },
+      {
+        "key": "ref40",
+        "volume-title": "Product Design and Development",
+        "author": "Ulrich",
+        "year": "2016"
+      },
+      {
+        "key": "ref41",
+        "volume-title": "What Is a Product in Product Management?"
+      },
+      {
+        "key": "ref42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CAIN58948.2023.00034"
+      },
+      {
+        "key": "ref43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SANER53432.2022.00029"
+      },
+      {
+        "key": "ref44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/WAIN52551.2021.00024"
+      },
+      {
+        "key": "ref45",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/WAIN52551.2021.00028"
+      },
+      {
+        "key": "ref46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSE-SEIP.2019.00042"
+      },
+      {
+        "key": "ref47",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSE.2015.24"
+      },
+      {
+        "key": "ref48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3544548.3581518"
+      },
+      {
+        "key": "ref49",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3512934"
+      },
+      {
+        "key": "ref50",
+        "first-page": "334",
+        "article-title": "Data validation for machine learning",
+        "volume-title": "Proc. Machine Learning and Systems",
+        "author": "Polyzotis",
+        "year": "2019"
+      },
+      {
+        "issue": "5",
+        "key": "ref51",
+        "article-title": "The data linter: Lightweight, automated sanity checking for ml data sets",
+        "volume-title": "NIPS MLSys Workshop",
+        "volume": "1",
+        "author": "Hynes",
+        "year": "2017"
+      },
+      {
+        "key": "ref52",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.14778/3157794.3157797"
+      },
+      {
+        "key": "ref53",
+        "article-title": "Overton: A data system for monitoring and improving machine-learned products",
+        "author": "Ré",
+        "year": "2019",
+        "journal-title": "arXiv [cs.LG]"
+      },
+      {
+        "key": "ref54",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3290605.3300500"
+      },
+      {
+        "key": "ref55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2702123.2702509"
+      },
+      {
+        "key": "ref56",
+        "article-title": "AI Fairness 360: An Extensible Toolkit for Detecting, Understanding, and Mitigating Unwanted Algorithmic Bias",
+        "author": "Bellamy",
+        "year": "2018",
+        "journal-title": "arXiv [cs.AI]"
+      },
+      {
+        "key": "ref57",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TVCG.2019.2934619"
+      },
+      {
+        "key": "ref58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/WAIN52551.2021.00011"
+      },
+      {
+        "key": "ref59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSE43902.2021.00033"
+      },
+      {
+        "key": "ref60",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MSR59073.2023.00022"
+      },
+      {
+        "key": "ref61",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3510003.3510068"
+      },
+      {
+        "key": "ref62",
+        "volume-title": "Top 10 Programming Languages for Desktop Apps in 2022",
+        "author": "Nehra"
+      },
+      {
+        "key": "ref63",
+        "article-title": "What language are most commonly used for web development",
+        "volume-title": "Amjo"
+      },
+      {
+        "key": "ref64",
+        "article-title": "Perspective API: Using Machine Learning to Reduce Toxicity Online",
+        "volume-title": "Jigsaw"
+      },
+      {
+        "key": "ref65",
+        "volume-title": "Supplementary Documents: The Product Beyond the Model. OSF",
+        "author": "Nahar",
+        "year": "2024"
+      },
+      {
+        "key": "ref66",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3449205"
+      },
+      {
+        "key": "ref67",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2019.2962680"
+      },
+      {
+        "key": "ref68",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BigData.2017.8258038"
+      },
+      {
+        "key": "ref69",
+        "article-title": "Operationalizing Machine Learning: An Interview Study",
+        "author": "Shankar",
+        "year": "2022",
+        "journal-title": "arXiv [cs.SE]"
+      },
+      {
+        "key": "ref70",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3449081"
+      },
+      {
+        "key": "ref71",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3544548.3581407"
+      },
+      {
+        "key": "ref72",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/humrep/dev334"
+      },
+      {
+        "key": "ref73",
+        "volume-title": "Designing Qualitative Research",
+        "author": "Marshall",
+        "year": "2014"
+      },
+      {
+        "key": "ref74",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/1077800405284363"
+      },
+      {
+        "key": "ref75",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3316/QRJ1102063"
+      },
+      {
+        "key": "ref76",
+        "volume-title": "Card Sorting: Designing Usable Categories",
+        "author": "Spencer",
+        "year": "2009"
+      },
+      {
+        "key": "ref77",
+        "first-page": "17",
+        "article-title": "The Code-Centric Collaboration Perspective: Evidence from Github",
+        "author": "Kalliamvakou",
+        "year": "2014",
+        "journal-title": "Tech. Report, Uni. of Victoria"
+      },
+      {
+        "key": "ref78",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSE.2015.55"
+      },
+      {
+        "key": "ref79",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2702123.2702549"
+      },
+      {
+        "key": "ref80",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2804360.2804366"
+      },
+      {
+        "key": "ref81",
+        "first-page": "74",
+        "article-title": "Evidence for the pareto principle in open source software activity",
+        "volume-title": "Joint Proc. of the 1st Int’l Workshop on MDSM and 5th Int’l Workshop on SQM",
+        "author": "Goeminne",
+        "year": "2011"
+      },
+      {
+        "key": "ref82",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/IWPSE.2003.1231213"
+      },
+      {
+        "key": "ref83",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSM.1998.738508"
+      },
+      {
+        "key": "ref84",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11219-019-09457-2"
+      },
+      {
+        "key": "ref85",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICPC.2016.7503718"
+      },
+      {
+        "key": "ref86",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3382494.3410681"
+      },
+      {
+        "key": "ref87",
+        "volume-title": "Here’s What The Average Tech Startup Looks Like",
+        "author": "Libes"
+      },
+      {
+        "key": "ref88",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSE.2017.2754374"
+      },
+      {
+        "key": "ref89",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3461702.3462527"
+      },
+      {
+        "key": "ref90",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3522664.3528590"
+      },
+      {
+        "key": "ref91",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3551349.3556918"
+      },
+      {
+        "key": "ref92",
+        "article-title": "AHA!: Facilitating AI Impact Assessment by Generating Examples of Harms",
+        "author": "Buçinca",
+        "year": "2023",
+        "journal-title": "arXiv [cs.HC]"
+      },
+      {
+        "key": "ref93",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-030-64148-1_10"
+      },
+      {
+        "key": "ref94",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1609/aaai.v31i1.10633"
+      },
+      {
+        "key": "ref95",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MS.2021.3134386"
+      },
+      {
+        "key": "ref96",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSA-C.2019.00055"
+      },
+      {
+        "key": "ref97",
+        "volume-title": "Machine Learning in Production: From Models to Products",
+        "author": "Kästner",
+        "year": "2022"
+      },
+      {
+        "key": "ref98",
+        "volume-title": "Machine Learning Design Patterns",
+        "author": "Lakshmanan",
+        "year": "2020"
+      },
+      {
+        "key": "ref99",
+        "article-title": "Machine learning architecture and design patterns",
+        "volume": "8",
+        "author": "Washizaki",
+        "year": "2020",
+        "journal-title": "IEEE Softw."
+      },
+      {
+        "key": "ref100",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-1-4842-3432-7"
+      },
+      {
+        "key": "ref101",
+        "article-title": "Common problems with creating machine learning pipelines from existing code",
+        "author": "O’Leary",
+        "year": "2020",
+        "journal-title": "MLSys"
+      },
+      {
+        "key": "ref102",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3551624.3555301"
+      },
+      {
+        "key": "ref103",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jrt.2022.100043"
+      },
+      {
+        "key": "ref104",
+        "article-title": "Towards evaluating and eliciting high-quality documentation for intelligent systems",
+        "author": "Piorkowski",
+        "year": "2020",
+        "journal-title": "arXiv [cs.SE]"
+      },
+      {
+        "key": "ref105",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1147/JRD.2019.2942288"
+      },
+      {
+        "key": "ref106",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3287560.3287596"
+      },
+      {
+        "key": "ref107",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3479582"
+      },
+      {
+        "key": "ref108",
+        "article-title": "(Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs",
+        "author": "Ma",
+        "year": "2023",
+        "journal-title": "arXiv [cs.SE]"
+      },
+      {
+        "key": "ref109",
+        "article-title": "FrugalML: How to use ML prediction APIs more accurately and cheaply",
+        "author": "Chen",
+        "year": "2020",
+        "journal-title": "Adv. Neural Inf. Process. Syst."
+      },
+      {
+        "key": "ref110",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2471/BLT.19.237099"
+      },
+      {
+        "key": "ref111",
+        "article-title": "ML-On-Rails: Safeguarding Machine Learning Models in Software Systems A Case Study",
+        "author": "Abdelkader",
+        "year": "2024",
+        "journal-title": "arXiv [cs.SE]"
+      },
+      {
+        "key": "ref112",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3368089.3409688"
+      },
+      {
+        "key": "ref113",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10796-022-10284-3"
+      },
+      {
+        "key": "ref114",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSE.2015.35"
+      },
+      {
+        "key": "ref115",
+        "volume": "II",
+        "author": "Brown",
+        "year": "2012",
+        "journal-title": "The Architecture of Open Source Applications"
+      },
+      {
+        "key": "ref116",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-031-26852-6_14"
+      },
+      {
+        "key": "ref117",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3510457.3513036"
+      },
+      {
+        "key": "ref118",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3411764.3445518"
+      },
+      {
+        "key": "ref119",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SANER50967.2021.00046"
+      },
+      {
+        "key": "ref120",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3453444"
+      },
+      {
+        "key": "ref121",
+        "article-title": "Model assertions for monitoring and improving ML models",
+        "volume": "abs/2003.01668",
+        "author": "Kang",
+        "year": "2020",
+        "journal-title": "MLSys"
+      }
+    ],
+    "event": {
+      "name": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+      "location": "Ottawa, ON, Canada",
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            26
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    "container-title": [
+      "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx8/11029684/11029718/11029840.pdf?arnumber=11029840",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          24
+        ]
+      ],
+      "date-time": "2025-06-24T06:08:37Z",
+      "timestamp": 1750745317000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/11029840/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "references-count": 121,
+    "URL": "https://doi.org/10.1109/icse55347.2025.00006",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    }
+  },
+  "10.1109/ICSE55347.2025.00185": {
+    "DOI": "10.1109/icse55347.2025.00185",
+    "title": [
+      "A Large-Scale Study of Model Integration in ML-Enabled Software Systems"
+    ],
+    "author": [
+      {
+        "given": "Yorick",
+        "family": "Sens",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Henriette",
+        "family": "Knopp",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sven",
+        "family": "Peldszus",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thorsten",
+        "family": "Berger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "page": "1165-1177",
+    "container-title": [
+      "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)"
+    ],
+    "abstract": null,
+    "volume": null,
+    "issue": null
+  },
+  "10.1145/3605098.3636056": {
+    "DOI": "10.1145/3605098.3636056",
+    "title": [
+      "A Large-Scale Study of ML-Related Python Projects"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-4143-322X",
+        "authenticated-orcid": false,
+        "given": "Samuel",
+        "family": "Idowu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Chalmers | University of Gothenburg, Gothenburg, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-5845-5887",
+        "authenticated-orcid": false,
+        "given": "Yorick",
+        "family": "Sens",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum, Bochum, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3870-5167",
+        "authenticated-orcid": false,
+        "given": "Thorsten",
+        "family": "Berger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum and Chalmers | University of Gothenburg, Bochum, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0283-248X",
+        "authenticated-orcid": false,
+        "given": "Jacob",
+        "family": "Krueger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Eindhoven University of Technology, Eindhoven, Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2672-9230",
+        "authenticated-orcid": false,
+        "given": "Michael",
+        "family": "Vierhauser",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum, Bochum, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          8
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          8
+        ]
+      ]
+    },
+    "page": "1272-1281",
+    "container-title": [
+      "Proceedings of the 39th ACM/SIGAPP Symposium on Applied Computing"
+    ],
+    "abstract": null,
+    "volume": null,
+    "issue": null
+  },
+  "10.1109/icse-seip52600.2021.00033": {
+    "DOI": "10.1109/icse-seip52600.2021.00033",
+    "title": [
+      "Unveiling the Mystery of API Evolution in Deep Learning Frameworks: A Case Study of Tensorflow 2"
+    ],
+    "author": [
+      {
+        "given": "Zejun",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Zhejiang University, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yanming",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Monash University, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xin",
+        "family": "Xia",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Monash University, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Lo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University, Singapore"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiaoxue",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Zhejiang University, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "John",
+        "family": "Grundy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Monash University, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          5
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          5
+        ]
+      ]
+    },
+    "page": "238-247",
+    "container-title": [
+      "2021 IEEE/ACM 43rd International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)"
+    ],
+    "abstract": null,
+    "volume": null,
+    "issue": null
+  },
+  "10.1145/3643916.3644412": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          14
+        ]
+      ],
+      "date-time": "2026-11-14T12:41:54Z",
+      "timestamp": 1794660114431,
+      "version": "4.9.1"
+    },
+    "publisher-location": "New York, NY, USA",
+    "reference-count": 55,
+    "publisher": "ACM",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              15
+            ]
+          ],
+          "date-time": "2024-04-15T00:00:00Z",
+          "timestamp": 1713139200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Italian Ministry of University and Research",
+        "award": [
+          "PRIN 2020 EMELIOT - 2020W3A5FY"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PRIN 2020 EMELIOT - 2020W3A5FY"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Italian Ministry of University and Research",
+        "award": [
+          "DM 352/2022"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "DM 352/2022"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "European Research Council (ERC)",
+        "award": [
+          "851720"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "851720"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "dl.acm.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "DOI": "10.1145/3643916.3644412",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          13
+        ]
+      ],
+      "date-time": "2024-06-13T08:40:20Z",
+      "timestamp": 1718268020000
+    },
+    "page": "370-381",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 39,
+    "title": [
+      "How do Hugging Face Models Document Datasets, Bias, and Licenses? An Empirical Study"
+    ],
+    "prefix": "10.1145",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0008-3038-3977",
+        "authenticated-orcid": false,
+        "given": "Federica",
+        "family": "Pepe",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Sannio, Benevento, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7888-6620",
+        "authenticated-orcid": false,
+        "given": "Vittoria",
+        "family": "Nardone",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Molise, Campobasso, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7965-7712",
+        "authenticated-orcid": false,
+        "given": "Antonio",
+        "family": "Mastropaolo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Software Institute, Universita della Svizzera italiana (USI), Lugano, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2216-3148",
+        "authenticated-orcid": false,
+        "given": "Gabriele",
+        "family": "Bavota",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Software Institute, Universita della Svizzera italiana (USI), Lugano, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0049-1279",
+        "authenticated-orcid": false,
+        "given": "Gerardo",
+        "family": "Canfora",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Sannio, Benevento, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0340-9747",
+        "authenticated-orcid": false,
+        "given": "Massimiliano",
+        "family": "Di Penta",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Sannio, Benevento, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "320",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          13
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_3_2_1_1_1",
+        "unstructured": "2023. Choose an open source license https://choosealicense.com."
+      },
+      {
+        "key": "e_1_3_2_1_2_1",
+        "unstructured": "2023. Open Source Initiative https://opensource.org."
+      },
+      {
+        "key": "e_1_3_2_1_3_1",
+        "volume-title": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, CHI 2023",
+        "author": "Bhat Avinash",
+        "year": "2023",
+        "unstructured": "Avinash Bhat, Austin Coursey, Grace Hu, Sixian Li, Nadia Nahar, Shurui Zhou, Christian Kästner, and Jin L. C. Guo. 2023. Aspirations and Practice of ML Model Documentation: Moving the Needle with Nudging and Traceability. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems, CHI 2023, Hamburg, Germany, April 23--28, 2023. ACM, 749:1--749:17."
+      },
+      {
+        "key": "e_1_3_2_1_4_1",
+        "unstructured": "BigScience. 2022. BigScience Large Open-science Open-access Multilingual Language Model https://huggingface.co/bigscience/bloom."
+      },
+      {
+        "key": "e_1_3_2_1_5_1",
+        "volume-title": "Fairify: Fairness Verification of Neural Networks. arXiv preprint arXiv:2212.06140",
+        "author": "Biswas Sumon",
+        "year": "2022",
+        "unstructured": "Sumon Biswas and Hridesh Rajan. 2022. Fairify: Fairness Verification of Neural Networks. arXiv preprint arXiv:2212.06140 (2022)."
+      },
+      {
+        "key": "e_1_3_2_1_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3236024.3264838"
+      },
+      {
+        "key": "e_1_3_2_1_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ESEM56168.2023.10304801"
+      },
+      {
+        "key": "e_1_3_2_1_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3368089.3409697"
+      },
+      {
+        "key": "e_1_3_2_1_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3338906.3338947"
+      },
+      {
+        "key": "e_1_3_2_1_10_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "J Cohen. 1960. A coefficient of agreement for nominal scales. Educ Psychol Meas. (1960).",
+        "DOI": "10.1177/001316446002000104"
+      },
+      {
+        "key": "e_1_3_2_1_11_1",
+        "unstructured": "Danish Contractor and Carlos Muñoz Ferrandis. 2022. BigScience Large Open-science Open-access Multilingual Language Model https://bigscience.huggingface.co/blog/the-bigscience-rail-license."
+      },
+      {
+        "key": "e_1_3_2_1_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3531146.3533108"
+      },
+      {
+        "key": "e_1_3_2_1_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ipm.2022.103226"
+      },
+      {
+        "key": "e_1_3_2_1_14_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Massimiliano Di Penta Daniel M. Germán Yann-Gaël Guéhéneuc and Giuliano Antoniol. 2010. An exploratory study of the evolution of software licensing. In ICSE (1). ACM 145--154.",
+        "DOI": "10.1145/1806799.1806824"
+      },
+      {
+        "key": "e_1_3_2_1_15_1",
+        "volume-title": "Proceedings of the 40th International Conference on Software Engineering: Companion Proceeedings, ICSE 2018",
+        "author": "Dueñas Santiago",
+        "year": "2018",
+        "unstructured": "Santiago Dueñas, Valerio Cosentino, Gregorio Robles, and Jesús M. González-Barahona. 2018. Perceval: software project data at your will. In Proceedings of the 40th International Conference on Software Engineering: Companion Proceeedings, ICSE 2018, Gothenburg, Sweden, May 27 - June 03, 2018. ACM, 1--4."
+      },
+      {
+        "key": "e_1_3_2_1_16_1",
+        "volume-title": "Understanding and Auditing the Licensing of Open Source Software Distributions. In The 18th IEEE International Conference on Program Comprehension, ICPC 2010",
+        "author": "Germán Daniel M.",
+        "year": "2010",
+        "unstructured": "Daniel M. Germán, Massimiliano Di Penta, and Julius Davies. 2010. Understanding and Auditing the Licensing of Open Source Software Distributions. In The 18th IEEE International Conference on Program Comprehension, ICPC 2010, Braga, Minho, Portugal, June 30-July 2, 2010. IEEE Computer Society, 84--93."
+      },
+      {
+        "key": "e_1_3_2_1_17_1",
+        "volume-title": "31st International Conference on Software Engineering, ICSE 2009, May 16--24, 2009, Vancouver, Canada, Proceedings. IEEE, 188--198",
+        "author": "Daniel",
+        "unstructured": "Daniel M. Germán and Ahmed E. Hassan. 2009. License integration patterns: Addressing license mismatches in component-based development. In 31st International Conference on Software Engineering, ICSE 2009, May 16--24, 2009, Vancouver, Canada, Proceedings. IEEE, 188--198."
+      },
+      {
+        "key": "e_1_3_2_1_18_1",
+        "volume-title": "Towards understanding fairness and its composition in ensemble machine learning. arXiv preprint arXiv:2212.04593",
+        "author": "Gohar Usman",
+        "year": "2022",
+        "unstructured": "Usman Gohar, Sumon Biswas, and Hridesh Rajan. 2022. Towards understanding fairness and its composition in ensemble machine learning. arXiv preprint arXiv:2212.04593 (2022)."
+      },
+      {
+        "key": "e_1_3_2_1_19_1",
+        "unstructured": "Google Inc. 2023. TensorFlow Hub https://www.tensorflow.org/hub."
+      },
+      {
+        "key": "e_1_3_2_1_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICTAI50040.2020.00068"
+      },
+      {
+        "key": "e_1_3_2_1_21_1",
+        "unstructured": "Stephen Hendrick. 2022. Software Bill of Materials (SBOM) and Cybersecurity Readiness. https://tinyurl.com/293v3xte."
+      },
+      {
+        "key": "e_1_3_2_1_22_1",
+        "volume-title": "Seldonian Toolkit: Building Software with Safe and Fair Machine Learning. In 2023 IEEE/ACM 45th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+        "author": "Hoag A.",
+        "year": "2023",
+        "unstructured": "A. Hoag, J. E. Kostas, B. da Silva, P. S. Thomas, and Y. Brun. 2023. Seldonian Toolkit: Building Software with Safe and Fair Machine Learning. In 2023 IEEE/ACM 45th International Conference on Software Engineering: Companion Proceedings (ICSE-Companion). IEEE Computer Society, Los Alamitos, CA, USA, 107--111."
+      },
+      {
+        "key": "e_1_3_2_1_23_1",
+        "unstructured": "Hugging Face. 2023. Hugging Face - Licenses https://huggingface.co/docs/hub/repositories-licenses."
+      },
+      {
+        "key": "e_1_3_2_1_24_1",
+        "unstructured": "Hugging Face. 2023. Hugging Face Hub API Endopoints https://huggingface.co/docs/hub/api."
+      },
+      {
+        "key": "e_1_3_2_1_25_1",
+        "unstructured": "Hugging Face Inc. 2023. Hugging Face https://huggingface.co. https://huggingface.co"
+      },
+      {
+        "key": "e_1_3_2_1_26_1",
+        "volume-title": "An empirical study of pre-trained model reuse in the hugging face deep learning model registry. arXiv preprint arXiv:2303.02552",
+        "author": "Jiang Wenxin",
+        "year": "2023",
+        "unstructured": "Wenxin Jiang, Nicholas Synovic, Matt Hyatt, Taylor R Schorlemmer, Rohan Sethi, Yung-Hsiang Lu, George K Thiruvathukal, and James C Davis. 2023. An empirical study of pre-trained model reuse in the hugging face deep learning model registry. arXiv preprint arXiv:2303.02552 (2023)."
+      },
+      {
+        "key": "e_1_3_2_1_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSE.2019.2909021"
+      },
+      {
+        "key": "e_1_3_2_1_28_1",
+        "volume-title": "ICSR 2015",
+        "author": "Georgia",
+        "year": "2015",
+        "unstructured": "Georgia M. Kapitsaki and Frederik Kramer. 2015. Open Source License Violation Check for SPDX Files. In Software Reuse for Dynamic Systems in the Cloud and Beyond - 14th International Conference on Software Reuse, ICSR 2015, Miami, FL, USA, January 4--6, 2015. Proceeding (Lecture Notes in Computer Science, Vol. 8919). Springer, 90--105."
+      },
+      {
+        "key": "e_1_3_2_1_29_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jss.2016.06.064"
+      },
+      {
+        "key": "e_1_3_2_1_30_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3575879.3575973"
+      },
+      {
+        "key": "e_1_3_2_1_31_1",
+        "volume-title": "Model Zoo: Discover open source deep learning code and pretrained models https://modelzoo.co.",
+        "author": "Koh Jing Yu",
+        "year": "2023",
+        "unstructured": "Jing Yu Koh. 2023. Model Zoo: Discover open source deep learning code and pretrained models https://modelzoo.co."
+      },
+      {
+        "key": "e_1_3_2_1_32_1",
+        "unstructured": "Klaus Krippendorff. 2011. Computing Krippendorff's alpha-reliability. (2011)."
+      },
+      {
+        "key": "e_1_3_2_1_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3495163"
+      },
+      {
+        "key": "e_1_3_2_1_34_1",
+        "volume-title": "A Survey on Bias and Fairness in Machine Learning. ACM Comput. Surv. 54, 6",
+        "author": "Mehrabi Ninareh",
+        "year": "2022",
+        "unstructured": "Ninareh Mehrabi, Fred Morstatter, Nripsuta Saxena, Kristina Lerman, and Aram Galstyan. 2022. A Survey on Bias and Fairness in Machine Learning. ACM Comput. Surv. 54, 6 (2022), 115:1--115:35."
+      },
+      {
+        "key": "e_1_3_2_1_35_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3287560.3287596"
+      },
+      {
+        "key": "e_1_3_2_1_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSE48619.2023.00136"
+      },
+      {
+        "key": "e_1_3_2_1_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3477495.3531959"
+      },
+      {
+        "key": "e_1_3_2_1_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MSR59073.2023.00016"
+      },
+      {
+        "key": "e_1_3_2_1_39_1",
+        "volume-title": "Improving the Nation's Cybersecurity: NIST's Responsibilities Under the",
+        "author": "NIST.",
+        "year": "2021",
+        "unstructured": "NIST. 2021. Improving the Nation's Cybersecurity: NIST's Responsibilities Under the May 2021 Executive Order. https://www.nist.gov/itl/executive-order-14028-improving-nations-cybersecurity"
+      },
+      {
+        "key": "e_1_3_2_1_40_1",
+        "first-page": "4",
+        "article-title": "FairMask: Better Fairness via Model-Based Rebalancing of Protected Attributes",
+        "volume": "49",
+        "author": "Peng Kewen",
+        "year": "2022",
+        "unstructured": "Kewen Peng, Joymallya Chakraborty, and Tim Menzies. 2022. FairMask: Better Fairness via Model-Based Rebalancing of Protected Attributes. IEEE Trans. Softw. Eng. 49, 4 (nov 2022), 2426--2439.",
+        "journal-title": "IEEE Trans. Softw. Eng."
+      },
+      {
+        "key": "e_1_3_2_1_41_1",
+        "doi-asserted-by": "publisher",
+        "unstructured": "Federica Pepe Vittoria Nardone Antonio Mastropaolo Gerardo Canfora Gabriele Bavota and Massimiliano Di Penta. 2023. Dataset of the paper: \"How do Hugging Face Models Document Datasets Bias and Licenses? An Empirical Study\". 10.5281/zenodo.8200098",
+        "DOI": "10.5281/zenodo.8200098"
+      },
+      {
+        "key": "e_1_3_2_1_42_1",
+        "unstructured": "Responsible AI. 2022. Big Science Open Rail-M License https://www.licenses.ai/blog/2022/8/26/bigscience-open-rail-m-license."
+      },
+      {
+        "key": "e_1_3_2_1_43_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s42256-022-00458-8"
+      },
+      {
+        "key": "e_1_3_2_1_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3609502"
+      },
+      {
+        "key": "e_1_3_2_1_45_1",
+        "unstructured": "Donna Spencer. 2009. Card sorting: Designing usable categories. Rosenfeld Media."
+      },
+      {
+        "key": "e_1_3_2_1_46_1",
+        "volume-title": "2018 IEEE Frontiers in Education Conference (FIE). 1--4. ISSN: 2377-634X.",
+        "author": "Spoletini Paola",
+        "unstructured": "Paola Spoletini and Reza M. Parizi. 2018. Bias-aware guidelines and fairness-preserving Taxonomy in software engineering education. In 2018 IEEE Frontiers in Education Conference (FIE). 1--4. ISSN: 2377-634X."
+      },
+      {
+        "key": "e_1_3_2_1_47_1",
+        "unstructured": "The Linux Foundation. 2023. PyTorch Hub https://pytorch.org/hub."
+      },
+      {
+        "key": "e_1_3_2_1_48_1",
+        "volume-title": "AIMMX: Artificial Intelligence Model Metadata Extractor. In MSR '20: 17th International Conference on Mining Software Repositories",
+        "author": "Tsay Jason",
+        "year": "2020",
+        "unstructured": "Jason Tsay, Alan Braz, Martin Hirzel, Avraham Shinnar, and Todd W. Mummert. 2020. AIMMX: Artificial Intelligence Model Metadata Extractor. In MSR '20: 17th International Conference on Mining Software Repositories, Seoul, Republic of Korea, 29--30 June, 2020. ACM, 81--92."
+      },
+      {
+        "key": "e_1_3_2_1_49_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10664-016-9438-4"
+      },
+      {
+        "key": "e_1_3_2_1_50_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3180155.3180221"
+      },
+      {
+        "key": "e_1_3_2_1_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICSM.2015.7332449"
+      },
+      {
+        "key": "e_1_3_2_1_52_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10664-016-9487-8"
+      },
+      {
+        "key": "e_1_3_2_1_53_1",
+        "volume-title": "An Empirical Study on Software Bill of Materials: Where We Stand and the Road Ahead. In 45th IEEE/ACM International Conference on Software Engineering, ICSE 2023",
+        "author": "Xia Boming",
+        "year": "2023",
+        "unstructured": "Boming Xia, Tingting Bi, Zhenchang Xing, Qinghua Lu, and Liming Zhu. 2023. An Empirical Study on Software Bill of Materials: Where We Stand and the Road Ahead. In 45th IEEE/ACM International Conference on Software Engineering, ICSE 2023, Melbourne, Australia, May 14--20, 2023. IEEE, 2630--2642."
+      },
+      {
+        "key": "e_1_3_2_1_54_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MSEC.2023.3237100"
+      },
+      {
+        "key": "e_1_3_2_1_55_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSE.2010.63"
+      }
+    ],
+    "event": {
+      "name": "ICPC '24: 32nd IEEE/ACM International Conference on Program Comprehension",
+      "location": "Lisbon Portugal",
+      "acronym": "ICPC '24",
+      "sponsor": [
+        "SIGSOFT ACM Special Interest Group on Software Engineering",
+        "IEEE CS"
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 32nd IEEE/ACM International Conference on Program Comprehension"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/10.1145/3643916.3644412",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/3643916.3644412",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          18
+        ]
+      ],
+      "date-time": "2025-06-18T19:57:35Z",
+      "timestamp": 1750276655000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://dl.acm.org/doi/10.1145/3643916.3644412"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "references-count": 55,
+    "alternative-id": [
+      "10.1145/3643916.3644412",
+      "10.1145/3643916"
+    ],
+    "URL": "https://doi.org/10.1145/3643916.3644412",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2024-06-13",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "10.1007/s10664-017-9589-y": {
+    "DOI": "10.1007/s10664-017-9589-y",
+    "title": [
+      "An empirical comparison of dependency network evolution in seven software packaging ecosystems"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5824-5823",
+        "authenticated-orcid": false,
+        "given": "Alexandre",
+        "family": "Decan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tom",
+        "family": "Mens",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Philippe",
+        "family": "Grosjean",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          10
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          2
+        ]
+      ]
+    },
+    "page": "381-416",
+    "container-title": [
+      "Empirical Software Engineering"
+    ],
+    "abstract": null,
+    "volume": "24",
+    "issue": "1"
+  },
+  "10.1145/2597073.2597074": {
+    "DOI": "10.1145/2597073.2597074",
+    "title": [
+      "The promises and perils of mining GitHub"
+    ],
+    "author": [
+      {
+        "given": "Eirini",
+        "family": "Kalliamvakou",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Georgios",
+        "family": "Gousios",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Delft University of Technology, Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kelly",
+        "family": "Blincoe",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leif",
+        "family": "Singer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel M.",
+        "family": "German",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniela",
+        "family": "Damian",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          31
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          31
+        ]
+      ]
+    },
+    "page": "92-101",
+    "container-title": [
+      "Proceedings of the 11th Working Conference on Mining Software Repositories"
+    ],
+    "abstract": null,
+    "volume": null,
+    "issue": null
+  },
+  "10.1109/ICSA-C65153.2025.00006": {
+    "DOI": "10.1109/icsa-c65153.2025.00006",
+    "title": [
+      "A Functional Software Reference Architecture for LLM-Integrated Systems"
+    ],
+    "author": [
+      {
+        "given": "Alessio",
+        "family": "Bucaioni",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "M&#x00E4;lardalen University (Sweden)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Martin",
+        "family": "Weyssow",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Junda",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yunbo",
+        "family": "Lyu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Lo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          31
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          31
+        ]
+      ]
+    },
+    "page": "1-5",
+    "container-title": [
+      "2025 IEEE 22nd International Conference on Software Architecture Companion (ICSA-C)"
+    ],
+    "abstract": null,
+    "volume": null,
+    "issue": null
+  }
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "repo": "Alibaba-NLP/DeepResearch",
+    "commit": "63540c2bf39cad2799a4e4d0a9739c4dc9b59b1a",
+    "path": "WebWalker/requirements.txt",
+    "oid": "ad4834b2b309997ca09e2e4e55380eed7dcd37ac",
+    "case_rows": 0,
+    "rename_destinations": 1,
+    "status": "verified"
+  },
+  {
+    "repo": "Eigenwise/atomic-agents",
+    "commit": "db8520e31b6e4998b525651fe7bc38c1d73954b2",
+    "path": "atomic-agents/pyproject.toml",
+    "oid": "0889b817bf6a0b5d7849dbb68b8c453028df1239",
+    "case_rows": 0,
+    "rename_destinations": 1,
+    "status": "verified"
+  },
+  {
+    "repo": "THUDM/LongWriter",
+    "commit": "447539b356a8b09760b51eca876e19b6fc1f2dd7",
+    "path": "vllm_inference.py",
+    "oid": "e2123148a8923aea27992c94b867e878a658b024",
+    "case_rows": 1,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "assafelovic/gpt-researcher",
+    "commit": "40784d560a4a6849584358ac62f9ea7163570d66",
+    "path": "requirements.txt",
+    "oid": "3e1d5e5d1067b822d1e63eeef27e2022b001209d",
+    "case_rows": 7,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "assafelovic/gpt-researcher",
+    "commit": "877ebe5d33bc5d491b43e960f3ac1942b2255321",
+    "path": "requirements.txt",
+    "oid": "88ec9a826e7635b00f8192932dc52b778f7b7eee",
+    "case_rows": 5,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "gunthercox/ChatterBot",
+    "commit": "a7d8ec9d54496b5a8723f5f3b1a61172b488eec4",
+    "path": "pyproject.toml",
+    "oid": "43fcda4134b534539f65285169af9fb3b2ab5fe6",
+    "case_rows": 2,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "nicolargo/glances",
+    "commit": "9c8548e8f14c91d928784b2c1897e11c6ff47cf5",
+    "path": "glances/plugins/llm_reporter/llm_reporter.py",
+    "oid": "21319015cb44a4e4d3dafb80c83c6e1672621e6a",
+    "case_rows": 6,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "nicolargo/glances",
+    "commit": "9c8548e8f14c91d928784b2c1897e11c6ff47cf5",
+    "path": "pyproject.toml",
+    "oid": "76a80ce03114b779f4831b69fdbd88daa40087f2",
+    "case_rows": 4,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "plastic-labs/honcho",
+    "commit": "b4a41378aeaaee371036a21b577632ecf4261dfc",
+    "path": "api/pyproject.toml",
+    "oid": "3ae0340fbc6bfc9d48fdc7857a9287fd151c44b4",
+    "case_rows": 0,
+    "rename_destinations": 1,
+    "status": "verified"
+  },
+  {
+    "repo": "vibrantlabsai/ragas",
+    "commit": "daa8ca20f1bb2592a3eeadd8364bb55ca0934a99",
+    "path": "ragas/pyproject.toml",
+    "oid": "73377cd4125b68fb3e3c6cda5a70e96f2eec7eff",
+    "case_rows": 0,
+    "rename_destinations": 1,
+    "status": "verified"
+  },
+  {
+    "repo": "virattt/ai-hedge-fund",
+    "commit": "442fce0411435b84873e9919d2245514df4184ff",
+    "path": "pyproject.toml",
+    "oid": "e48f6928773bce8f76d51c69672142c1ee2bdf01",
+    "case_rows": 3,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "virattt/ai-hedge-fund",
+    "commit": "571f17469ba35215998f7edbfae5a71851622297",
+    "path": "pyproject.toml",
+    "oid": "1483d487b6818a5c935e2bc8435c7544389ac9f4",
+    "case_rows": 6,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "virattt/ai-hedge-fund",
+    "commit": "61b9394f02071871cfb73d6fe935efd193cbb203",
+    "path": "pyproject.toml",
+    "oid": "7ae6ff30fbfd4ff8ddc9421cc0023792e25cd9fe",
+    "case_rows": 10,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "virattt/ai-hedge-fund",
+    "commit": "65a0349ccc114ea936aa08c3a5f1c2b05faa1337",
+    "path": "pyproject.toml",
+    "oid": "1624e523540b7ebac59d3df04e10c55d9135f4ca",
+    "case_rows": 6,
+    "rename_destinations": 0,
+    "status": "verified"
+  },
+  {
+    "repo": "virattt/ai-hedge-fund",
+    "commit": "a1469e98d3f44666ce91d2086960fcf18ac0565b",
+    "path": "pyproject.toml",
+    "oid": "693881e13b19eb6ed55799c807e35bcbe0c01504",
+    "case_rows": 3,
+    "rename_destinations": 0,
+    "status": "verified"
+  }
+]

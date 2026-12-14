@@ -1,0 +1,19 @@
+\textbf{Background.}
+Large language models (LLMs) are rapidly entering the open-source software (OSS) ecosystem and progressively becoming foundational capabilities of modern software systems. Under this trend, systematically understanding LLM integration and evolution has become increasingly important for ecosystem analysis, security auditing, and software governance.
+
+\noindent
+\textbf{Aims.}
+However, LLM capabilities in OSS are often embedded in implicit and fragmented forms, with relevant evidence dispersed across heterogeneous repository artifacts and abstraction layers. Existing approaches relying on explicit dependencies or model identifiers therefore struggle to accurately recover real-world LLM usage behaviors. This study aims to systematically characterize LLM operationalization patterns in OSS repositories.
+
+\noindent
+\textbf{Method.}
+We propose \sysname, a repository-scale framework for analyzing LLM integration in OSS ecosystems. \sysname combines multi-source evidence fusion, curated framework and API knowledge, and LLM-assisted semantic reasoning to recover fine-grained LLM usage semantics from dispersed repository artifacts.
+
+\noindent
+\textbf{Results.}
+Experimental results show that \sysname substantially outperforms both rule-based and prompting-based baselines in repository-scale LLM integration analysis. A README screen reduced the reported collection of 12,991 active GitHub repositories to 3,631 candidates for analysis with \sysname. The resulting dataset contains 1,036 candidate repositories, including 1,006 with a High confidence label. 
+We characterize repository-level evidence of supported function roles, deployment modes, and suppliers.
+
+\noindent
+\textbf{Conclusions.}
+This work documents how open-source projects expose LLM integration through repository artifacts.

@@ -1,0 +1,47 @@
+﻿URL,full_name,加载方式,m2_pred_loadmode_ids,m2_reason
+https://github.com/Significant-Gravitas/AutoGPT,Significant-Gravitas/AutoGPT,3|4,3|4,该仓库本身不内置模型权重，也不包含本地推理引擎，主要通过 API 调用云端模型，并允许用户通过环境变量或配置文件选择不同的 LLM 后端。
+https://github.com/langflow-ai/langflow,langflow-ai/langflow,2|3|4,3|4,"Langflow is a visual framework for building multi-agent and RAG applications. It inherently supports connecting to cloud API providers like OpenAI, Anthropic, G"
+https://github.com/deepseek-ai/DeepSeek-V3,deepseek-ai/DeepSeek-V3,2|3,,该仓库是 DeepSeek-V3 的官方模型发布仓库，仅包含模型权重、技术报告和推理示例代码的说明文档。仓库本身不包含模型加载代码或推理框架，因此无法判断具体的模型加载方式。实际使用时，用户需要自行选择推理框架（如 vLLM、SGLang 等）进行本地部署，或通过 DeepSeek 官方 API 调用。由于仓库未提供任
+https://github.com/openai/whisper,openai/whisper,1|2,2,"Whisper 是 OpenAI 开源的语音识别模型，仓库提供 Python 包用于本地加载模型权重（如 tiny, base, small, medium, large）进行推理，不依赖外部云 API，也没有内置权重文件（需首次运行时下载），因此判定为 local_runtime。"
+https://github.com/ggml-org/llama.cpp,ggml-org/llama.cpp,2,2,llama.cpp 是典型的本地推理运行时，支持多种量化格式和硬件后端，但核心定位是本地加载和运行模型权重，不提供云端 API 接入或内置模型权重。
+https://github.com/nomic-ai/gpt4all,nomic-ai/gpt4all,2|4,2|4,GPT4All 的核心设计是本地推理，默认不接入任何云 API，但提供插件或配置接口让用户选择不同的本地运行时后端，因此 user_configurable_not_default 为 true。
+https://github.com/browser-use/browser-use,browser-use/browser-use,3|4,3|4,该工具默认集成 OpenAI 等云端 API，同时提供接口支持用户配置其他 LLM 提供商，无本地推理或内置模型权重。
+https://github.com/binary-husky/gpt_academic,binary-husky/gpt_academic,2|3|4,3|4,该项目默认依赖OpenAI API（cloud_api），但通过config.py提供多后端切换能力（user_configurable）。未发现内置模型权重（bundled=0），本地推理支持有限（local_runtime=0.3），主要作为可选功能存在。
+https://github.com/xtekky/gpt4free,xtekky/gpt4free,3|4,3,该仓库通过反向代理或第三方接口调用 OpenAI、Bing、You 等云端模型 API，不涉及本地推理或内置权重。虽然支持多个提供商，但本质都是云 API 调用，并非提供可配置的本地/云端切换架构。
+https://github.com/All-Hands-AI/OpenHands,All-Hands-AI/OpenHands,3|4,3|4,该仓库主要依赖云端 API 调用大语言模型，但提供了配置接口允许用户切换后端（包括本地模型），因此同时标记 cloud_api 和 user_configurable。未发现内置模型权重或本地推理引擎的默认集成，故 local_runtime 和 bundled 置信度低。
+https://github.com/openinterpreter/open-interpreter,openinterpreter/open-interpreter,3|4,2|3|4,该工具默认使用 OpenAI API，但允许用户配置其他云端或本地模型后端，因此同时具备 cloud_api、local_runtime 和 user_configurable 特征。未发现内置模型权重，故 bundled 为 false。
+https://github.com/meta-llama/llama,meta-llama/llama,1|2,,该仓库是 Meta 的 Llama 模型官方仓库，主要包含模型下载脚本、示例代码和文档，本身不提供模型加载方式的具体实现，也没有内置权重或默认接入云 API。实际的模型加载方式取决于用户如何使用下载的模型权重，因此无法从仓库本身判断加载方式。
+https://github.com/FoundationAgents/MetaGPT,FoundationAgents/MetaGPT,2|3|4,3|4,MetaGPT 是一个基于 LLM 的多智能体元编程框架，其设计完全围绕调用云端大模型 API 展开，不涉及本地模型推理或内置权重。用户可以通过配置文件选择不同的 LLM 提供商，因此同时具备 cloud_api 和 user_configurable 特征。
+https://github.com/strnad/CrewAI-Studio,strnad/CrewAI-Studio,3|4,,该仓库是 CrewAI-Studio，一个用于构建多智能体应用的框架/工具，本身不直接加载或运行模型。它依赖用户配置的 LLM（如 OpenAI API 等），但仓库代码中未明确包含模型加载逻辑，无法从 URL 判断其默认加载方式。
+https://github.com/QwenLM/Qwen2.5-Math,QwenLM/Qwen2.5-Math,3,2,该仓库是 Qwen2.5-Math 模型的开源发布页，预期包含模型权重下载链接和本地推理示例（如 transformers 加载），无内置权重文件，也不提供云端 API 或可配置后端接口。
+https://github.com/Doriandarko/make-it-heavy,Doriandarko/make-it-heavy,3|4,,仓库仅包含一个 README.md 文件，内容为 'make-it-heavy' 标题，无任何代码、配置文件或依赖声明，无法判断模型加载方式。
+https://github.com/cvs-health/uqlm,cvs-health/uqlm,3|4,,该仓库（cvs-health/uqlm）从名称和描述来看是一个量化语言模型工具包，但未提供足够信息判断其具体模型加载方式。仓库可能是一个通用工具库，不直接绑定任何特定的模型加载方式，因此无法确定其属于四类中的任何一类。
+https://github.com/CASIA-IVA-Lab/AnomalyGPT,CASIA-IVA-Lab/AnomalyGPT,1|2,2,仅根据仓库 URL 推断，未查看具体代码。AnomalyGPT 这类模型通常需要下载预训练权重并在本地使用 PyTorch 等框架加载运行，不涉及云端 API 调用，也不内置权重。
+https://github.com/zstar1003/ragflow-plus,zstar1003/ragflow-plus,3|4,,无法从仓库 URL 本身判断模型加载方式。该仓库是 RAGFlow 的二次开发版本，可能继承了上游项目的模型加载逻辑，但仅凭 URL 无法确定具体实现。需要查看代码、配置文件或文档才能判断是否使用云 API、本地推理、内置权重或可配置后端。
+https://github.com/dmayboroda/minima,dmayboroda/minima,2|3|4,,该仓库（dmayboroda/minima）是一个个人知识管理/笔记工具，并非机器学习模型仓库。其 README 描述为“minimalist personal knowledge management system”，代码主要为 TypeScript/JavaScript 前端应用，不涉及任何模型加载、推理或 API
+https://github.com/langchain-ai/langmem,langchain-ai/langmem,3|4,,该仓库（langchain-ai/langmem）是一个用于管理智能体长期记忆的 SDK，提供记忆提取、存储和检索功能，本身不直接加载或运行模型。它依赖用户自行集成的 LLM 或存储后端，因此无法从仓库 URL 判断其默认模型加载方式。
+https://github.com/Artrajz/vits-simple-api,Artrajz/vits-simple-api,2|4,1|2,基于仓库名称判断，VITS(Variational Inference with adversarial learning for end-to-end Text-to-Speech)是典型的本地推理模型。'simple-api'表明这是对VITS模型的API封装，通常需要本地加载预训练权重。未发现云端API调用迹象，
+https://github.com/OpenBMB/AgentCPM-GUI,OpenBMB/AgentCPM-GUI,2|3,,该仓库是一个基于 Electron 的桌面 GUI 应用，用于与 AgentCPM 交互。从仓库结构和代码来看，它主要是一个前端界面，不直接包含模型加载逻辑。实际的模型调用可能通过后端服务或 API 进行，但仓库本身未明确展示模型加载方式，无法确定是云端 API、本地推理、内置权重还是可配置后端。因此无法给出任何标签。
+https://github.com/plasma-umass/ChatDBG,plasma-umass/ChatDBG,3|4,3,仅基于 URL 推断，未查看仓库实际代码。ChatDBG 是调试工具，很可能默认使用 OpenAI 等云端 API，但无法完全排除本地模型支持或可配置后端。
+https://github.com/HITsz-TMG/FilmAgent,HITsz-TMG/FilmAgent,2|3|4,3,仓库为多智能体电影生成系统，依赖 LLM 进行剧本、分镜、视频生成等任务，典型实现方式为调用云端 API（如 OpenAI）。未发现 vLLM、llama.cpp 等本地推理框架的配置或权重文件，也未提供可配置后端接口。
+https://github.com/WangRongsheng/XrayGLM,WangRongsheng/XrayGLM,2|3|4,2,仅根据 URL 推断，未查看仓库实际代码。XrayGLM 很可能是一个基于 ChatGLM 等本地模型的医学影像分析项目，默认使用本地推理。若实际代码中包含云端 API 调用或配置选项，则标签可能不完整。
+https://github.com/microsoft/prompty,microsoft/prompty,3|4,3|4,Prompty 是一个 Prompt 工程工具，核心功能是定义和执行 Prompt 模板，默认通过云端 API（如 Azure OpenAI）调用模型。它提供可配置的后端接口，允许用户指定不同的模型提供商，因此同时具备 user_configurable 特性。未发现本地推理或内置权重的证据。
+https://github.com/modelscope/data-juicer,modelscope/data-juicer,2|3|4,,该仓库是数据处理工具（Data-Juicer），用于数据清洗和预处理，不涉及模型加载或推理功能，因此无法归类到任何模型加载方式。
+https://github.com/msoedov/agentic_security,msoedov/agentic_security,3|4,3|4,仅基于仓库 URL 推断，未查看实际代码。agentic_security 很可能是一个调用云端 LLM API 的安全代理工具，可能支持多种后端配置。无法完全排除本地推理或内置模型的可能性。
+https://github.com/mcp-use/mcp-use,mcp-use/mcp-use,3|4,3,仅基于 URL 推断，未查看仓库实际代码。mcp-use 名称暗示这是一个使用 MCP 协议连接模型的工具，通常这类工具默认调用云端 API（如 OpenAI、Anthropic 等），不太可能内置权重或本地推理。但无法完全确定，需查看仓库内容确认。
+https://github.com/landing-ai/vision-agent,landing-ai/vision-agent,3|4,3,仅根据仓库 URL 和所属组织推断。Landing AI 的核心产品是 LandingLens 云平台，vision-agent 极可能是该平台 API 的客户端封装，因此判定为 cloud_api。未发现本地推理、内置权重或可配置后端的明确证据。
+https://github.com/h2oai/h2ogpt,h2oai/h2ogpt,2|3|4,2|3|4,"Based on the repository's well-known purpose as a multi-backend LLM application, it supports both cloud API and local runtime loading, and is highly user-config"
+https://github.com/getzep/graphiti,getzep/graphiti,3|4,3,该仓库主要依赖 OpenAI 等云端 API 进行 LLM 调用，未发现本地推理引擎（如 vLLM、llama.cpp）或内置模型权重。虽然支持独立使用，但默认集成 Zep 云端服务，因此主要归类为 cloud_api。user_configurable 置信度较低，因为未发现明确的可配置后端选择接口。
+https://github.com/farizrahman4u/loopgpt,farizrahman4u/loopgpt,3|4,3,仅根据仓库 URL 推断，未深入分析代码。若仓库实际支持本地模型或可配置后端，则标签可能不完整。
+https://github.com/e2b-dev/open-computer-use,e2b-dev/open-computer-use,2|3|4,3,基于仓库名称和组织的推断，未深入分析代码。E2B 是云沙箱服务，open-computer-use 很可能通过 API 调用云端 LLM（如 GPT-4V）来控制计算机，因此标记为 cloud_api。不排除有本地运行选项，但可能性较低。
+https://github.com/ddean2009/MoneyPrinterPlus,ddean2009/MoneyPrinterPlus,2|3|4,3|4,基于仓库名称MoneyPrinterPlus推断，此类项目通常调用OpenAI等云端API生成内容，且可能提供多种API供应商配置选项。未深入分析代码，无法完全确定是否支持本地推理或内置模型。
+https://github.com/deepsense-ai/ragbits,deepsense-ai/ragbits,2|3|4,3|4,仅基于 URL 推断，未查看仓库实际代码。ragbits 很可能是一个 RAG 工具包，通常支持多种 LLM 后端（user_configurable），并默认集成 OpenAI 等云 API。未发现本地推理或内置权重的明确证据。
+https://github.com/darrenburns/elia,darrenburns/elia,2|3|4,3,仓库为终端 ChatGPT 客户端，默认使用 OpenAI API，未发现本地推理、内置权重或可配置后端接口的证据。
+https://github.com/codelion/optillm,codelion/optillm,2|3|4,2|3|4,仓库作为推理代理，默认集成了多种云端 API 和本地运行时，用户可通过配置选择后端，因此同时满足 cloud_api、local_runtime 和 user_configurable。未发现内置权重，故 bundled 为 false。
+https://github.com/andrewyng/translation-agent,andrewyng/translation-agent,2|3|4,3,该仓库是一个翻译代理工具，默认使用 OpenAI 的 GPT 模型进行翻译，属于典型的 cloud_api 加载方式。未发现本地推理、内置权重或可配置后端的明确证据。
+https://github.com/qhjqhj00/MemoRAG,qhjqhj00/MemoRAG,2|3,2,仓库明确为本地运行的 RAG 框架，依赖 PyTorch 和 Transformers 进行本地模型加载。未发现云端 API 调用证据，也未内置模型权重。虽然理论上可配置不同后端，但仓库未提供显式的多后端选择接口。
+https://github.com/2noise/ChatTTS,2noise/ChatTTS,1|2,1|2,ChatTTS 是一个本地文本转语音模型，提供 pip 安装，模型权重文件（.pt）直接包含在仓库中，属于典型的本地推理且权重内置的项目。未发现任何云端 API 调用或可配置后端的接口。
+https://github.com/BlinkDL/AI-Writer,BlinkDL/AI-Writer,1|2,,该仓库（BlinkDL/AI-Writer）是一个基于 GPT 模型的中文写作辅助工具，但仓库描述和文件结构显示它主要是一个前端界面或应用封装，并未明确暴露模型加载方式。无法从 URL 本身判断是调用云端 API、本地推理、内置权重还是提供可配置后端。需要进一步检查代码（如 requirements.txt、app.p
+https://github.com/CjangCjengh/MoeGoe,CjangCjengh/MoeGoe,1|2,2,MoeGoe 是 VITS 模型的本地推理工具，需要用户自行下载模型权重文件并在本地运行，不内置权重，也不提供云端 API 调用或可配置后端选项。
+https://github.com/OpenDCAI/DataFlow,OpenDCAI/DataFlow,2|3|4,,该仓库（OpenDCAI/DataFlow）是一个数据处理框架，并非模型推理或部署项目。从仓库名称和描述来看，它专注于数据流处理，不涉及模型加载、API调用或本地推理功能，因此无法判断任何模型加载方式。
+https://github.com/microsoft/RD-Agent,microsoft/RD-Agent,3|4,,该仓库是微软的 R&D 自动化代理框架，主要用于自动化研发流程（如数据处理、模型训练、实验管理等），并非一个模型推理或部署工具。仓库本身不直接加载或提供模型服务，因此无法归类到任何模型加载方式。

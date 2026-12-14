@@ -1,0 +1,68 @@
+﻿function,mode,repositories,joint_repository_denominator
+"Agent, Automation & Tool Use",bundled,25,974
+"Agent, Automation & Tool Use",cloud_api,387,974
+"Agent, Automation & Tool Use",local_runtime,280,974
+"Agent, Automation & Tool Use",user_configurable,349,974
+Document Parsing / OCR / Table Extraction,bundled,13,974
+Document Parsing / OCR / Table Extraction,cloud_api,76,974
+Document Parsing / OCR / Table Extraction,local_runtime,74,974
+Document Parsing / OCR / Table Extraction,user_configurable,68,974
+Image Generation / Editing,bundled,26,974
+Image Generation / Editing,cloud_api,78,974
+Image Generation / Editing,local_runtime,155,974
+Image Generation / Editing,user_configurable,72,974
+Image Recognition / Detection,bundled,43,974
+Image Recognition / Detection,cloud_api,153,974
+Image Recognition / Detection,local_runtime,242,974
+Image Recognition / Detection,user_configurable,134,974
+Inference Service & Acceleration,bundled,49,974
+Inference Service & Acceleration,cloud_api,281,974
+Inference Service & Acceleration,local_runtime,383,974
+Inference Service & Acceleration,user_configurable,261,974
+Network Traffic Analysis / Logs,bundled,21,974
+Network Traffic Analysis / Logs,cloud_api,82,974
+Network Traffic Analysis / Logs,local_runtime,124,974
+Network Traffic Analysis / Logs,user_configurable,90,974
+Recommendation / Search / Ranking,bundled,10,974
+Recommendation / Search / Ranking,cloud_api,89,974
+Recommendation / Search / Ranking,local_runtime,101,974
+Recommendation / Search / Ranking,user_configurable,91,974
+Retrieval & Vector Embedding,bundled,44,974
+Retrieval & Vector Embedding,cloud_api,272,974
+Retrieval & Vector Embedding,local_runtime,325,974
+Retrieval & Vector Embedding,user_configurable,259,974
+Speech Recognition (ASR) & Speaker,bundled,16,974
+Speech Recognition (ASR) & Speaker,cloud_api,40,974
+Speech Recognition (ASR) & Speaker,local_runtime,66,974
+Speech Recognition (ASR) & Speaker,user_configurable,36,974
+Speech Synthesis / Generation (TTS),bundled,13,974
+Speech Synthesis / Generation (TTS),cloud_api,43,974
+Speech Synthesis / Generation (TTS),local_runtime,47,974
+Speech Synthesis / Generation (TTS),user_configurable,39,974
+Text Generation,bundled,75,974
+Text Generation,cloud_api,505,974
+Text Generation,local_runtime,581,974
+Text Generation,user_configurable,449,974
+"Training, Fine-tuning & Distillation",bundled,73,974
+"Training, Fine-tuning & Distillation",cloud_api,399,974
+"Training, Fine-tuning & Distillation",local_runtime,518,974
+"Training, Fine-tuning & Distillation",user_configurable,356,974
+"Translation, Summarization & Information Extraction",bundled,71,974
+"Translation, Summarization & Information Extraction",cloud_api,413,974
+"Translation, Summarization & Information Extraction",local_runtime,513,974
+"Translation, Summarization & Information Extraction",user_configurable,365,974
+Web Crawling / Cleaning,bundled,2,974
+Web Crawling / Cleaning,cloud_api,47,974
+Web Crawling / Cleaning,local_runtime,25,974
+Web Crawling / Cleaning,user_configurable,41,974
+安全/审核/过滤,cloud_api,11,974
+安全/审核/过滤,local_runtime,7,974
+安全/审核/过滤,user_configurable,10,974
+视频分析/增强,bundled,3,974
+视频分析/增强,cloud_api,6,974
+视频分析/增强,local_runtime,7,974
+视频分析/增强,user_configurable,2,974
+语音降噪/音频处理,bundled,1,974
+语音降噪/音频处理,cloud_api,1,974
+语音降噪/音频处理,local_runtime,3,974
+语音降噪/音频处理,user_configurable,2,974

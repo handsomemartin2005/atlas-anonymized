@@ -1,0 +1,77 @@
+\begin{table*}[t]
+\centering
+\caption{Representative inference signals used for repository-level LLM usage characterization.}
+\label{tab:inference_rules}
+% \resizebox{\textwidth}{!}{
+\begin{tabular}{p{2.2cm} p{6.8cm} p{3.5cm}}
+\toprule[1.5pt]
+\textbf{Task} & \textbf{Representative Signals} & \textbf{Inferred Semantics} \\
+\midrule[1.5pt]
+
+Load Mode
+&
+\texttt{OPENAI\_API\_KEY}, \texttt{api.openai.com}
+&
+Cloud API
+\\
+
+Load Mode
+&
+\texttt{from\_pretrained()}, \texttt{vllm}, \texttt{llama\_cpp}, \texttt{CUDA}
+&
+Local Runtime
+\\
+
+Load Mode
+&
+\texttt{--provider}, \texttt{MODEL\_PROVIDER}, \texttt{OLLAMA\_BASE\_URL}
+&
+Configurable Backend
+\\
+
+Supplier
+&
+\texttt{ANTHROPIC\_API\_KEY}, \texttt{import anthropic}
+&
+Anthropic
+\\
+
+Supplier
+&
+\texttt{GOOGLE\_API\_KEY}, \texttt{generativelanguage.googleapis.com}
+&
+Google Gemini
+\\
+
+Framework \& Parameters
+&
+\texttt{transformers}, \texttt{onnxruntime}, \texttt{tensorrt}, \texttt{model\_path}
+&
+Framework and runtime
+\\ 
+
+Usage Behavior
+&
+\texttt{faiss}, \texttt{chroma}, \texttt{embedding}, \texttt{vectorstore}
+&
+RAG
+\\
+
+Usage Behavior
+&
+\texttt{langchain}, \texttt{agent}, \texttt{tool\_calling}
+&
+Agent-based orchestration
+\\
+
+Usage Behavior
+&
+\texttt{whisper}, \texttt{ASR}, \texttt{speaker}
+&
+Speech recognition
+\\
+
+\bottomrule[1.5pt]
+\end{tabular}
+% }
+\end{table*}

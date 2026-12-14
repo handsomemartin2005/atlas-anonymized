@@ -1,0 +1,14 @@
+{
+  "command": "python reproduce.py",
+  "pages": 20,
+  "all_pages_pixel_equal": true,
+  "source_files_verified": 157,
+  "round7_protected_files_byte_identical": 166,
+  "round7_rq1_to_rq3_text_identical": true,
+  "round8_outputs_regenerated_from_empty": 8,
+  "submitted_figure1_svg_byte_identical": true,
+  "figure1_pdf_sha256": "d1b7bff7789e3fc49a9e2037e5dc362c07934373839f835eedb2ddf32e625f06",
+  "pdf_sha256": "47e0ad6a6c9631729a1ba7869cf1e7b7832d61f8cb646d5cea37e1cbfe1c9bd0",
+  "python": "3.11.9",
+  "fresh_inference_calls": 0
+}

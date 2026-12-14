@@ -1,0 +1,13 @@
+task,method,fixture,paper_pred,paper_tp,paper_gold,paper_f1_from_counts,saved_pred,saved_tp,saved_gold,saved_f1,counts_match
+binary,RuleRegEx,llm_binary_method1_regex,59,46,50,0.8440366972477065,59,46,50,0.8440366972477065,True
+binary,VanillaLLM,llm_binary_method2_llm_readme,71,44,50,0.7272727272727273,71,44,50,0.7272727272727273,True
+binary,ATLAS,llm_binary_method3_llm_readme,51,45,50,0.8910891089108911,51,45,50,0.8910891089108911,True
+function,RuleRegEx,func_eval_method1_regex,159,94,155,0.5987261146496815,159,94,155,0.5987261146496815,True
+function,VanillaLLM,func_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,86,73,155,0.6058091286307054,71,61,155,0.5398230088495575,False
+function,ATLAS,func_eval_method3_llm_readme_prompt_deepseek_v4_pro_thinking_enabled,129,100,155,0.704225352112676,89,78,155,0.639344262295082,False
+load,RuleRegEx,loadmode_eval_method1_local_rules,45,37,105,0.49333333333333335,142,100,105,0.8097165991902834,False
+load,VanillaLLM,loadmode_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,73,61,105,0.6853932584269663,70,66,105,0.7542857142857143,False
+load,ATLAS,loadmode_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,88,82,105,0.8497409326424871,89,82,105,0.845360824742268,False
+supplier,RuleRegEx,api_eval_method1_local_regex,62,51,107,0.6035502958579881,62,53,106,0.6309523809523809,False
+supplier,VanillaLLM,api_eval_method2_llm_url_deepseek_v4_pro_thinking_enabled,86,46,107,0.47668393782383417,113,68,106,0.6210045662100456,False
+supplier,ATLAS,api_eval_method3_llm_local_evidence_deepseek_v4_pro_thinking_enabled,77,66,107,0.717391304347826,74,63,106,0.7,False

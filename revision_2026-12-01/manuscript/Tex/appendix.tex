@@ -1,0 +1,222 @@
+\appendix
+\section{Local Regex and Keyword Rules}
+\label{app:local-regex-keyword-rules}
+
+This appendix summarizes the local regular expressions and keyword rules used by the rule-based stages of \sysname. Instead of printing the complete low-level rule list, we organize the rules by their original configuration files and report the number of entries in each group. The full machine-readable rule files are released with the replication package.
+
+\medskip
+\noindent\textbf{Table A.1: Summary of \texttt{component\_map.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.18\linewidth}p{0.36\linewidth}p{0.16\linewidth}p{0.20\linewidth}}
+\toprule
+Component family & Component indicator set & \#Keywords & Role in the pipeline \\
+\midrule
+DL & PyTorch & 2 & DL component detection \\
+DL & TensorFlow & 2 & DL component detection \\
+DL & Keras & 1 & DL component detection \\
+DL & ONNX Runtime & 2 & DL component detection \\
+DL & TensorRT & 2 & DL component detection \\
+DL & JAX & 1 & DL component detection \\
+DL & MindSpore & 1 & DL component detection \\
+\midrule
+LLM & HuggingFace Transformers & 3 & LLM component detection \\
+LLM & LangChain & 1 & LLM component detection \\
+LLM & LlamaIndex & 2 & LLM component detection \\
+LLM & OpenAI API & 4 & LLM component detection \\
+LLM & Ollama & 1 & LLM component detection \\
+LLM & llama.cpp & 3 & LLM component detection \\
+LLM & Whisper.cpp & 3 & LLM component detection \\
+\midrule
+Total & 14 component indicator sets & 28 & Component-level screening \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{Table A.2: Summary of \texttt{function\_map.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.47\linewidth}p{0.14\linewidth}p{0.29\linewidth}}
+\toprule
+Function group or mapping group & \#Patterns & Role in the pipeline \\
+\midrule
+Dialogue and text generation & 11 & Function labeling \\
+Retrieval and vector embedding & 10 & Function labeling \\
+Document parsing, OCR, and table extraction & 13 & Function labeling \\
+Image recognition and object detection & 9 & Function labeling \\
+Image generation and editing & 9 & Function labeling \\
+Video analysis and enhancement & 8 & Function labeling \\
+Speech recognition and speaker processing & 6 & Function labeling \\
+Speech synthesis and TTS & 6 & Function labeling \\
+Speech denoising and audio processing & 6 & Function labeling \\
+Translation, summarization, and information extraction & 7 & Function labeling \\
+Safety, moderation, and filtering & 5 & Function labeling \\
+Agent, automation, and tool use & 9 & Function labeling \\
+Training, fine-tuning, and distillation & 9 & Function labeling \\
+Inference service and acceleration & 8 & Function labeling \\
+Web crawling and cleaning & 6 & Function labeling \\
+Network traffic and log analysis & 5 & Function labeling \\
+Recommendation, search, and ranking & 6 & Function labeling \\
+\midrule
+Component-to-function hints & 18 & Mapping component signals to likely functions \\
+\midrule
+Total & 151 & Function-level candidate generation \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{Table A.3: Summary of \texttt{hard\_keywords.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.23\linewidth}p{0.27\linewidth}p{0.13\linewidth}p{0.27\linewidth}}
+\toprule
+Load-mode signal & Signal subgroup & \#Entries & Role in the pipeline \\
+\midrule
+Cloud API & API-key or credential tokens & 10 & Hard evidence for remote API use \\
+Cloud API & Provider domains & 10 & Hard evidence for remote API use \\
+\midrule
+Local runtime & Local inference backends & 9 & Hard evidence for local execution \\
+Local runtime & Model weight extensions & 6 & Hard evidence for local model artifacts \\
+Local runtime & Local endpoints & 2 & Hard evidence for local services \\
+\midrule
+Total & 5 signal subgroups & 37 & High-confidence load-mode screening \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{Table A.4: Summary of \texttt{leak\_patterns.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.35\linewidth}p{0.14\linewidth}p{0.41\linewidth}}
+\toprule
+Leakage or filtering group & \#Entries & Role in the pipeline \\
+\midrule
+Placeholder substrings to ignore & 20 & Reduce false positives caused by examples or dummy keys \\
+Suspicious credential file names & 5 & Locate files likely to contain secrets \\
+OpenAI-style key patterns & 1 & Secret detection \\
+Anthropic key patterns & 2 & Secret detection \\
+Google API key patterns & 2 & Secret detection \\
+Gemini key patterns & 1 & Secret detection \\
+Mistral key patterns & 1 & Secret detection \\
+Cohere key patterns & 1 & Secret detection \\
+DeepSeek key patterns & 1 & Secret detection \\
+Perplexity key patterns & 1 & Secret detection \\
+Together key patterns & 1 & Secret detection \\
+Replicate token patterns & 1 & Secret detection \\
+Ollama key patterns & 1 & Secret detection \\
+AWS access-key ID patterns & 1 & Secret detection \\
+AWS secret-key patterns & 1 & Secret detection \\
+Azure OpenAI key patterns & 1 & Secret detection \\
+HuggingFace token patterns & 1 & Secret detection \\
+Generic environment assignments & 1 & Secret detection \\
+Inline HTTP bearer tokens & 1 & Secret detection \\
+\midrule
+Total & 44 & Plaintext credential exposure screening \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{Table A.5: Summary of \texttt{llm\_dl\_keywords.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.42\linewidth}p{0.14\linewidth}p{0.14\linewidth}p{0.20\linewidth}}
+\toprule
+Issue category & \#LLM keywords & \#DL keywords & Role in the pipeline \\
+\midrule
+API and call issues & 14 & 10 & Issue-level problem classification \\
+Performance and resource limits & 10 & 10 & Issue-level problem classification \\
+Migration and deployment issues & 11 & 10 & Issue-level problem classification \\
+Understanding and documentation issues & 8 & 6 & Issue-level problem classification \\
+Prompt and interaction issues & 10 & 0 & LLM-specific issue classification \\
+Security and privacy issues & 9 & 0 & LLM-specific issue classification \\
+Installation and environment issues & 0 & 10 & DL-specific issue classification \\
+Program crash and runtime failures & 0 & 10 & DL-specific issue classification \\
+\midrule
+Total & 62 & 56 & LLM/DL issue comparison \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{Table A.6: Summary of \texttt{load\_mode\_rules.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.31\linewidth}rrrrrr}
+\toprule
+Repository artifact scope & Cloud & Local & Bundled & Config. & No model & Total \\
+\midrule
+README files & 1 & 4 & 2 & 3 & 0 & 10 \\
+Python dependency manifests & 11 & 14 & 0 & 0 & 9 & 34 \\
+Docker files & 2 & 4 & 1 & 0 & 0 & 7 \\
+Java build manifests & 3 & 4 & 0 & 0 & 0 & 7 \\
+C/C++ build manifests & 0 & 4 & 0 & 0 & 0 & 4 \\
+Example, CLI, script, and source files & 2 & 3 & 0 & 2 & 0 & 7 \\
+\midrule
+Total artifact-level rules & 19 & 33 & 3 & 5 & 9 & 69 \\
+Decision core dependencies & 0 & 12 & 0 & 0 & 0 & 12 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{Table A.7: Summary of \texttt{loadmode\_code\_rules.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.24\linewidth}p{0.28\linewidth}p{0.13\linewidth}p{0.25\linewidth}}
+\toprule
+Load-mode or scoring group & Evidence subgroup & \#Entries or score & Role in the pipeline \\
+\midrule
+Cloud API & Provider domains & 9 & Code-level load-mode evidence \\
+Cloud API & SDK constructor or import calls & 8 & Code-level load-mode evidence \\
+Cloud API & HTTP request patterns & 1 & Code-level load-mode evidence \\
+\midrule
+Local runtime & Local inference backends & 8 & Code-level load-mode evidence \\
+Local runtime & Local endpoints & 2 & Code-level load-mode evidence \\
+Local runtime & Weight-file extensions & 7 & Code-level load-mode evidence \\
+Local runtime & Model-path hints & 2 & Code-level load-mode evidence \\
+\midrule
+User configurable & Environment variables & 8 & Code-level configurability evidence \\
+User configurable & Multi-provider options & 2 & Code-level configurability evidence \\
+\midrule
+Scoring & Hard evidence score & 50 & Load-mode scoring \\
+Scoring & Soft evidence score & 10 & Load-mode scoring \\
+Scoring & User-configurable score & 20 & Load-mode scoring \\
+\midrule
+Total rule entries & Evidence patterns only & 47 & Code-level load-mode classification \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\medskip
+\noindent\textbf{Table A.8: Summary of \texttt{supplier.json}.}\par
+\vspace{0.3em}
+\begin{center}
+\scriptsize
+\begin{tabular}{p{0.28\linewidth}p{0.16\linewidth}p{0.46\linewidth}}
+\toprule
+API supplier & \#Patterns & Role in the pipeline \\
+\midrule
+OpenAI and Azure OpenAI & 6 & Supplier recognition from keys, endpoints, and imports \\
+Anthropic & 3 & Supplier recognition from keys, endpoints, and imports \\
+Google Gemini & 3 & Supplier recognition from keys, endpoints, and imports \\
+Amazon Bedrock & 3 & Supplier recognition from keys, endpoints, and SDK calls \\
+Mistral & 2 & Supplier recognition from keys and endpoints \\
+Cohere & 3 & Supplier recognition from keys, imports, and SDK calls \\
+DeepSeek & 2 & Supplier recognition from keys and endpoints \\
+Perplexity & 2 & Supplier recognition from keys and endpoints \\
+\midrule
+Total & 24 & API-supplier candidate generation \\
+\bottomrule
+\end{tabular}
+\end{center}

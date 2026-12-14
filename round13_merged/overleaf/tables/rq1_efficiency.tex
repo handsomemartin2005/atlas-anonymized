@@ -1,0 +1,17 @@
+\begin{table}[tb]
+\centering\small
+\caption{\textbf{Timed scoring logs.} F1 uses counts printed by each serial run on 46 repositories per task. Times are seconds. Each model median uses successive whole-second progress readings. The rule loops finished within the first clock second.}
+\label{tab:rq1_efficiency}
+\begin{tabular}{lrrrrr}
+\toprule
+Task & Method & Timed F1 (\%) & Total & Mean & Median \\
+\midrule
+Functional role & RuleRegEx & 61.4 & $<1$ & $<0.022$ & --- \\
+ & VanillaLLM & 54.0 & 552 & 12.0 & 11 \\
+ & ATLAS & 63.9 & 979 & 21.3 & 19.5 \\
+Deployment & RuleRegEx & 70.6 & $<1$ & $<0.022$ & --- \\
+ & VanillaLLM & 75.4 & 1,350 & 29.3 & 27.5 \\
+ & ATLAS & 84.5 & 2,199 & 47.8 & 44 \\
+\bottomrule
+\end{tabular}
+\end{table}

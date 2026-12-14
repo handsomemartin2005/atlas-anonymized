@@ -1,0 +1,23 @@
+\begin{table}[tb]
+\centering\small
+\caption{Effectiveness on matched historical repositories. Precision (P), recall (R) and F1 use the positive class for identification and pooled repository--label pairs for attributes. Macro-F1 averages supported attribute labels. All scores are percentages.}
+\label{tab:rq1_archived}
+\begin{tabular}{lrrrrrr}
+\toprule
+Task & Repos & Method & P & R & F1 & Macro-F1 \\
+\midrule
+Repository & 200 & RuleRegEx & 78.0 & 92.0 & 84.4 & --- \\
+ &  & VanillaLLM & 62.0 & 88.0 & 72.7 & --- \\
+ &  & ATLAS & 88.2 & 90.0 & 89.1 & --- \\
+Functional role & 46 & RuleRegEx & 59.1 & 60.6 & 59.9 & 43.6 \\
+ &  & VanillaLLM & 85.9 & 39.4 & 54.0 & 38.9 \\
+ &  & ATLAS & 87.6 & 50.3 & 63.9 & 54.1 \\
+Deployment & 46 & RuleRegEx & 70.4 & 95.2 & 81.0 & 73.1 \\
+ &  & VanillaLLM & 94.3 & 62.9 & 75.4 & 58.4 \\
+ &  & ATLAS & 92.1 & 78.1 & 84.5 & 65.0 \\
+Supplier & 36 & RuleRegEx & 85.5 & 50.0 & 63.1 & 41.6 \\
+ &  & VanillaLLM & 60.2 & 64.2 & 62.1 & 43.9 \\
+ &  & ATLAS & 85.1 & 59.4 & 70.0 & 48.4 \\
+\bottomrule
+\end{tabular}
+\end{table}

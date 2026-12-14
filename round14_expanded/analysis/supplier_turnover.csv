@@ -1,0 +1,6 @@
+group,baseline,endpoint,hhi_delta
+Retained at both dates,51,51,0.000
+Gain in a later-created repository,0,170,-0.407
+Gain in an older repository,0,57,-0.097
+Baseline pair absent at endpoint,2,0,-0.004
+All observed pairs,53,278,-0.509

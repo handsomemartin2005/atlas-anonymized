@@ -1,8 +1,6 @@
+schema_version: 3
+project_name: "ATLAS v3 (MD-aligned)"
 paths:
-  released_dataset: data/final_repos_1036.csv
-  cache_root: cache/repositories
-  reports_dir: artifacts/reports
-scoring:
-  high_confidence_threshold: 9
-context:
-  evidence_window_lines: 1200
+  artifacts_dir: "artifacts"
+  intermediate_dir: "artifacts/intermediate"
+  reports_dir: "artifacts/reports"

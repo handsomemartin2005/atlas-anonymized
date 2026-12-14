@@ -1,0 +1,68 @@
+\documentclass[a4paper,USenglish,cleveref,anonymous]{lipics-v2021}
+
+% LIPIcs requires the plainurl bibliography style.
+\bibliographystyle{plainurl}
+
+% Packages used by the migrated ISSRE manuscript content.
+\usepackage{amsfonts}
+\usepackage{textcomp}
+\usepackage{xspace}
+\usepackage{booktabs}
+\usepackage{svg}
+
+\newcommand{\sysname}{\textsc{Atlas}\xspace}
+\newcommand{\tool}[1]{{\small{\textsf{{#1}}}}}
+
+% Draft-note macros from the ISSRE source. Remove or hide them before final submission.
+\long\def\zd#1{{\color{orange}zd: #1}}
+\long\def\zl#1{{\color{pink}zl: #1}}
+\long\def\siqi#1{{\color{blue}Siqi: #1}}
+\long\def\dk#1{\textbf{\color{green!50!black}dk: #1}}
+\long\def\review#1{{\color{magenta}#1}}
+
+\input{support/screening_numbers}
+\input{support/mode_pair_numbers}
+\input{support/implementation_numbers}
+\input{support/runtime}
+\input{support/round5_numbers}
+
+\title{Echoes of Change: An Empirical Study of LLM Integration in Open-Source Software}
+% \titlerunning{Echoes of Change: Understanding the Evolution of LLM-Enabled Open-Source Software}
+\titlerunning{Echoes of Change: An Empirical Study of LLM Integration in Open-Source Software}
+
+\hideLIPIcs
+\author{Anonymous Author(s)}{Anonymous affiliation}{}{}{}
+\authorrunning{Anonymous Author(s)}
+\Copyright{Anonymous Author(s)}
+\ccsdesc[500]{Software and its engineering~Software evolution}
+\keywords{Open-source software, software evolution, large language models}
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\input{sections/00_abstract}
+\end{abstract}
+
+\input{sections/01_introduction}
+
+\input{sections/02_study_scope_and_research_questions}
+
+\input{sections/03_study_design_and_measurements}
+
+\input{sections/04_results}
+
+\input{sections/05_discussion}
+
+\input{sections/06_related_work}
+
+\input{sections/07_conclusion}
+
+\input{sections/08_data_availability}
+
+\bibliography{reference}
+
+\appendix
+\input{sections/09_supplementary_measurements}
+
+\end{document}

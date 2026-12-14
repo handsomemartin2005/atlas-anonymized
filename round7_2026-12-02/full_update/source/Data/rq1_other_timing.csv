@@ -1,0 +1,4 @@
+batch,scope,n,seconds_sum,seconds_mean,seconds_median,usage_rows,prompt_tokens,completion_tokens,reasoning_tokens,total_tokens,logged_error_rows
+December static replay,static scoring after file load,197,6.560220000000001,0.03330060913705584,0.018244,,,,,,
+Separate historical role review,row_elapsed_sec,974,21320.343000000008,21.889469199178645,19.84,971,1690050,592916,526298,2282966,2
+Separate historical role review,llm_elapsed_sec,974,21310.986999999994,21.879863449691992,19.838,971,1690050,592916,526298,2282966,2

@@ -1,0 +1,187 @@
+The overall workflow of \sysname is shown in Figure~\ref{fig:overview}.
+Given a target OSS repository,
+    \sysname first extracts and fuses LLM-related signals from repository materials into a unified evidence set~(\textit{\ref{subsec:stage1} LLM Evidence Extraction}).
+It then identifies LLM components and their contexts at the implementation level~(\textit{\ref{subsec:stage2} LLM Component Resolution}).
+Finally,
+    \sysname jointly analyzes the extracted signals and component information to infer load modes, extract framework and parameter configurations, identify usage behaviors, and generate a structured LLM Usage Report~(\textit{\ref{subsec:stage3} LLM Usage Characterization}).
+
+\subsection{LLM Evidence Extraction}
+\label{subsec:stage1}
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Multi-artifact Matching.}
+\sysname first performs repository-level evidence extraction using a manually curated LLM-related keyword dictionary,
+    which contains representative model families, frameworks, LLM providers and inference terms (Table~\ref{tab:ai_keywords}). The file-level scanner also applies a separate exclusion list.
+\sysname recursively traverses repository artifacts,
+    including source code, dependency manifests, configuration files, \texttt{README} documents, \texttt{Dockerfiles}, GitHub Issues, and GitHub commits,
+    and applies regex-based matching to identify potential LLM-related evidence.
+For GitHub Issues and commits,
+    only records within recent three years are considered.
+To reduce noisy matches,
+    signals appearing only in infrastructure, dependency, virtual-environment, cache, or build directories, such as \texttt{.git/}, \texttt{venv/}, \texttt{build/}, \texttt{dist/}, are excluded.
+
+The matched evidence is subsequently aggregated and used as the input to the confidence-based repository verification stage for further analysis and validation.
+
+
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/overview.pdf}
+    \caption{Overall workflow of \sysname. The workflow diagram shows the original Static, Dynamic and Hybrid labels. The empirical analysis uses four operational categories defined in Section~\ref{subsec:stage3}.}
+    \label{fig:overview}
+\end{figure}
+
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Confidence-based Verification.}
+After artifact matching,
+    \sysname aggregates matched evidence at the repository level and computes a confidence score based on the overall number of LLM-related keyword hits.
+In the released static implementation, a repository is High when the static-hit sum or the weighted score reaches nine. Otherwise, a static-hit sum of at least three or a score of at least six gives Medium. The released benchmark rule predicts positive for Medium and High.
+For low-confidence repositories,
+    \sysname further performs an LLM-based semantic verification step using the repository \texttt{README} as input.
+The verification prompt asks the LLM to determine whether the repository incorporates or relies on LLM-related components despite lacking explicit framework identifiers or dependency declarations.
+This step helps recover repositories whose LLM usage is described implicitly in documentation rather than exposed through direct technical indicators.
+Due to space limitations,
+    the verification prompt is provided in the anonymous artifact repository~\cite{anonymous_atlas}.
+
+All matched evidence is deduplicated before aggregation to avoid score inflation caused by repeated matches across artifacts.
+
+\input{Tables/AI_KEYWORDS_TABLE}
+
+\subsection{LLM Component Resolution}
+\label{subsec:stage2}
+After repository-level evidence extraction,
+    \sysname further performs component resolution and context construction for subsequent usage analysis.
+Specifically,
+    the framework first resolves matched entities into normalized LLM components and vendor representations,
+    and then extracts surrounding evidence contexts from matched artifacts.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{Component Normalization.}
+% After repository-level evidence extraction,
+%     \sysname further resolves matched LLM-related entities into normalized components for subsequent analysis.
+To support consistent component identification across heterogeneous artifacts,
+    we construct a normalization dictionary from publicly available development documentation and provider specifications,
+    covering representative framework names, model families, inference backends, provider aliases, deployment services, and API endpoints.
+The dictionary maps semantically related identifiers to unified component and vendor representations.
+For example,
+    aliases and deployment variants associated with the same provider are normalized into a canonical vendor entry.
+
+Given the extracted evidence set,
+    \sysname performs rule-based entity resolution by matching framework names, model identifiers, provider-related keywords, API endpoints, and deployment configurations against the normalization dictionary.
+Matched entities are then aggregated into resolved LLM components,
+    which serve as the basis for subsequent load-mode, supplier, and usage analysis.
+The normalization dictionary is available in the anonymous artifact repository~\cite{anonymous_atlas}.
+
+\vspace{0.05cm}
+\noindent
+\textbf{Evidence Context Extraction.}
+After component resolution,
+    \sysname further extracts evidence-centric contexts from matched artifacts to preserve implementation and configuration semantics for downstream usage inference.
+For source code,
+    dependency manifests, and configuration files, where LLM-related logic is typically localized around matched evidence,
+    the framework extracts the matched content together with its surrounding context window.
+Specifically,
+    the December static replay retained up to 1,200 lines before and after the first keyword match in each file, including the README. The preceding README candidate screen used the full downloaded prefix.
+The extracted component contexts are subsequently used for downstream usage inference.
+
+Due to space limitations,
+    the inference dictionaries and prompts are provided in the anonymous artifact repository~\cite{anonymous_atlas}.
+
+\subsection{LLM Usage Characterization}
+\label{subsec:stage3}
+
+To support repository-level usage characterization,
+    \sysname constructs task-specific inference dictionaries from official development documentation~\cite{openai-api-reference} and provider integration specifications.
+The dictionaries encode representative deployment indicators,
+    framework signatures,
+    API patterns,
+    runtime backends,
+    and functionality-related semantic cues.
+Given the extracted evidence contexts,
+    \sysname first performs rule-guided candidate inference,
+    and then applies LLM-based refinement to resolve implicit or ambiguous usage semantics.
+Representative examples are shown in Table~\ref{tab:inference_rules},
+    while the complete inference dictionaries and prompts are provided in the anonymous artifact repository~\cite{anonymous_atlas}.
+
+% \vspace{0.05cm}
+% \noindent
+% \textbf{LLM Component Load Mode Inference.}
+% \sysname first infers how repositories access and deploy LLM components from the extracted evidence contexts.
+% The analysis jointly considers high-level deployment indicators and code-level runtime patterns,
+%     including cloud API configurations,
+%     local model-loading behaviors,
+%     configurable backend selection mechanisms,
+%     and bundled inference runtimes.
+% Based on these signals,
+%     repositories are categorized into four load modes:
+%     \textit{Local Runtime},
+%     \textit{Cloud API},
+%     \textit{Configurable Backend},
+%     and \textit{Bundled Runtime}.
+% The inferred load modes are subsequently used to characterize repository-level LLM deployment patterns.
+
+\vspace{0.05cm}
+\noindent
+\textbf{LLM Component Load Mode Inference.}
+\sysname infers how repositories access and deploy LLM components from the extracted evidence contexts.
+The analysis jointly considers deployment-related indicators and runtime patterns,
+    including cloud API configurations,
+    local model-loading behaviors,
+    configurable backend mechanisms,
+    and bundled inference runtimes.
+Based on these signals,
+    repositories are categorized into four load modes:
+
+\begin{itemize}
+    \item \textit{Separate Model Runtime}: repositories that rely on externally deployed or separately launched local model runtimes.
+
+    \item \textit{Cloud-based API}: repositories that access LLM capabilities through remote service APIs.
+
+    \item \textit{Bundled Model Runtime}: repositories that package model files or runtime assets directly within the repository or release artifacts.    
+
+    \item \textit{Configurable Backend}: repositories that support dynamically selectable backends,
+    such as local runtimes, cloud APIs, or compatible third-party providers.
+\end{itemize}
+
+% The inferred load modes are subsequently used to characterize repository-level LLM deployment patterns.
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{LLM Framework \& Parameter Extraction.}
+\sysname further extracts framework- and configuration-related information from the evidence contexts to characterize concrete LLM integration details.
+The analysis focuses on framework- and configuration-related evidence,
+    including framework identifiers,
+    inference backends,
+    provider integrations,
+    and runtime parameter settings.
+When multiple framework variants or deployment configurations coexist,
+    \sysname performs context-aware refinement to resolve ambiguous signals.
+The extracted configurations provide fine-grained insights into repository-level LLM integration practices.
+
+
+
+\vspace{0.05cm}
+\noindent
+\textbf{LLM Usage Behavior Inference.}
+Finally,
+    \sysname infers repository-level LLM usage behaviors from the extracted evidence contexts.
+The analysis maps implementation and configuration evidence into high-level functional categories,
+    including inference pipelines,
+    retrieval-augmented generation,
+    embedding generation,
+    agent-based orchestration,
+    training and fine-tuning workflows,
+    and evaluation-related usages.
+To improve robustness against implicit or loosely documented implementations,
+    \sysname jointly considers implementation evidence and descriptive contexts during inference.
+The inferred behaviors are aggregated into structured usage categories for downstream ecosystem analysis.
+
+\input{Tables/representative_inf_signal}

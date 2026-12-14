@@ -1,0 +1,7 @@
+task,method,run_line,n,gold,predicted,tp,process_error
+function,RuleRegEx,4,46,155,190,106,1
+function,VanillaLLM,359,46,155,71,61,0
+function,ATLAS,412,46,155,89,78,0
+load,RuleRegEx,465,46,105,65,60,0
+load,VanillaLLM,798,46,105,70,66,0
+load,ATLAS,851,46,105,89,82,0

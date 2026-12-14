@@ -1,0 +1,6 @@
+repo_id,repository,date,commit,old_path,destination,dest_blob,dest_packages,dest_modes,dest_suppliers,fixed_marker,fixed_load,fixed_supplier
+637924634,vibrantlabsai/ragas,2025-06-30,daa8ca20f1bb2592a3eeadd8364bb55ca0934a99,pyproject.toml,ragas/pyproject.toml,73377cd4125b68fb3e3c6cda5a70e96f2eec7eff,langchain|langchain-community|langchain-core|langchain-openai|llama-index|openai,,,0,,
+689777286,plastic-labs/honcho,2023-12-31,b4a41378aeaaee371036a21b577632ecf4261dfc,pyproject.toml,api/pyproject.toml,3ae0340fbc6bfc9d48fdc7857a9287fd151c44b4,langchain|openai,,,0,,
+689777286,plastic-labs/honcho,2024-03-31,29cd37bc906d882d5b40e036446b202bdafea214,pyproject.toml,api/pyproject.toml,17c6c604d9a1903f868d19669d3433b21996ad7e,langchain|langchain-openai|openai,,,0,,
+809673506,Eigenwise/atomic-agents,2024-09-30,db8520e31b6e4998b525651fe7bc38c1d73954b2,pyproject.toml,atomic-agents/pyproject.toml,0889b817bf6a0b5d7849dbb68b8c453028df1239,openai,,,0,,
+914316754,Alibaba-NLP/DeepResearch,2025-06-30,63540c2bf39cad2799a4e4d0a9739c4dc9b59b1a,requirements.txt,WebWalker/requirements.txt,ad4834b2b309997ca09e2e4e55380eed7dcd37ac,langchain|langchain-community|langchain-core,,,0,,

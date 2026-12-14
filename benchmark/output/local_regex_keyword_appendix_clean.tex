@@ -1,0 +1,439 @@
+% Cleaned appendix: excludes duplicated benchmark/function.py keyword copy.
+% Required packages: \usepackage{longtable,booktabs,array}
+
+\appendix
+\section{Local Regex and Keyword Rules}
+\label{app:local-regex-keywords}
+
+This appendix summarizes the local regular expressions and keyword rules used by the rule-based stages. We report rule entries by their role in the pipeline and exclude duplicated copies that only exist in standalone benchmark scripts.
+
+\begin{table}[h]
+\centering
+\caption{Summary of local regex and keyword rule entries.}
+\label{tab:local-regex-keyword-summary}
+\begin{tabular}{l r}
+\toprule
+Rule group & \#Entries \\
+\midrule
+Repository Identification Regex Baseline & 22 \\
+Function Candidate Rules & 133 \\
+Component-to-Function Hints & 18 \\
+API Supplier Detection & 24 \\
+Model Load-Mode Detection & 65 \\
+Secret Detection & 16 \\
+\midrule
+Total & 278 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Repository Identification Regex Baseline}
+\label{app:regex-binary-llm-identification}
+
+{\scriptsize
+\begin{longtable}{p{0.24\linewidth} p{0.10\linewidth} p{0.48\linewidth} p{0.12\linewidth}}
+\caption{Local rule entries for Repository Identification Regex Baseline.}\label{tab:regex-binary-llm-identification}\\
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endfirsthead
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bllm(s)?\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bgpt[-\_ ]?\textbackslash{}d*} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bchatgpt\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bopenai\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}banthropic\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bclaude\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bgemini\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bdeepseek\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bqwen\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bllama\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bmistral\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}blangchain\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bllama[-\_ ]?index\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}brag\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bprompt engineering\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bchatbot\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bagent(s)?\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}btool[-\_ ]?use\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bfunction calling\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}btext generation\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}btransformers?\textbackslash{}.AutoModelForCausalLM\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\texttt{contains\_llm} & regex & \texttt{\textbackslash{}bAutoModelForCausalLM\textbackslash{}b} & \texttt{benchmark/llm\_binary.py} \\
+\end{longtable}
+}\normalsize
+
+\subsection{Function Candidate Rules}
+\label{app:regex-function-llm-review-candidates}
+
+{\scriptsize
+\begin{longtable}{p{0.24\linewidth} p{0.10\linewidth} p{0.48\linewidth} p{0.12\linewidth}}
+\caption{Local rule entries for Function Candidate Rules.}\label{tab:regex-function-llm-review-candidates}\\
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endfirsthead
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{对话/文本生成} & regex & \texttt{chatbot} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{chat[-\_ ]?(gpt|bot)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{llm} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{text[-\_ ]?generation} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{completion} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{instruct} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{prompt[-\_ ]?engine} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{few[-\_ ]?shot} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{rag(?!e)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{agent(?!ic)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & regex & \texttt{copilot} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{embedding} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{sentence[-\_ ]?transformers?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{faiss} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{chroma} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{milvus} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{pgvector} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{ann(search)?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{semantic[-\_ ]?search} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{retrieval} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & regex & \texttt{vector[-\_ ]?(db|store)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{ocr} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{paddleocr} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{tesseract} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{doc(layout|parser)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{layout(parser|lm|analysis)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{table( ?(extraction|recognition|structure))} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{pdf( ?(parser|extract|miner|plumber))} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{documents? (parsing|extraction)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{unstructured} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{docling} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{textract} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{markdownify} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{文档解析/OCR/表格抽取} & regex & \texttt{readability} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{image (classification|recognition|tagging)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{object[-\_ ]?detection} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{yolo(v[345678x]?)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{ultralytics} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{mmdetection} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{segmentation} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{sam(?!ple)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{detectron2} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & regex & \texttt{opencv(?!.*dnn\_superres)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{stable[-\_ ]diffusion} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{diffusers} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{sdxl} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{inpaint(ing)?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{controlnet} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{lora} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{img2img} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{text2img} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & regex & \texttt{latent diffusion} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{video (super[-\_ ]?resolution|sr)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{de(interlace|blur)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{frame interpolation} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{vfi} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{scene detection} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{action recognition} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{video caption} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{视频分析/增强} & regex & \texttt{video summar(y|ization)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音识别(ASR)/说话人} & regex & \texttt{whisper(\textbackslash{}.cpp)?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音识别(ASR)/说话人} & regex & \texttt{asr} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音识别(ASR)/说话人} & regex & \texttt{automatic speech recognition} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音识别(ASR)/说话人} & regex & \texttt{vad} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音识别(ASR)/说话人} & regex & \texttt{speaker (diarization|verification)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音识别(ASR)/说话人} & regex & \texttt{webrtcvad} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音合成/语音生成(TTS)} & regex & \texttt{tts} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音合成/语音生成(TTS)} & regex & \texttt{text[-\_ ]to[-\_ ]speech} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音合成/语音生成(TTS)} & regex & \texttt{coqui[-\_ ]tts} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音合成/语音生成(TTS)} & regex & \texttt{vits} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音合成/语音生成(TTS)} & regex & \texttt{xtts} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音合成/语音生成(TTS)} & regex & \texttt{rvc} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音降噪/音频处理} & regex & \texttt{denoise|noise reduction} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音降噪/音频处理} & regex & \texttt{audio (enhancement|separation|source)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音降噪/音频处理} & regex & \texttt{beamforming} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音降噪/音频处理} & regex & \texttt{dereverberation} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音降噪/音频处理} & regex & \texttt{nsnet} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音降噪/音频处理} & regex & \texttt{demucs} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{翻译/摘要/信息抽取} & regex & \texttt{translation} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{翻译/摘要/信息抽取} & regex & \texttt{translate} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{翻译/摘要/信息抽取} & regex & \texttt{summar(y|ization)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{翻译/摘要/信息抽取} & regex & \texttt{qa( ?system)?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{翻译/摘要/信息抽取} & regex & \texttt{information extraction} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{翻译/摘要/信息抽取} & regex & \texttt{ner(?!d)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{翻译/摘要/信息抽取} & regex & \texttt{relation extraction} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{安全/审核/过滤} & regex & \texttt{content (safety|moderation|filter)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{安全/审核/过滤} & regex & \texttt{red[-\_ ]teaming} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{安全/审核/过滤} & regex & \texttt{jailbreak detection} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{安全/审核/过滤} & regex & \texttt{toxicity} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{安全/审核/过滤} & regex & \texttt{nsfw} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{agent(?!ic)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{tool[-\_ ]use} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{function call} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{action graph} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{workflow} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{planner} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{autonomous} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{autogen} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & regex & \texttt{crew(ai)?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{finetune|fine[-\_ ]tuning} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{sft} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{dpo} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{ppo} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{lora} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{qlora} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{distill(ation)?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{rlhf} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{训练/微调/蒸馏} & regex & \texttt{pretrain} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{vllm} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{tgi|text[-\_ ]generation[-\_ ]inference} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{tensor(rt)?} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{onnxruntime} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{gguf|llama\textbackslash{}.cpp} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{quant(ization|ized|ize)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{serv(er|ing)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & regex & \texttt{throughput|latenc(y|ies)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网页抓取/清洗} & regex & \texttt{crawler|scraper} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网页抓取/清洗} & regex & \texttt{playwright|selenium} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网页抓取/清洗} & regex & \texttt{readability} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网页抓取/清洗} & regex & \texttt{markdown output|result\textbackslash{}.markdown} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网页抓取/清洗} & regex & \texttt{trafilatura} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网页抓取/清洗} & regex & \texttt{extraction pipeline} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网络流量分析/日志} & regex & \texttt{pcap|wireshark|netflow|zeek|suricata} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网络流量分析/日志} & regex & \texttt{traffic (analysis|anomaly)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网络流量分析/日志} & regex & \texttt{ids|ips} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网络流量分析/日志} & regex & \texttt{packet (parse|inspect)} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网络流量分析/日志} & regex & \texttt{log (ingestion|parsing|analy(sis|tics))} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推荐/搜索/排序} & regex & \texttt{recommender|recommendation} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推荐/搜索/排序} & regex & \texttt{ranking} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推荐/搜索/排序} & regex & \texttt{ctr|cvr} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推荐/搜索/排序} & regex & \texttt{search engine} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推荐/搜索/排序} & regex & \texttt{bm25} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推荐/搜索/排序} & regex & \texttt{elasticsearch|opensearch} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\end{longtable}
+}\normalsize
+
+\subsection{Component-to-Function Hints}
+\label{app:regex-component-to-function-hint}
+
+{\scriptsize
+\begin{longtable}{p{0.24\linewidth} p{0.10\linewidth} p{0.48\linewidth} p{0.12\linewidth}}
+\caption{Local rule entries for Component-to-Function Hints.}\label{tab:regex-component-to-function-hint}\\
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endfirsthead
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{对话/文本生成} & keyword & \texttt{openai} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{对话/文本生成} & keyword & \texttt{gpt-} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{Agent/自动化/工具调用} & keyword & \texttt{langchain} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & keyword & \texttt{llama-index} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & keyword & \texttt{sentence-transformers} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & keyword & \texttt{faiss} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & keyword & \texttt{chroma} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{检索/向量嵌入} & keyword & \texttt{milvus} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音识别(ASR)/说话人} & keyword & \texttt{whisper} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{语音合成/语音生成(TTS)} & keyword & \texttt{coqui-tts} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & keyword & \texttt{ultralytics} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像识别/检测} & keyword & \texttt{mmdetection} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & keyword & \texttt{diffusers} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{图像生成/编辑} & keyword & \texttt{stable-diffusion} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & keyword & \texttt{onnxruntime} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & keyword & \texttt{vllm} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{推理服务/加速} & keyword & \texttt{llama.cpp} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\texttt{网页抓取/清洗} & keyword & \texttt{crawl4ai} & \texttt{tools/06\_llm\_review\_functions.py} \\
+\end{longtable}
+}\normalsize
+
+\subsection{API Supplier Detection}
+\label{app:regex-api-supplier-detection}
+
+{\scriptsize
+\begin{longtable}{p{0.24\linewidth} p{0.10\linewidth} p{0.48\linewidth} p{0.12\linewidth}}
+\caption{Local rule entries for API Supplier Detection.}\label{tab:regex-api-supplier-detection}\\
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endfirsthead
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{openai} & regex & \texttt{(?i)OPENAI\_API\_KEY} & \texttt{benchmark/api.py} \\
+\texttt{openai} & regex & \texttt{(?i)AZURE\_OPENAI\_(KEY|ENDPOINT)} & \texttt{benchmark/api.py} \\
+\texttt{openai} & regex & \texttt{(?i)https?://api\textbackslash{}.openai\textbackslash{}.com\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{openai} & regex & \texttt{(?i)https?://[\textasciicircum{}/]*\textbackslash{}.openai\textbackslash{}.azure\textbackslash{}.com\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{openai} & regex & \texttt{(?i)\textbackslash{}bfrom\textbackslash{}s+openai\textbackslash{}s+import\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{openai} & regex & \texttt{(?i)\textbackslash{}bimport\textbackslash{}s+openai\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{anthropic} & regex & \texttt{(?i)ANTHROPIC\_API\_KEY} & \texttt{benchmark/api.py} \\
+\texttt{anthropic} & regex & \texttt{(?i)https?://api\textbackslash{}.anthropic\textbackslash{}.com\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{anthropic} & regex & \texttt{(?i)\textbackslash{}bimport\textbackslash{}s+anthropic\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{google\_gemini} & regex & \texttt{(?i)(GOOGLE\_API\_KEY|GEMINI\_API\_KEY)} & \texttt{benchmark/api.py} \\
+\texttt{google\_gemini} & regex & \texttt{(?i)https?://generativelanguage\textbackslash{}.googleapis\textbackslash{}.com\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{google\_gemini} & regex & \texttt{(?i)\textbackslash{}bimport\textbackslash{}s+google\textbackslash{}.generativeai\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{amazon\_bedrock} & regex & \texttt{(?i)BEDROCK(\_API\_KEY)?} & \texttt{benchmark/api.py} \\
+\texttt{amazon\_bedrock} & regex & \texttt{(?i)https?://bedrock-runtime\textbackslash{}.[\textasciicircum{}/]+\textbackslash{}.amazonaws\textbackslash{}.com\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{amazon\_bedrock} & regex & \texttt{(?i)boto3\textbackslash{}.client\textbackslash{}(['\textbackslash{}"]bedrock['\textbackslash{}"]\textbackslash{})} & \texttt{benchmark/api.py} \\
+\texttt{mistral} & regex & \texttt{(?i)MISTRAL\_API\_KEY} & \texttt{benchmark/api.py} \\
+\texttt{mistral} & regex & \texttt{(?i)https?://api\textbackslash{}.mistral\textbackslash{}.ai\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{cohere} & regex & \texttt{(?i)COHERE\_API\_KEY} & \texttt{benchmark/api.py} \\
+\texttt{cohere} & regex & \texttt{(?i)\textbackslash{}bimport\textbackslash{}s+cohere\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{cohere} & regex & \texttt{(?i)cohere\textbackslash{}.Client\textbackslash{}(} & \texttt{benchmark/api.py} \\
+\texttt{deepseek} & regex & \texttt{(?i)DEEPSEEK\_API\_KEY} & \texttt{benchmark/api.py} \\
+\texttt{deepseek} & regex & \texttt{(?i)https?://api\textbackslash{}.deepseek\textbackslash{}.com\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\texttt{perplexity} & regex & \texttt{(?i)PPLX\_API\_KEY} & \texttt{benchmark/api.py} \\
+\texttt{perplexity} & regex & \texttt{(?i)https?://api\textbackslash{}.perplexity\textbackslash{}.ai\textbackslash{}b} & \texttt{benchmark/api.py} \\
+\end{longtable}
+}\normalsize
+
+\subsection{Model Load-Mode Detection}
+\label{app:regex-loadmode-detection}
+
+{\scriptsize
+\begin{longtable}{p{0.24\linewidth} p{0.10\linewidth} p{0.48\linewidth} p{0.12\linewidth}}
+\caption{Local rule entries for Model Load-Mode Detection.}\label{tab:regex-loadmode-detection}\\
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endfirsthead
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{cloud\_api} & keyword & \texttt{openai} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{anthropic} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{claude} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{gemini} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{google.generativeai} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{bedrock} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{azure openai} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{api.openai.com} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{openrouter.ai} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{together.ai} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{replicate.com} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{groq} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{mistral} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{cohere} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{perplexity} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api} & keyword & \texttt{deepseek} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{llama.cpp} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{gguf} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{ggml} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{vllm} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{tgi} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{text-generation-inference} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{onnxruntime} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{tensorrt} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{tensorRT-LLM} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{ctransformers} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{torch.load} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{safetensors} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{from\_pretrained(} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{local\_files\_only} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime} & keyword & \texttt{quantization} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled} & keyword & \texttt{weights included} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled} & keyword & \texttt{ships with weights} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled} & keyword & \texttt{included weights} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled} & keyword & \texttt{bundled model} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled} & keyword & \texttt{included model} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{provider} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{providers} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{backend} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{backends} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{router} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{registry} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{LLM\_PROVIDER} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{MODEL\_PROVIDER} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{--provider} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{--backend} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{--model-provider} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{OPENAI\_BASE} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{OPENAI\_API\_BASE} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable} & keyword & \texttt{AZURE\_OPENAI\_ENDPOINT} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.bin} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.engine} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.gguf} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.onnx} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.pt} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.pth} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.safetensors} & \texttt{benchmark/loadmode.py} \\
+\texttt{bundled\_file\_extension} & file\_ext & \texttt{.tflite} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api\_regex} & regex & \texttt{\textbackslash{}b(openai|anthropic|cohere|mistral|bedrock|gemini|openrouter)\textbackslash{}b} & \texttt{benchmark/loadmode.py} \\
+\texttt{cloud\_api\_regex} & regex & \texttt{api\textbackslash{}.openai\textbackslash{}.com|openrouter\textbackslash{}.ai|bedrock} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime\_regex} & regex & \texttt{\textbackslash{}b(vllm|llama\textbackslash{}.cpp|gguf|onnxruntime|tensorrt|ctransformers|ggml)\textbackslash{}b} & \texttt{benchmark/loadmode.py} \\
+\texttt{local\_runtime\_regex} & regex & \texttt{torch\textbackslash{}.load\textbackslash{}(|local\_files\_only|from\_pretrained\textbackslash{}(} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable\_regex} & regex & \texttt{\textbackslash{}b(provider|backend|registry|router)\textbackslash{}b} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable\_regex} & regex & \texttt{\textbackslash{}b(openai|anthropic|gemini|bedrock|mistral|cohere|deepseek|perplexity|azure)\textbackslash{}b} & \texttt{benchmark/loadmode.py} \\
+\texttt{user\_configurable\_regex} & regex & \texttt{\textbackslash{}b(switch|choose|select)\textbackslash{}b} & \texttt{benchmark/loadmode.py} \\
+\end{longtable}
+}\normalsize
+
+\subsection{Secret Detection}
+\label{app:regex-secret-detection}
+
+{\scriptsize
+\begin{longtable}{p{0.24\linewidth} p{0.10\linewidth} p{0.48\linewidth} p{0.12\linewidth}}
+\caption{Local rule entries for Secret Detection.}\label{tab:regex-secret-detection}\\
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endfirsthead
+\toprule
+Label & Type & Regex / Keyword & Source \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)\textbackslash{}bOPENAI\_API\_KEY\textbackslash{}s*[:=]\textbackslash{}s*['\textbackslash{}"]?([A-Za-z0-9\textbackslash{}-\_=]\{20,\})} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)\textbackslash{}bANTHROPIC\_API\_KEY\textbackslash{}s*[:=]\textbackslash{}s*['\textbackslash{}"]?([A-Za-z0-9\textbackslash{}-\_=]\{20,\})} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)\textbackslash{}bHUGGINGFACE(\_HUB)?\_TOKEN\textbackslash{}s*[:=]\textbackslash{}s*['\textbackslash{}"]?([A-Za-z0-9\textbackslash{}-\_=]\{20,\})} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)\textbackslash{}bGITHUB\_TOKEN\textbackslash{}s*[:=]\textbackslash{}s*['\textbackslash{}"]?([A-Za-z0-9\textbackslash{}-\_=]\{20,\})} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)\textbackslash{}bAWS(\_SECRET\_ACCESS\_KEY|\_ACCESS\_KEY\_ID)?\textbackslash{}s*[:=]\textbackslash{}s*['\textbackslash{}"]?([A-Za-z0-9/\textbackslash{}+=]\{18,\})} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)\textbackslash{}bGOOGLE\_API\_KEY\textbackslash{}s*[:=]\textbackslash{}s*['\textbackslash{}"]?([A-Za-z0-9\textbackslash{}-\_=]\{20,\})} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)sk-[A-Za-z0-9]\{16,\}} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)AIza[0-9A-Za-z\textbackslash{}-\_]\{20,\}} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)AKIA[0-9A-Z]\{16\}} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)ghp\_[0-9A-Za-z]\{20,\}} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{secret\_key\_patterns} & regex & \texttt{(?i)\textbackslash{}bSECRET(\_KEY)?\textbackslash{}b\textbackslash{}s*[:=]\textbackslash{}s*['\textbackslash{}"][\textasciicircum{}'\textbackslash{}"]\{12,\}['\textbackslash{}"]} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{placeholder\_patterns} & regex & \texttt{(?i)YOUR[\_-]?API[\_-]?KEY} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{placeholder\_patterns} & regex & \texttt{(?i)<API[\_-]?KEY>} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{placeholder\_patterns} & regex & \texttt{(?i)sk-xxxx+} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{placeholder\_patterns} & regex & \texttt{(?i)DUMMY[\_-]?KEY} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\texttt{placeholder\_patterns} & regex & \texttt{(?i)TEST[\_-]?KEY} & \texttt{tools/08\_llm\_detect\_secrets.py} \\
+\end{longtable}
+}\normalsize
+

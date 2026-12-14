@@ -1,0 +1,22 @@
+{
+  "endpoint_union": 241,
+  "endpoint_categories": {
+    "continuing_screened_path": 19,
+    "newly_present_path": 14,
+    "retained": 45,
+    "lost": 2,
+    "baseline_unreachable": 2,
+    "created_after_start": 159
+  },
+  "endpoint_repository_transitions": {
+    "both_empty": 325,
+    "empty_to_positive": 26,
+    "same_nonempty": 42,
+    "not_comparable": 862,
+    "positive_to_empty": 2,
+    "expanded_nonempty": 1
+  },
+  "dates": 21,
+  "comparison_windows": 32,
+  "verified_continuing_path_witnesses": 19
+}

@@ -1,0 +1,23 @@
+\begin{table}[tb]\centering\footnotesize
+\caption{Interfaces and code-level targets in three features. The heading above each group gives its repository, feature and abstraction. A target names a branch or its configured default. An unresolved target depends on a caller-supplied address or framework configuration.}\label{tab:round9_cases}
+\begin{tabular}{@{}lll@{}}\toprule
+Interface or library & API method & Code-level target \\\midrule
+\multicolumn{3}{@{}l}{\textbf{AgentLaboratory} --- Model query (\texttt{query\_model})} \\
+OpenAI & \texttt{chat.completions.create} & \href{https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L66-L74}{OpenAI} \\
+OpenAI & \texttt{chat.completions.create} & \href{https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L133-L143}{DeepSeek} \\
+Anthropic & \texttt{messages.create} & \href{https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L97-L103}{Anthropic} \\
+Google Generative AI & \texttt{generate\_content} & \href{https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/inference.py#L76-L83}{Gemini} \\
+\addlinespace[3pt]
+\multicolumn{3}{@{}l}{\textbf{AutoFigure-Edit} --- Text generation (\texttt{call\_llm\_text})} \\
+OpenAI & \texttt{chat.completions.create} & \href{https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L335-L342}{Bianxie} \\
+OpenAI & \texttt{responses.create} & \href{https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L500-L506}{OpenAI} \\
+Google Gen AI & \texttt{models.generate\_content} & \href{https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L1153-L1158}{Gemini} \\
+OpenAI & \texttt{chat.completions.create} & \href{https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L335-L342}{Unresolved (custom URL)} \\
+Requests (HTTP) & \texttt{post} & \href{https://github.com/ResearAI/AutoFigure-Edit/blob/9382aad466eb367aea6dc1c7108ece8c1920cf53/autofigure2.py#L759-L759}{OpenRouter} \\
+\addlinespace[3pt]
+\multicolumn{3}{@{}l}{\textbf{Glances} --- Monitoring report (\texttt{\_build\_reporter})} \\
+OpenAI & \texttt{chat.completions.create} & \href{https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L193-L207}{OpenAI} \\
+OpenAI & \texttt{chat.completions.create} & \href{https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L193-L207}{Ollama} \\
+Anthropic & \texttt{messages.create} & \href{https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L176-L185}{Anthropic} \\
+LiteLLM & \texttt{completion} & \href{https://github.com/nicolargo/glances/blob/9c8548e8f14c91d928784b2c1897e11c6ff47cf5/glances/plugins/llm_reporter/llm_reporter.py#L160-L169}{Unresolved (model/config.)} \\
+\bottomrule\end{tabular}\end{table}

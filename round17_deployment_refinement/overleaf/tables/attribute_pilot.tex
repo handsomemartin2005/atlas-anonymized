@@ -1,0 +1,13 @@
+\begin{table}[tb]\centering\small
+\caption{Functional-role and supplier refinement on a 16-repository subset of the deployment benchmark. Each observation is a repository--label pair. Counts give true positives, false positives and false negatives (TP/FP/FN) relative to the historical reference.}\label{tab:attribute_pilot}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Rules} & \multicolumn{2}{c}{Rules + GPT refinement}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Attribute & TP/FP/FN & Micro-F1 (\%) & TP/FP/FN & Micro-F1 (\%)\\
+\midrule
+Functional role & 28/15/23 & 59.6 & 34/13/17 & 69.4\\
+Supplier & 9/0/34 & 34.6 & 18/4/25 & 55.4\\
+\bottomrule
+\end{tabular}
+\end{table}

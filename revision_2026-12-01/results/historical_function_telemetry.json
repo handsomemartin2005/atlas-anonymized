@@ -1,0 +1,48 @@
+{
+  "row_elapsed_sec": {
+    "n": 974,
+    "sum": 21320.343,
+    "median": 19.84,
+    "p95": 41.044
+  },
+  "llm_elapsed_sec": {
+    "n": 974,
+    "sum": 21310.987000000034,
+    "median": 19.838,
+    "p95": 41.039
+  },
+  "llm_prompt_tokens": {
+    "n": 971,
+    "sum": 1690050.0,
+    "median": 1710.0,
+    "p95": 2364.0
+  },
+  "llm_completion_tokens": {
+    "n": 971,
+    "sum": 592916.0,
+    "median": 549.0,
+    "p95": 1160.0
+  },
+  "llm_reasoning_tokens": {
+    "n": 971,
+    "sum": 526298.0,
+    "median": 486.0,
+    "p95": 1073.0
+  },
+  "llm_total_tokens": {
+    "n": 971,
+    "sum": 2282966.0,
+    "median": 2313.0,
+    "p95": 3132.0
+  },
+  "llm_json_retry_attempt": {
+    "n": 656,
+    "sum": 5.0,
+    "median": 0.0,
+    "p95": 0.0
+  },
+  "rows_with_error": 2,
+  "model_counts": {
+    "deepseek-v4-pro": 974
+  }
+}

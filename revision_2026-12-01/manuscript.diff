@@ -1,0 +1,236 @@
+--- a/Tables/rq1_repo_role.tex
++++ b/Tables/rq1_repo_role.tex
+@@ -19,7 +19,7 @@
+ \midrule[1.5pt]
+ 
+ \tool{RuleRegEx} 
+-& 59 & 46 & 77.97 & 82.00 & 84.40
++& 59 & 46 & 77.97 & \underline{92.00} & 84.40
+ & 159 & 94 & 59.12 & 60.65 & 59.87 \\
+ 
+ \tool{VanillaLLM} 
+@@ -27,7 +27,7 @@
+ & 86 & 73 & \underline{84.88} & 47.10 & 60.58 \\
+ 
+ \sysname 
+-& 51 & 45 & \underline{88.24} & \underline{90.00} & \underline{89.11}
++& 51 & 45 & \underline{88.24} & 90.00 & \underline{89.11}
+ & 129 & 100 & 77.52 & \underline{64.52} & \underline{70.42} \\
+ 
+ \bottomrule[1.5pt]
+--- a/Tex/abstract.tex
++++ b/Tex/abstract.tex
+@@ -11,9 +11,9 @@
+ 
+ \noindent
+ \textbf{Results.}
+-Experimental results show that \sysname substantially outperforms both rule-based and prompting-based baselines in repository-scale LLM integration analysis. Applying \sysname to 12,991 active GitHub repositories, we identify 1,036 LLM-integrated OSS projects for large-scale ecosystem analysis. 
+-Our findings reveal clear evolution trends in OSS deployment and provider ecosystems, while further uncovering 75 repositories containing plaintext API credential leakage and 70 repositories with license compliance issues.
++Experimental results show that \sysname substantially outperforms both rule-based and prompting-based baselines in repository-scale LLM integration analysis. A README screen reduced the reported collection of 12,991 active GitHub repositories to 3,631 candidates for analysis with \sysname. The resulting dataset contains 1,036 candidate repositories, including 1,006 with a High confidence label. 
++We characterize repository-level evidence of supported function roles, deployment modes, and suppliers.
+ 
+ \noindent
+ \textbf{Conclusions.}
+-This work provides the first repository-scale view of LLM operationalization in OSS ecosystems, highlighting how LLM capabilities are reshaping the technical and governance boundaries of modern open-source software.
++This work documents how open-source projects expose LLM integration through repository artifacts.
+--- a/Tex/conclusion.tex
++++ b/Tex/conclusion.tex
+@@ -5,15 +5,6 @@
+     configurations,
+     and deployment artifacts,
+     \sysname recovers structured LLM integration behaviors and semantics.
+-Using \sysname,
+-    we conduct a large-scale study of 12,991 active OSS repositories,
+-    identifying 1,006 authentic LLM-enabled repositories and observing a rapid expansion of LLM capabilities across the OSS ecosystem.
+-We found that Python projects account for 90.6\% of the identified repositories,
+-    while complex operationalization patterns,
+-    including local inference,
+-    multi-backend deployment,
+-    and multi-provider orchestration,
+-    are becoming increasingly common.
+-We further observe the emergence of traditional security and compliance risks in LLM-enabled OSS,
+-    including API credential leakage and license violations.
++Following the README screen, \sysname analyzed 3,631 candidates from the reported collection of 12,991 active OSS repositories. The resulting dataset contains 1,036 candidate repositories, including 1,006 with a High confidence label.
++Python projects account for 90.6\% of the candidate dataset. The repository evidence documents deployment paths for local inference and cloud services, as well as configurable backends.
+ We believe this study lays a foundation for future research and community efforts toward understanding and governing emerging AI-native OSS ecosystems.
+--- a/Tex/experiments.tex
++++ b/Tex/experiments.tex
+@@ -90,7 +90,7 @@
+     accordingly, 
+         this study focuses on projects implemented in these programming languages.
+     The data is obtained via the GitHub REST API~\cite{github-rest-api}. To identify projects that potentially incorporate LLM components, we perform keyword-based filtering on \texttt{README.md} files using a curated set of LLM-related terms as shown in Table~\ref{tab:ai_keywords}, which serves as an initial step to construct a candidate set.
+-    We then apply \sysname for further analysis. In total, we obtain 3,631 projects from 12,991 projects that potentially utilize LLM components, forming the basis of our empirical study.
++    The README screen retained 3,631 candidates from the reported collection of 12,991 repositories. These 3,631 candidates formed the input to \sysname.
+ \end{itemize}
+ 
+ \vspace{0.05cm}
+@@ -124,8 +124,6 @@
+     where \texttt{\#Detected} denotes the number of predicted labels and \texttt{\#Confirmed} denotes the number of predictions consistent with human annotations.
+ We further use \texttt{Micro-Precision(P,\%)},
+     \texttt{Micro-Recall(R,\%)}, and \texttt{Micro-F1(F1,\%)} to evaluate prediction correctness and completeness at the repository, role, load-mode, and API-supplier levels.
+-For efficiency evaluation,
+-    we report the average analysis time per repository (in seconds) and the total processing time on the benchmark.
+ % We evaluate \sysname using the following metrics.
+ 
+ % \begin{itemize}
+@@ -194,7 +192,7 @@
+ \noindent
+ \textbf{(1) Repository Identification.}
+ As shown in the \textit{Repository Identification} part of Table~\ref{tab:rq1_repo_role},
+-    \sysname achieves the best overall performance in identifying LLM-enabled software, reaching 88.24\% precision and 89.11\% F1 score while maintaining 90.00\% recall.
++    \sysname achieves the best overall performance in identifying LLM-enabled software, reaching 88.24\% precision and 89.11\% F1 score while maintaining 90.00\% recall. RuleRegEx obtained 92.00\% recall (46 of 50 reference positives).
+ In contrast,
+     \tool{RuleRegEx} is easily affected by weak signals such as keywords, model names, and documentation mentions, while \tool{VanillaLLM} tends to over-infer repository capabilities from repository-level textual evidence, resulting in substantially lower Precision.
+ 
+@@ -245,7 +243,7 @@
+     component role recognition is more challenging, as it requires understanding the functional roles of LLM components within repository workflows rather than merely detecting their presence.
+ As shown in the \textit{Component Role Recognition} part of Table~\ref{tab:rq1_repo_role},
+     \sysname achieves the best overall performance with an F1 score of 70.42\%,
+-    significantly outperforming \tool{RuleRegEx} and \tool{VanillaLLM} while maintaining balanced Precision (77.52\%) and Recall (64.52\%).
++    outperforming \tool{RuleRegEx} and \tool{VanillaLLM} while maintaining balanced Precision (77.52\%) and Recall (64.52\%).
+ This demonstrates the effectiveness of jointly reasoning over multi-source repository evidence. 
+ % \dk{Further discuss the remaining failure cases of \sysname, e.g., repositories with implicit workflows or weak functional signals.}
+ 
+@@ -385,11 +383,7 @@
+ \vspace{0.05cm}
+ \noindent
+ \textbf{(1) Overall Adoption Prevalence.}
+-Overall, 
+-    LLM-enabled projects account for 7.97\% (1,036/12,991) of the collected repositories, which, at the scale of hundreds of millions~\cite{octoverse2025} of projects hosted on GitHub, potentially corresponds to an enormous absolute number of LLM-enabled software systems.
+-Since the analyzed repositories were collected from active GitHub repositories with at least 1,000 stars and updates dating back to August 2023 at the earliest, 
+-    the results suggest that, alongside the rapid evolution of LLMs in recent years, LLM deployment has become increasingly prevalent in open-source software.
+-This trend further highlights the importance and urgency of systematically analyzing LLM-based functionalities and their potential security implications.
++The 1,036 candidate outputs represent 7.97\% of the reported initial collection (1,036/12,991). Of the candidate outputs, 1,006 carry a High confidence label, 29 carry a Low label, and one carries a Medium label.
+ % Totally, 
+ %     we identify 1,036 projects that incorporate LLM components.
+ % These projects are all actively maintained within the past three years and have more than 1,000 stars,
+@@ -425,7 +419,7 @@
+ \textbf{(2) Language-wise Adoption Distribution.}
+ We further analyze the distribution of LLM-enabled projects across programming languages by comparing
+     (i) the baseline distribution of Python, Java, and C/C++ repositories among the 12,991 active GitHub projects (updated within the past three years and having more than 1,000 stars) with 
+-    (ii) the 1,036 LLM-enabled projects identified by \sysname.
++    (ii) the 1,036 candidate repositories in the \sysname dataset.
+ 
+ As shown in Figure~\ref{fig:rq2-repo-pies}, 
+     Python, Java, and C/C++ constitute 55.9\%, 15.2\%, and 28.9\% of the overall project set, respectively, indicating that Python dominates the ecosystem, followed by C/C++, while Java is comparatively less common.
+@@ -453,7 +447,7 @@
+ \noindent
+ \textbf{(3) Functional Distribution of LLM-Enabled OSS.}
+ As shown in Figure~\ref{fig:rq2-language-function}, 
+-    Python overwhelmingly dominates the functional landscape of LLM-enabled OSS, contributing 4,315 functional-role assignments, far exceeding Java (174) and C/C++ (95). 
++    the eight displayed roles contribute 4,262 Python, 181 Java, and 167 C++ repository--role pairs. Across all 17 roles in the stored 974-repository table, the respective totals are 4,929, 209, and 187. 
+ Python projects broadly cover major functionality categories, including 
+     \textit{Text Generation} (845), 
+     \textit{Translation/Summarization} (726),
+@@ -500,8 +494,8 @@
+ 
+ \begin{figure}[t]
+   \centering
+-  \includegraphics[width=0.95\textwidth]{Figures/RQ2_language_functions.png}
+-  \caption{Functional distribution of LLM-enabled OSS across major programming languages.}
++  \includegraphics[width=0.95\textwidth]{Figures/figure3_recomputed.pdf}
++  \caption{Repository counts for eight function roles in the stored function table. The table covers 896 Python, 41 Java, and 37 C++ repositories. A repository may contribute to multiple roles.}
+   \label{fig:rq2-language-function}
+ \end{figure}
+ 
+@@ -598,21 +592,13 @@
+ \subsection{RQ3: Implementation Patterns}
+ \label{subsec:rq3}
+ 
+-We analyze the implementation patterns of LLM components across the 1,036 LLM-enabled projects identified by \sysname, 
++We analyze implementation evidence in the 1,036 candidate repositories identified by \sysname,
+     focusing on LLM deployment modes and LLM service suppliers.
+     % , and (3) regional variations in implementation distributions.
+ 
+ \noindent
+ \textbf{(1) LLM Deployment Modes.}
+-We analyze the deployment patterns of LLM-enabled projects using the primary load mode assigned to each repository. 
+-Among the 974 annotated repositories, 
+-    691 have a valid primary load mode. 
+-Within this subset,
+-    \texttt{Separate Model Runtime} dominates with 488 repositories (70.6\%), followed by \texttt{Cloud-based API} with 195 repositories (28.2\%).
+-In contrast, 
+-    \texttt{Configurable Backend} and \texttt{Bundled Model Runtime} are rarely observed as primary modes, accounting for only 0.7\% and 0.4\% of repositories, respectively. 
+-The results suggest that separate local execution remains the predominant deployment paradigm, 
+-    while cloud-based APIs serve as the secondary integration path.
++The stored multi-label deployment table covers 974 of the 1,036 candidate repositories. We use the LLM-assigned modes for 747 repositories and fall back to rule-assigned modes for the other 227. In this subset, 635 repositories have evidence of a Separate Model Runtime, 514 of a Cloud-based API, 455 of a Configurable Backend, and 85 of a Bundled Model Runtime. Each repository can contribute multiple supported modes.
+ 
+ % We analyze the deployment patterns of AI-enhanced OSS by examining the primary load mode assigned to each repository. In the current load-mode annotation table (\(n=974\)), 691 repositories receive a valid primary load-mode label, while the remaining 283 repositories do not form a clear primary mode. Among the repositories with a valid primary label, \textit{local\_runtime} is the dominant mode, accounting for 488 repositories (70.6\%), followed by \textit{cloud\_api} with 195 repositories (28.2\%). By contrast, \textit{user\_configurable} and \textit{Bundled Model Runtime} are rare as primary modes, covering only 5 (0.7\%) and 3 (0.4\%) repositories, respectively. This indicates that local execution remains the prevailing deployment pattern, while cloud-based API access constitutes the second major integration path.
+ 
+@@ -686,8 +672,7 @@
+ 
+ \textbf{b. Supplier Distribution.}
+ We further examine the distribution of API suppliers in cloud-based AI repositories.
+-As shown in Figure~\ref{fig:rq3_vendors}, OpenAI remains the dominant supplier, appearing in 31.7\% of repositories, 
+-    followed by Anthropic (14.0\%) and Google Gemini (13.7\%).
++As shown in Figure~\ref{fig:rq3_vendors}, OpenAI remains the dominant supplier, with 366 recorded associations, followed by Anthropic (162) and Google Gemini (158).
+ Other suppliers,
+     including Amazon Bedrock, DeepSeek, Cohere, Mistral, and Perplexity, form a visible but substantially smaller long-tail ecosystem.
+ Overall, 
+@@ -851,6 +836,8 @@
+ 
+ \subsection{RQ4: Evolution Dynamics.}
+ 
++\emph{Revision note. This section records the submitted trends. The analysis requires repository snapshots or commit evidence for the date and attributes of each integration. The trends remain provisional until that evidence is recovered.}
++
+ \begin{figure}[!t]
+   \centering
+   \begin{subfigure}{\linewidth}
+@@ -1061,6 +1048,7 @@
+ 
+ 
+ \subsection{RQ5: Security and Compliance Risks.}
++\emph{Revision note. The submitted case totals require reconciliation with the repository-level audit ledger and the available maintainer correspondence.}
+ To assess the security and license compatibility of LLM component usage in OSS,
+     we focus on two prevalent issues in the open-source ecosystem and conduct a systematic analysis of the identified projects: 
+     plaintext API credential leakage, and license compliance risks.
+@@ -1072,8 +1060,7 @@
+ As cloud APIs become a dominant paradigm for LLM integration, 
+     OSS projects increasingly face credential-exposure risks.
+ Prior studies~\cite{liao2024rapidapi,zhang2023dontleakkeys} have shown that leaked API credentials can lead to API abuse and substantial financial losses.
+-Across the 1,036 LLM-enabled OSS repositories in our dataset,
+-    we identify 75 repositories (7.7\%) containing plaintext API credentials, including API keys, access tokens, and other authentication credentials.
++The submitted audit reported 75 repositories with plaintext credential findings. The proportion depends on the audited repository set, which is pending reconciliation.
+ These leakages involve multiple LLM service providers,
+     including OpenAI (17), Google (8), Anthropic (2), and AWS (4). 
+ Exposed credentials commonly appear in hard-coded examples,
+--- a/Tex/introduction.tex
++++ b/Tex/introduction.tex
+@@ -77,13 +77,10 @@
+ 
+ Building upon \sysname,
+     we evaluate its effectiveness on repository-scale LLM integration analysis, showing that it accurately recovers fine-grained LLM usage information from real-world OSS repositories and consistently outperforms both rule-based and vanilla LLM-based approaches.
+-We then apply \sysname to 12,991 active GitHub repositories and identify 1,036 LLM-enabled OSS projects,
+-    enabling the first large-scale characterization of LLM integration behaviors in OSS ecosystems.
++We apply \sysname to the 3,631 repositories retained by the reported README screen of 12,991 active GitHub repositories. The candidate dataset contains 1,036 repositories, 1,006 of which carry a High confidence label.
+ Based on the recovered repositories,
+     we further analyze the adoption landscape, deployment paradigms, provider ecosystems, and evolution dynamics of LLM-integrated OSS.
+-Our results reveal clear ecosystem-level shifts in how OSS projects operationalize LLM capabilities,
+-    including differentiated adoption across programming-language ecosystems, increasing reliance on multi-provider infrastructures, and the convergence of deployment strategies toward several dominant paradigms.
+-We further find that the growing integration of LLM capabilities is introducing emerging security and governance risks into real-world OSS ecosystems.
++The repository evidence describes function roles across programming languages and supported deployment modes.
+ The contributions of this study are summarized as follows:
+ 
+ 
+@@ -92,7 +89,7 @@
+ 
+     \item We conduct, to the best of our knowledge, the first large-scale empirical study of how LLM capabilities are integrated in real-world OSS ecosystems, revealing their ecosystem-level adoption trends, operational evolution, and emerging governance implications.
+ 
+-    \item We uncover practical security and governance risks in LLM-enhanced OSS systems, including 75 repositories with plaintext API credential leakage and 70 repositories with license compliance issues, and responsibly disclose the identified issues to affected projects.
++    \item We examine plaintext credential findings and license declarations as downstream applications of repository-level analysis.
+     
+     \item We release the artifacts of this work, including datasets, benchmark annotations, and implementation details, to facilitate future research on AI-enhanced OSS ecosystems~\cite{anonymous_atlas}.
+ \end{itemize}
+--- a/Tex/methodology_new.tex
++++ b/Tex/methodology_new.tex
+@@ -28,8 +28,8 @@
+ 
+ \begin{figure}[t]
+     \centering
+-    \includesvg[width=\linewidth]{Figures/overview}
+-    \caption{Overall workflow of \sysname.}
++    \includegraphics[width=\linewidth]{Figures/overview_recomputed.pdf}
++    \caption{Overall workflow of \sysname. The four load modes are Bundled Model Runtime, Separate Model Runtime, Cloud-based API, and Configurable Backend.}
+     \label{fig:overview}
+ \end{figure}
+ 

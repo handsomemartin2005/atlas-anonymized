@@ -1,0 +1,96 @@
+\begin{thebibliography}{10}
+
+\bibitem{bucaioni2025functional}
+Alessio Bucaioni, Martin Weyssow, Junda He, Yunbo Lyu, and David Lo.
+\newblock A functional software reference architecture for {LLM}-integrated
+  systems.
+\newblock In {\em 2025 IEEE 22nd International Conference on Software
+  Architecture Companion (ICSA-C)}, pages 1--5, 2025.
+\newblock \href {https://doi.org/10.1109/icsa-c65153.2025.00006}
+  {\path{doi:10.1109/icsa-c65153.2025.00006}}.
+
+\bibitem{decan2019networks}
+Alexandre Decan, Tom Mens, and Philippe Grosjean.
+\newblock An empirical comparison of dependency network evolution in seven
+  software packaging ecosystems.
+\newblock {\em Empirical Software Engineering}, 24(1):381--416, 2019.
+\newblock \href {https://doi.org/10.1007/s10664-017-9589-y}
+  {\path{doi:10.1007/s10664-017-9589-y}}.
+
+\bibitem{github-rest-api}
+{GitHub}.
+\newblock {GitHub REST API Documentation}.
+\newblock \url{https://docs.github.com/en/rest}, 2026.
+
+\bibitem{idowu2024large}
+Samuel Idowu, Yorick Sens, Thorsten Berger, Jacob Krueger, and Michael
+  Vierhauser.
+\newblock A large-scale study of {ML}-related python projects.
+\newblock In {\em Proceedings of the 39th ACM/SIGAPP Symposium on Applied
+  Computing}, pages 1272--1281, 2024.
+\newblock \href {https://doi.org/10.1145/3605098.3636056}
+  {\path{doi:10.1145/3605098.3636056}}.
+
+\bibitem{jiang2024peatmoss}
+Wenxin Jiang, Jerin Yasmin, Jason Jones, Nicholas Synovic, Jiashen Kuo,
+  Nathaniel Bielanski, Yuan Tian, George~K. Thiruvathukal, and James~C. Davis.
+\newblock {PeaTMOSS}: A dataset and initial analysis of pre-trained models in
+  open-source software.
+\newblock In {\em Proceedings of the 21st International Conference on Mining
+  Software Repositories}, pages 431--443, 2024.
+\newblock \href {https://doi.org/10.1145/3643991.3644907}
+  {\path{doi:10.1145/3643991.3644907}}.
+
+\bibitem{kalliamvakou2014mining}
+Eirini Kalliamvakou, Georgios Gousios, Kelly Blincoe, Leif Singer, Daniel~M.
+  German, and Daniela Damian.
+\newblock The promises and perils of mining {GitHub}.
+\newblock In {\em Proceedings of the 11th Working Conference on Mining Software
+  Repositories}, pages 92--101, 2014.
+\newblock \href {https://doi.org/10.1145/2597073.2597074}
+  {\path{doi:10.1145/2597073.2597074}}.
+
+\bibitem{nahar2023product}
+Nadia Nahar, Haoran Zhang, Grace Lewis, Shurui Zhou, and Christian K{\"a}stner.
+\newblock The product beyond the model -- an empirical study of repositories of
+  open-source {ML} products.
+\newblock In {\em Proceedings of the 47th IEEE/ACM International Conference on
+  Software Engineering}, pages 1540--1552, 2025.
+\newblock \href {https://doi.org/10.1109/ICSE55347.2025.00006}
+  {\path{doi:10.1109/ICSE55347.2025.00006}}.
+
+\bibitem{pepe2024how}
+Federica Pepe, Vittoria Nardone, Antonio Mastropaolo, Gabriele Bavota, Gerardo
+  Canfora, and Massimiliano~Di Penta.
+\newblock How do {Hugging Face} models document datasets, bias, and licenses?
+  an empirical study.
+\newblock In {\em Proceedings of the 32nd IEEE/ACM International Conference on
+  Program Comprehension}, pages 370--381, 2024.
+\newblock \href {https://doi.org/10.1145/3643916.3644412}
+  {\path{doi:10.1145/3643916.3644412}}.
+
+\bibitem{rhoades1993hhi}
+Stephen~A. Rhoades.
+\newblock The herfindahl-hirschman index.
+\newblock {\em Federal Reserve Bulletin}, 79(3):188--189, 1993.
+
+\bibitem{sens2024large}
+Yorick Sens, Henriette Knopp, Sven Peldszus, and Thorsten Berger.
+\newblock A large-scale study of model integration in {ML}-enabled software
+  systems.
+\newblock In {\em Proceedings of the 47th IEEE/ACM International Conference on
+  Software Engineering}, pages 1165--1177, 2025.
+\newblock \href {https://doi.org/10.1109/ICSE55347.2025.00185}
+  {\path{doi:10.1109/ICSE55347.2025.00185}}.
+
+\bibitem{zhang2021unveiling}
+Zejun Zhang, Yanming Yang, Xin Xia, David Lo, Xiaoxue Ren, and John Grundy.
+\newblock Unveiling the mystery of {API} evolution in deep learning frameworks:
+  A case study of {TensorFlow} 2.
+\newblock In {\em Proceedings of the 43rd IEEE/ACM International Conference on
+  Software Engineering: Software Engineering in Practice}, pages 238--247,
+  2021.
+\newblock \href {https://doi.org/10.1109/icse-seip52600.2021.00033}
+  {\path{doi:10.1109/icse-seip52600.2021.00033}}.
+
+\end{thebibliography}

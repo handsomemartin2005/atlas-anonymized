@@ -1,0 +1,3 @@
+# AgentLaboratory RQ3 figure
+
+Show software-engineering readers how one query entry selects four representative paths at pinned inference.py lines 35–149. The selector precedes client construction. Each outgoing arrow denotes a source branch, never an observed network call. Show a shared OpenAI method twice so its two target bindings remain unambiguous. The table and evidence CSV record model aliases, defaults and precise addresses. Use Times New Roman, the manuscript's supplier colors, black text, a white background and editable nodes. Keep this illustration separate from the ATLAS design. Check all selectors and methods against the frozen excerpts and inspect the cropped vector export at printed size.

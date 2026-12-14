@@ -1,0 +1,305 @@
+\begin{thebibliography}{10}
+
+\bibitem{anonymous_atlas}
+{Anonymous Authors}.
+\newblock Anonymous artifact repository for atlas.
+\newblock \url{https://anonymous.4open.science/r/atlas-anonymized-7A8E}, 2026.
+
+\bibitem{basak2023comparative}
+Setu~Kumar Basak, Jamison Cox, Bradley Reaves, and Laurie Williams.
+\newblock A comparative study of software secrets reporting by secret detection
+  tools.
+\newblock In {\em Proceedings of the 17th ACM/IEEE International Symposium on
+  Empirical Software Engineering and Measurement}, pages 1--12, 2023.
+
+\bibitem{cui2023empirical}
+Xing Cui, Jingzheng Wu, Yanjun Wu, Xu~Wang, Tianyue Luo, Sheng Qu, Xiang Ling,
+  and Mutian Yang.
+\newblock An empirical study of license conflict in free and open source
+  software.
+\newblock In {\em Proceedings of the 45th IEEE/ACM International Conference on
+  Software Engineering: Software Engineering in Practice}, pages 495--505,
+  2023.
+
+\bibitem{dong2025whatliesbeneath}
+Jialiang Dong, Xinzhang Chen, Willy Susilo, Nan Sun, Arash Shaghaghi, and Siqi
+  Ma.
+\newblock What lies beneath: An empirical study of silent vulnerability fixes
+  in open-source software.
+\newblock In {\em Proceedings of the 55th Annual IEEE/IFIP International
+  Conference on Dependable Systems and Networks (DSN)}, pages 345--357, 2025.
+
+\bibitem{elastic-rag-playground}
+{Elastic Documentation}.
+\newblock {Playground for {RAG}}.
+\newblock
+  \url{https://www.elastic.co/docs/solutions/elasticsearch-solution-project/playground},
+  2026.
+
+\bibitem{gallaba2020ci}
+Keheliya Gallaba and Shane McIntosh.
+\newblock Use and misuse of continuous integration features: An empirical study
+  of projects that (mis)use travis ci.
+\newblock {\em IEEE Transactions on Software Engineering}, 46(1):33--50, 2020.
+
+\bibitem{github-rest-api}
+{GitHub}.
+\newblock {GitHub REST API Documentation}.
+\newblock \url{https://docs.github.com/en/rest}, 2026.
+
+\bibitem{gorostidi2024representative}
+June Gorostidi, Adem Ait, Jordi Cabot, and Javier~Luis C{\'a}novas~Izquierdo.
+\newblock On the creation of representative samples of software repositories.
+\newblock In {\em Proceedings of the 18th ACM/IEEE International Symposium on
+  Empirical Software Engineering and Measurement}, pages 434--439, 2024.
+
+\bibitem{homeassistant-llm-api}
+{Home Assistant Developers}.
+\newblock Home assistant api for large language models.
+\newblock \url{https://developers.home-assistant.io/docs/core/llm/}, 2025.
+
+\bibitem{idowu2024large}
+Samuel Idowu, Yorick Sens, Thorsten Berger, Jacob Kr{\"u}ger, and Michael
+  Vierhauser.
+\newblock A large-scale study of ml-related python projects.
+\newblock In {\em Proceedings of the 39th ACM/SIGAPP Symposium on Applied
+  Computing}, pages 1272--1281, 2024.
+
+\bibitem{jiang2023empirical}
+Wenxin Jiang, Nicholas Synovic, Matt Hyatt, Taylor~R. Schorlemmer, Rohan Sethi,
+  Yung-Hsiang Lu, George~K. Thiruvathukal, and James~C. Davis.
+\newblock An empirical study of pre-trained model reuse in the hugging face
+  deep learning model registry.
+\newblock In {\em Proceedings of the 45th IEEE/ACM International Conference on
+  Software Engineering}, pages 2463--2475, 2023.
+
+\bibitem{jiang2022empirical}
+Wenxin Jiang, Nicholas Synovic, Rohan Sethi, Aryan Indarapu, Matt Hyatt,
+  Taylor~R. Schorlemmer, George~K. Thiruvathukal, and James~C. Davis.
+\newblock An empirical study of artifacts and security risks in the pre-trained
+  model supply chain.
+\newblock In {\em Proceedings of the 2022 ACM Workshop on Software Supply Chain
+  Offensive Research and Ecosystem Defenses}, pages 105--114, 2022.
+
+\bibitem{jiang2024peatmoss}
+Wenxin Jiang, Jerin Yasmin, Jason Jones, Nicholas Synovic, Jiashen Kuo,
+  Nathaniel Bielanski, Yuan Tian, George~K. Thiruvathukal, and James~C. Davis.
+\newblock Peatmoss: A dataset and initial analysis of pre-trained models in
+  open-source software.
+\newblock In {\em Proceedings of the 21st International Conference on Mining
+  Software Repositories}, pages 431--443, 2024.
+
+\bibitem{kaplan2020scaling}
+Jared Kaplan, Sam McCandlish, Tom~B. Henighan, Tom~B. Brown, Benjamin Chess,
+  Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei.
+\newblock Scaling laws for neural language models.
+\newblock {\em arXiv preprint arXiv:2001.08361}, 2020.
+
+\bibitem{kwon2023vllm}
+Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody~Hao Yu,
+  Joseph~E. Gonzalez, Hao Zhang, and Ion Stoica.
+\newblock Efficient memory management for large language model serving with
+  pagedattention.
+\newblock In {\em Proceedings of the 29th ACM Symposium on Operating Systems
+  Principles}, pages 611--626, 2023.
+
+\bibitem{langchain-rag}
+{LangChain}.
+\newblock Build a rag agent with langchain.
+\newblock \url{https://docs.langchain.com/oss/python/langchain/rag}, 2026.
+
+\bibitem{lei2023deep}
+Huashan Lei, Shuai Zhang, Jun Wang, Guanping Xiao, Yepang Liu, and Yulei Sui.
+\newblock Why do deep learning projects differ in compatible framework
+  versions? an exploratory study.
+\newblock In {\em Proceedings of the 34th IEEE International Symposium on
+  Software Reliability Engineering}, pages 509--520, 2023.
+
+\bibitem{li2025open}
+Boyuan Li, Chengwei Liu, Lingling Fan, Sen Chen, Zhenlin Zhang, and Zheli Liu.
+\newblock Open source, hidden costs: A systematic literature review on oss
+  license management.
+\newblock {\em IEEE Transactions on Software Engineering}, 51(9):2432--2454,
+  2025.
+
+\bibitem{liao2024rapidapi}
+Song Liao, Long Cheng, Xiapu Luo, Zheng Song, Haipeng Cai, Danfeng Yao, and
+  Hongxin Hu.
+\newblock A first look at security and privacy risks in the {RapidAPI}
+  ecosystem.
+\newblock In {\em Proceedings of the 31st ACM SIGSAC Conference on Computer and
+  Communications Security (CCS)}, pages 1626--1640, 2024.
+
+\bibitem{liu2024formalizing}
+Yupei Liu, Yuqi Jia, Runpeng Geng, Jinyuan Jia, and Neil~Zhenqiang Gong.
+\newblock Formalizing and benchmarking prompt injection attacks and defenses.
+\newblock In {\em Proceedings of the 33rd USENIX Security Symposium (USENIX
+  Security 24)}, pages 1831--1847, 2024.
+
+\bibitem{meli2019how}
+Michael Meli, Matthew~R. McNiece, and Bradley Reaves.
+\newblock How bad can it git? characterizing secret leakage in public github
+  repositories.
+\newblock In {\em Proceedings of the 26th Annual Network and Distributed System
+  Security Symposium}, 2019.
+
+\bibitem{mo2025ama}
+Kanghua Mo, Li~Hu, Yucheng Long, and Zhihao Li.
+\newblock Attractive metadata attack: Inducing {LLM} agents to invoke malicious
+  tools.
+\newblock In {\em Advances in Neural Information Processing Systems}, 2025.
+
+\bibitem{nahar2023product}
+Nadia Nahar, Haoran Zhang, Grace Lewis, Shurui Zhou, and Christian K{\"a}stner.
+\newblock The product beyond the model: An empirical study of repositories of
+  open-source ml products.
+\newblock In {\em Proceedings of the 47th IEEE/ACM International Conference on
+  Software Engineering}, pages 1540--1552, 2025.
+
+\bibitem{openwebui}
+{Open WebUI}.
+\newblock Open webui: User-friendly ai interface.
+\newblock \url{https://github.com/open-webui/open-webui}, 2026.
+
+\bibitem{chatgpt2022}
+OpenAI.
+\newblock Introducing chatgpt.
+\newblock \url{https://openai.com/blog/chatgpt/}, 2022.
+
+\bibitem{openai-api-pricing}
+{OpenAI}.
+\newblock {OpenAI API Pricing}.
+\newblock \url{https://openai.com/api/pricing/}, 2026.
+
+\bibitem{openai-api-reference}
+{OpenAI}.
+\newblock {OpenAI API Reference}.
+\newblock \url{https://developers.openai.com/api/reference/overview/}, 2026.
+
+\bibitem{opensearch-rag}
+{OpenSearch Project}.
+\newblock Conversational search with rag.
+\newblock
+  \url{https://docs.opensearch.org/latest/vector-search/ai-search/conversational-search/},
+  2026.
+
+\bibitem{pepe2024how}
+Federica Pepe, Vittoria Nardone, Antonio Mastropaolo, Gerardo Canfora, Gabriele
+  Bavota, and Massimiliano Di~Penta.
+\newblock How do hugging face models document datasets, bias, and licenses? an
+  empirical study.
+\newblock In {\em Proceedings of the 32nd IEEE/ACM International Conference on
+  Program Comprehension}, pages 370--381, 2024.
+
+\bibitem{rahman2019seven}
+Akond Rahman, Chris Parnin, and Laurie Williams.
+\newblock The seven sins: Security smells in infrastructure as code scripts.
+\newblock In {\em Proceedings of the 41st IEEE/ACM International Conference on
+  Software Engineering}, pages 164--175, 2019.
+
+\bibitem{ren2024demistify}
+Pengcheng Ren, Chaoshun Zuo, Xiaofeng Liu, Wenrui Diao, Qingchuan Zhao, and
+  Shanqing Guo.
+\newblock Demistify: Identifying on-device machine learning models stealing and
+  reuse vulnerabilities in mobile apps.
+\newblock In {\em Proceedings of the 46th IEEE/ACM International Conference on
+  Software Engineering}, pages 479--491, 2024.
+
+\bibitem{rhoades1993hhi}
+Stephen~A. Rhoades.
+\newblock The herfindahl-hirschman index.
+\newblock {\em Federal Reserve Bulletin}, 79(3):188--189, 1993.
+
+\bibitem{sens2024large}
+Yorick Sens, Henriette Knopp, Sven Peldszus, and Thorsten Berger.
+\newblock A large-scale study of model integration in ml-enabled software
+  systems.
+\newblock In {\em Proceedings of the 47th IEEE/ACM International Conference on
+  Software Engineering}, pages 1165--1177, 2025.
+
+\bibitem{spracklen2025packagehallucinations}
+Joseph Spracklen, Raveen Wijewickrama, A~H M~Nazmus Sakib, Anindya Maiti, Bimal
+  Viswanath, and Murtuza Jadliwala.
+\newblock We have a package for you! a comprehensive analysis of package
+  hallucinations by code generating {LLMs}.
+\newblock In {\em Proceedings of the 34th USENIX Security Symposium (USENIX
+  Security 25)}, pages 3687--3706, 2025.
+
+\bibitem{sun2021mind}
+Zhichuang Sun, Ruimin Sun, Long Lu, and Alan Mislove.
+\newblock Mind your weight(s): A large-scale study on insufficient machine
+  learning model protection in mobile apps.
+\newblock In {\em 30th USENIX Security Symposium}, pages 1955--1972, 2021.
+
+\bibitem{NIPS2017_3f5ee243}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N. Gomez, {\L}ukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock In {\em Advances in Neural Information Processing Systems},
+  volume~30, 2017.
+
+\bibitem{wang2022secrethunter}
+Elliott Wen, Jia Wang, and Jens Dietrich.
+\newblock Secrethunter: A large-scale secret scanner for public git
+  repositories.
+\newblock In {\em Proceedings of the 21st IEEE International Conference on
+  Trust, Security and Privacy in Computing and Communications}, pages 123--130,
+  2022.
+
+\bibitem{wolf2020transformers}
+Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue,
+  Anthony Moi, Pierric Cistac, Tim Rault, Remi Louf, Morgan Funtowicz, Joe
+  Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien
+  Plu, Canwen Xu, Teven Le~Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest,
+  and Alexander Rush.
+\newblock Transformers: State-of-the-art natural language processing.
+\newblock In {\em Proceedings of the 25th Conference on Empirical Methods in
+  Natural Language Processing: System Demonstrations}, pages 38--45, 2020.
+
+\bibitem{wu2023autogen}
+Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu,
+  Li~Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed~Hassan Awadallah,
+  Ryen~W. White, Doug Burger, and Chi Wang.
+\newblock Autogen: Enabling next-gen llm applications via multi-agent
+  conversation.
+\newblock {\em arXiv preprint arXiv:2308.08155}, 2023.
+
+\bibitem{xu2025vulture}
+Shangzhi Xu, Jialiang Dong, Weiting Cai, Juanru Li, Arash Shaghaghi, Nan Sun,
+  and Siqi Ma.
+\newblock Enhancing security in third-party library reuse: Comprehensive
+  detection of 1-day vulnerability through code patch analysis.
+\newblock In {\em Proceedings of the 32nd Annual Network and Distributed System
+  Security Symposium}, 2025.
+
+\bibitem{yao2023react}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan,
+  and Yuan Cao.
+\newblock React: Synergizing reasoning and acting in language models.
+\newblock In {\em Proceedings of the 11th International Conference on Learning
+  Representations}, 2023.
+
+\bibitem{zhang2023dontleakkeys}
+Yue Zhang, Yuqing Yang, and Zhiqiang Lin.
+\newblock Don't leak your keys: Understanding, measuring, and exploiting the
+  {AppSecret} leaks in mini-programs.
+\newblock In {\em Proceedings of the 30th ACM SIGSAC Conference on Computer and
+  Communications Security (CCS)}, pages 2411--2425, 2023.
+
+\bibitem{zhang2021unveiling}
+Zejun Zhang, Yanming Yang, Xin Xia, David Lo, Xiaoxue Ren, and John Grundy.
+\newblock Unveiling the mystery of api evolution in deep learning frameworks: A
+  case study of tensorflow 2.
+\newblock In {\em Proceedings of the 43rd IEEE/ACM International Conference on
+  Software Engineering: Software Engineering in Practice}, pages 238--247,
+  2021.
+
+\bibitem{zhou2021finding}
+Jiayuan Zhou, Michael Pacheco, Zhiyuan Wan, Xin Xia, David Lo, Yuan Wang, and
+  Ahmed~E. Hassan.
+\newblock Finding a needle in a haystack: Automated mining of silent
+  vulnerability fixes.
+\newblock In {\em Proceedings of the 36th IEEE/ACM International Conference on
+  Automated Software Engineering}, pages 705--716, 2021.
+
+\end{thebibliography}

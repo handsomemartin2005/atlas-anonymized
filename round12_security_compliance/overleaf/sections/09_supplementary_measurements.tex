@@ -1,0 +1,13 @@
+\section{Supplementary Measurements}\label{sec:supplement}
+\paragraph*{Language and geography.} Table~\ref{tab:rq2_languages} gives all-artifact counts for the leading function indicators. The CSV covers all 17 roles. Owner profiles yielded 377 identifiable country or territory values, 670 blank fields and 211 unresolved strings. Among the 377 resolved repository observations, 136 listed the United States, 91 China and 22 Singapore. Multiple repositories can share an owner. These fields describe public profile locations at collection time.
+\input{tables/rq2_languages}
+\paragraph*{RQ5 supporting counts.} Table~\ref{tab:rq5_governance} breaks down the configuration and root-license indicators by the API-access rule. Section~\ref{sec:rq5} reports the credential and license review.
+\input{tables/rq5_governance}
+
+\input{figures/fig_common_hhi}
+
+\paragraph*{Allocating the change in HHI.} Let \(p_{jt}=n_{jt}/N_t\) be supplier \(j\)'s share at date \(t\). Bars denote arithmetic means over the two endpoints. For each mutually exclusive event group \(g\), let \(\Delta n_{jg}\) denote its signed change in pairs for supplier \(j\), and let \(\Delta N_g=\sum_j\Delta n_{jg}\). The identities \(\Delta n_j=\bar N\Delta p_j+\bar p_j\Delta N\) and \(\Delta H=\sum_j(p_{j1}+p_{j0})\Delta p_j\) give the contribution
+\[
+ C_g=\frac{1}{\bar N}\sum_j(p_{j1}+p_{j0})(\Delta n_{jg}-\bar p_j\Delta N_g).
+\]
+The \(C_g\) sum to the difference between the unrounded endpoint indices. The allocation treats the endpoints symmetrically and requires no ordering of event groups. Each contribution is a signed arithmetic term in the observed change in concentration.

@@ -1,0 +1,834 @@
+{
+  "pdf": "round5_2026-12-02\\full_update\\source\\Figures\\RQ4_loadmode_quarterly_repository_additions.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 36,
+  "text_trace_count": 36,
+  "stroke_path_count": 202,
+  "filled_region_count": 187,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 26,
+    "warn": 9,
+    "contained_fill_overlays": 12,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 3 stroked path(s)",
+      "text": "20",
+      "text_bbox": [
+        35.224998474121094,
+        163.3267364501953,
+        45.54499816894531,
+        173.64674377441406
+      ],
+      "other_text": null,
+      "other_bbox": [
+        36.0,
+        108.0,
+        180.0,
+        180.0
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        41,
+        44,
+        47
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "2024-Q3",
+      "text_bbox": [
+        314.5980529785156,
+        218.04098510742188,
+        351.53045654296875,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "2024-Q4",
+      "text_bbox": [
+        340.65374755859375,
+        218.04098510742188,
+        377.5861511230469,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "2025-Q1",
+      "text_bbox": [
+        366.70941162109375,
+        218.04098510742188,
+        403.6418151855469,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "2025-Q2",
+      "text_bbox": [
+        392.7651062011719,
+        218.04098510742188,
+        429.697509765625,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "2025-Q3",
+      "text_bbox": [
+        418.82080078125,
+        218.04098510742188,
+        455.75323486328125,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "2025-Q4",
+      "text_bbox": [
+        444.8764953613281,
+        218.04098510742188,
+        481.8088684082031,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.4% of the smaller box",
+      "text": "2022-Q1*",
+      "text_bbox": [
+        49.54863739013672,
+        218.05471801757812,
+        90.94973754882812,
+        247.91590881347656
+      ],
+      "other_text": "2022-Q2",
+      "other_bbox": [
+        80.09683227539062,
+        218.04098510742188,
+        117.02924346923828,
+        245.3221435546875
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2022-Q2",
+      "text_bbox": [
+        80.09683227539062,
+        218.04098510742188,
+        117.02924346923828,
+        245.3221435546875
+      ],
+      "other_text": "2022-Q3",
+      "other_bbox": [
+        106.15251922607422,
+        218.04098510742188,
+        143.08493041992188,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2022-Q3",
+      "text_bbox": [
+        106.15251922607422,
+        218.04098510742188,
+        143.08493041992188,
+        245.32215881347656
+      ],
+      "other_text": "2022-Q4",
+      "other_bbox": [
+        132.20822143554688,
+        218.04098510742188,
+        169.14060974121094,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2022-Q4",
+      "text_bbox": [
+        132.20822143554688,
+        218.04098510742188,
+        169.14060974121094,
+        245.32215881347656
+      ],
+      "other_text": "2023-Q1",
+      "other_bbox": [
+        158.263916015625,
+        218.04098510742188,
+        195.19630432128906,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2023-Q1",
+      "text_bbox": [
+        158.263916015625,
+        218.04098510742188,
+        195.19630432128906,
+        245.32215881347656
+      ],
+      "other_text": "2023-Q2",
+      "other_bbox": [
+        184.31959533691406,
+        218.04098510742188,
+        221.25198364257812,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2023-Q2",
+      "text_bbox": [
+        184.31959533691406,
+        218.04098510742188,
+        221.25198364257812,
+        245.32215881347656
+      ],
+      "other_text": "2023-Q3",
+      "other_bbox": [
+        210.3752899169922,
+        218.04098510742188,
+        247.30767822265625,
+        245.3221435546875
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2023-Q3",
+      "text_bbox": [
+        210.3752899169922,
+        218.04098510742188,
+        247.30767822265625,
+        245.3221435546875
+      ],
+      "other_text": "2023-Q4",
+      "other_bbox": [
+        236.4309539794922,
+        218.04098510742188,
+        273.36334228515625,
+        245.32217407226562
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2023-Q4",
+      "text_bbox": [
+        236.4309539794922,
+        218.04098510742188,
+        273.36334228515625,
+        245.32217407226562
+      ],
+      "other_text": "2024-Q1",
+      "other_bbox": [
+        262.4866638183594,
+        218.04098510742188,
+        299.4190673828125,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2024-Q1",
+      "text_bbox": [
+        262.4866638183594,
+        218.04098510742188,
+        299.4190673828125,
+        245.32215881347656
+      ],
+      "other_text": "2024-Q2",
+      "other_bbox": [
+        288.5423278808594,
+        218.04098510742188,
+        325.4747619628906,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2024-Q2",
+      "text_bbox": [
+        288.5423278808594,
+        218.04098510742188,
+        325.4747619628906,
+        245.32215881347656
+      ],
+      "other_text": "2024-Q3",
+      "other_bbox": [
+        314.5980529785156,
+        218.04098510742188,
+        351.53045654296875,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2024-Q3",
+      "text_bbox": [
+        314.5980529785156,
+        218.04098510742188,
+        351.53045654296875,
+        245.32215881347656
+      ],
+      "other_text": "2024-Q4",
+      "other_bbox": [
+        340.65374755859375,
+        218.04098510742188,
+        377.5861511230469,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2024-Q4",
+      "text_bbox": [
+        340.65374755859375,
+        218.04098510742188,
+        377.5861511230469,
+        245.32215881347656
+      ],
+      "other_text": "2025-Q1",
+      "other_bbox": [
+        366.70941162109375,
+        218.04098510742188,
+        403.6418151855469,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2025-Q1",
+      "text_bbox": [
+        366.70941162109375,
+        218.04098510742188,
+        403.6418151855469,
+        245.32215881347656
+      ],
+      "other_text": "2025-Q2",
+      "other_bbox": [
+        392.7651062011719,
+        218.04098510742188,
+        429.697509765625,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2025-Q2",
+      "text_bbox": [
+        392.7651062011719,
+        218.04098510742188,
+        429.697509765625,
+        245.32215881347656
+      ],
+      "other_text": "2025-Q3",
+      "other_bbox": [
+        418.82080078125,
+        218.04098510742188,
+        455.75323486328125,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2025-Q3",
+      "text_bbox": [
+        418.82080078125,
+        218.04098510742188,
+        455.75323486328125,
+        245.32215881347656
+      ],
+      "other_text": "2025-Q4",
+      "other_bbox": [
+        444.8764953613281,
+        218.04098510742188,
+        481.8088684082031,
+        245.32215881347656
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2025-Q4",
+      "text_bbox": [
+        444.8764953613281,
+        218.04098510742188,
+        481.8088684082031,
+        245.32215881347656
+      ],
+      "other_text": "2026-Q1",
+      "other_bbox": [
+        470.93218994140625,
+        218.0409698486328,
+        507.86456298828125,
+        245.3221435546875
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2026-Q1",
+      "text_bbox": [
+        470.93218994140625,
+        218.0409698486328,
+        507.86456298828125,
+        245.3221435546875
+      ],
+      "other_text": "2026-Q2",
+      "other_bbox": [
+        496.98785400390625,
+        218.04098510742188,
+        533.9202270507812,
+        245.3221435546875
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 29.5% of the smaller box",
+      "text": "2026-Q2",
+      "text_bbox": [
+        496.98785400390625,
+        218.04098510742188,
+        533.9202270507812,
+        245.3221435546875
+      ],
+      "other_text": "2026-Q3",
+      "other_bbox": [
+        523.0435791015625,
+        218.041015625,
+        586.0078125,
+        247.91592407226562
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-text",
+      "page": 1,
+      "message": "Text boxes overlap by 96.6% of the smaller box",
+      "text": "2026-Q3",
+      "text_bbox": [
+        523.0435791015625,
+        218.041015625,
+        586.0078125,
+        247.91592407226562
+      ],
+      "other_text": "2026-Q4†",
+      "other_bbox": [
+        544.1543579101562,
+        217.27117919921875,
+        586.1178588867188,
+        248.1065216064453
+      ],
+      "object_count": 1,
+      "object_indexes": []
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "40",
+      "text_bbox": [
+        35.224998474121094,
+        118.36539459228516,
+        45.54499816894531,
+        128.68539428710938
+      ],
+      "other_text": null,
+      "other_bbox": [
+        36.0,
+        108.0,
+        180.0,
+        180.0
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        41,
+        44,
+        47
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "30",
+      "text_bbox": [
+        35.224998474121094,
+        140.84605407714844,
+        45.54499816894531,
+        151.1660614013672
+      ],
+      "other_text": null,
+      "other_bbox": [
+        36.0,
+        108.0,
+        180.0,
+        180.0
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        41,
+        44,
+        47
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "20",
+      "text_bbox": [
+        35.224998474121094,
+        163.3267364501953,
+        45.54499816894531,
+        173.64674377441406
+      ],
+      "other_text": null,
+      "other_bbox": [
+        36.0,
+        108.0,
+        180.0,
+        180.0
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        41,
+        44,
+        47
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "2024-Q3",
+      "text_bbox": [
+        314.5980529785156,
+        218.04098510742188,
+        351.53045654296875,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "2024-Q4",
+      "text_bbox": [
+        340.65374755859375,
+        218.04098510742188,
+        377.5861511230469,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        360.0,
+        216.0,
+        432.0,
+        288.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        225000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Pairs from older repositories",
+      "text_bbox": [
+        403.88812255859375,
+        257.7958679199219,
+        518.9529418945312,
+        267.8758850097656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        360.0,
+        216.0,
+        432.0,
+        288.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        225000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Pairs from new repositories",
+      "text_bbox": [
+        403.88812255859375,
+        269.81488037109375,
+        515.0317993164062,
+        279.8948974609375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        360.0,
+        216.0,
+        432.0,
+        288.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        225000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "2025-Q3",
+      "text_bbox": [
+        418.82080078125,
+        218.04098510742188,
+        455.75323486328125,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        360.0,
+        216.0,
+        432.0,
+        288.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        225000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "2025-Q4",
+      "text_bbox": [
+        444.8764953613281,
+        218.04098510742188,
+        481.8088684082031,
+        245.32215881347656
+      ],
+      "other_text": null,
+      "other_bbox": [
+        324.0,
+        180.0,
+        468.0,
+        252.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        226
+      ]
+    }
+  ]
+}

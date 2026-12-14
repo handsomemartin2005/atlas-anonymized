@@ -1,0 +1,47 @@
+﻿URL,full_name,_gt_func_ids,m2_pred_func_ids,m2_reason
+https://github.com/Significant-Gravitas/AutoGPT,Significant-Gravitas/AutoGPT,"[1, 2, 12]",1|12,AutoGPT 是知名自主 AI 代理项目，利用 GPT 模型进行对话和工具调用，实现自动化任务。
+https://github.com/langflow-ai/langflow,langflow-ai/langflow,"[1, 2, 12]",1|12,Langflow 是一个用于构建 AI 代理和工作流的低代码平台，主要涉及对话生成和工具调用编排。
+https://github.com/deepseek-ai/DeepSeek-V3,deepseek-ai/DeepSeek-V3,"[1, 10, 13, 14]",1|10|13|14,DeepSeek-V3是大型语言模型仓库，非常可能涉及文本生成、训练微调、推理加速及翻译摘要等能力。
+https://github.com/openai/whisper,openai/whisper,"[7, 10, 13, 14]",7,Whisper 是 OpenAI 的语音识别模型，专门用于语音转文字，属于 ASR 功能。
+https://github.com/ggml-org/llama.cpp,ggml-org/llama.cpp,"[1, 14]",1|14,llama.cpp是LLaMA模型的C++推理框架，专注于本地高效运行大语言模型进行对话/文本生成，并支持量化等加速技术。
+https://github.com/nomic-ai/gpt4all,nomic-ai/gpt4all,"[1, 14]",1|14,gpt4all 是本地运行大语言模型的项目，名称暗示对话/文本生成功能，且通常涉及推理服务/加速。
+https://github.com/browser-use/browser-use,browser-use/browser-use,"[1, 2, 12]",12|15,仓库名'browser-use'暗示自动化浏览器操作，可能与AI Agent结合，用于控制浏览器执行抓取或自动化任务。
+https://github.com/binary-husky/gpt_academic,binary-husky/gpt_academic,"[1, 10, 12]",1|3|10,仓库名 gpt_academic 暗示基于 GPT 的学术工具，可能包含对话文本生成、文献翻译摘要、PDF 解析等功能。
+https://github.com/xtekky/gpt4free,xtekky/gpt4free,"[1, 5, 6, 10, 12]",1|15,仓库名gpt4free暗示提供免费GPT-4类对话生成服务，通常涉及抓取第三方API，故选择对话生成和网页抓取。
+https://github.com/All-Hands-AI/OpenHands,All-Hands-AI/OpenHands,"[1, 2, 10, 12]",,URL和仓库名关键词语义模糊，无法可靠推断AI功能类别，故不预选任何标签。
+https://github.com/openinterpreter/open-interpreter,openinterpreter/open-interpreter,"[1, 2, 3, 4, 10, 12]",1|12,仓库名 'open-interpreter' 表明它是一个开源代码解释器，通常用于将自然语言指令转换为代码执行，涉及对话生成和工具调用。
+https://github.com/meta-llama/llama,meta-llama/llama,"[1, 10, 14]",1|13|14,LLaMA是Meta的开源大语言模型，仓库主要提供模型权重、推理代码和训练脚本，因此涉及文本生成、训练微调和推理加速。
+https://github.com/FoundationAgents/MetaGPT,FoundationAgents/MetaGPT,"[1, 2, 10, 12, 14, 17]",1|12,仓库名为MetaGPT，结合组织名FoundationAgents，推断为GPT相关的智能体框架，涉及文本生成和自动化Agent。
+https://github.com/strnad/CrewAI-Studio,strnad/CrewAI-Studio,[12],1|12,CrewAI 是多代理编排框架，Studio 可能提供界面或开发环境，涉及代理自动化和对话生成。
+https://github.com/QwenLM/Qwen2.5-Math,QwenLM/Qwen2.5-Math,"[1, 10, 13, 14]",1,Qwen2.5-Math是基于Qwen的语言模型，专注于数学领域，主要功能为对话与文本生成。
+https://github.com/Doriandarko/make-it-heavy,Doriandarko/make-it-heavy,"[1, 10, 12, 14]",,仓库名'make-it-heavy'未包含明确AI相关关键词，无法推断功能。
+https://github.com/cvs-health/uqlm,cvs-health/uqlm,[11],,仓库名 uqlm 无法推断明确 AI 功能，cvs-health 为医疗公司，不确定其具体用途。
+https://github.com/CASIA-IVA-Lab/AnomalyGPT,CASIA-IVA-Lab/AnomalyGPT,"[1, 4, 13, 14]",4|6|13,仓库名包含AnomalyGPT，暗示基于GPT的异常检测，常用于图像/视频，涉及模型微调或训练。
+https://github.com/zstar1003/ragflow-plus,zstar1003/ragflow-plus,"[1, 2, 3, 8, 12, 14, 17]",1|2,仓库名包含 ragflow-plus，RAG 通常涉及检索增强生成，相关功能包括向量检索和对话生成，其他功能不确定。
+https://github.com/dmayboroda/minima,dmayboroda/minima,"[1, 2, 3, 12, 17]",,仓库名'minima'无明确AI关键词，无法推断功能，可能为通用项目。
+https://github.com/langchain-ai/langmem,langchain-ai/langmem,"[1, 2, 12]",1|2|12,仓库属于LangChain生态，langmem 疑似记忆管理模块，常用于对话和检索系统，可能涉及Agent状态存储。
+https://github.com/Artrajz/vits-simple-api,Artrajz/vits-simple-api,"[8, 14]",8,仓库名 vits-simple-api，VITS 是知名的端到端语音合成模型，该仓库可能封装了 VITS 的简单 API 用于语音生成。
+https://github.com/OpenBMB/AgentCPM-GUI,OpenBMB/AgentCPM-GUI,"[1, 2, 12, 13, 14]",1|12,仓库名包含Agent-CPM-GUI，推测这是一个基于OpenBMB CPM模型的Agent工具图形界面，可能涉及对话交互与自动化工具调用。
+https://github.com/plasma-umass/ChatDBG,plasma-umass/ChatDBG,"[1, 12, 14]",1,仓库名 ChatDBG 暗示基于对话的调试工具，可能涉及对话生成功能。
+https://github.com/HITsz-TMG/FilmAgent,HITsz-TMG/FilmAgent,"[1, 5, 8, 12]",12,仓库名为FilmAgent，明确包含Agent关键词，推测为AI Agent类项目，可能涉及电影领域的自动化或工具调用。
+https://github.com/WangRongsheng/XrayGLM,WangRongsheng/XrayGLM,"[1, 4, 10, 13, 14]",,ERROR: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+https://github.com/microsoft/prompty,microsoft/prompty,"[1, 12]",1,仓库名 prompty 推断与 prompt 相关，可能用于调用大语言模型进行对话或文本生成，其他功能不确定。
+https://github.com/modelscope/data-juicer,modelscope/data-juicer,"[3, 10, 11, 12, 13, 17]",13,仓库名data-juicer表明为数据处理工具，常用于清洗和准备AI训练数据，故与训练/微调/蒸馏相关。
+https://github.com/msoedov/agentic_security,msoedov/agentic_security,"[11, 12]",11|12,仓库名 agentic_security 直接涉及 agent（代理/自动化） 和 security（安全），推断与安全领域的自主代理或自动化安全工具相关。
+https://github.com/mcp-use/mcp-use,mcp-use/mcp-use,[12],12,仓库名 'mcp-use' 推测与模型上下文协议（MCP）相关，可能涉及Agent或工具调用，但信息有限，不确定其他功能。
+https://github.com/landing-ai/vision-agent,landing-ai/vision-agent,"[1, 4, 12]",4|12,仓库名包含'vision'和'agent'，推断为结合计算机视觉的自动化代理工具。
+https://github.com/h2oai/h2ogpt,h2oai/h2ogpt,"[1, 2, 3, 5, 7, 8, 10, 12, 13, 14]",1|13,仓库名 h2ogpt 包含 'gpt'，通常指向大语言模型对话生成及模型训练/微调相关功能。
+https://github.com/getzep/graphiti,getzep/graphiti,"[2, 12]",2,仓库名 graphiti 暗示图数据库或知识图谱工具，可能与检索增强生成（RAG）相关，用于向量嵌入和图检索。
+https://github.com/farizrahman4u/loopgpt,farizrahman4u/loopgpt,"[1, 12]",12,仓库名包含loop和gpt，可能为循环代理框架，涉及自动化与工具调用。
+https://github.com/e2b-dev/open-computer-use,e2b-dev/open-computer-use,"[1, 12]",12,仓库名“open-computer-use”暗示开源计算机使用能力，可能为AI代理提供自动化操作，属于Agent/自动化/工具调用。
+https://github.com/ddean2009/MoneyPrinterPlus,ddean2009/MoneyPrinterPlus,"[1, 6, 7, 8, 12]",5|6|8|12,仓库名含'MoneyPrinter'，常见于AI自动化内容变现项目，可能涉及视频生成、图像编辑和语音合成等AI功能，通过自动化工具实现。但基于名称推断，存在不确定性。
+https://github.com/deepsense-ai/ragbits,deepsense-ai/ragbits,"[2, 3, 4]",1|2,仓库名 'ragbits' 包含 'rag'，通常指检索增强生成(Retrieval-Augmented Generation)，涉及检索/嵌入与文本生成。
+https://github.com/darrenburns/elia,darrenburns/elia,[1],,仅凭仓库名'elia'无法推断其具体功能，且无其他关键词可参考，因此无法确定任何AI相关标签。
+https://github.com/codelion/optillm,codelion/optillm,"[1, 12, 14]",14,optillm 可能为优化大语言模型(LLM)的推理或训练工具，推测涉及推理加速，但基于URL无法完全确定
+https://github.com/andrewyng/translation-agent,andrewyng/translation-agent,"[10, 12]",10|12,仓库名包含translation和agent，推测可能实现翻译代理或自动化翻译流程，与翻译和Agent类功能相关。
+https://github.com/qhjqhj00/MemoRAG,qhjqhj00/MemoRAG,"[1, 2, 12]",1|2,仓库名 MemoRAG 包含 RAG（检索增强生成），通常涉及对话文本生成和向量检索，故推断为这两个标签。
+https://github.com/2noise/ChatTTS,2noise/ChatTTS,[8],1|8,仓库名包含ChatTTS，明确指向文本转语音合成，且可能结合对话交互功能。
+https://github.com/BlinkDL/AI-Writer,BlinkDL/AI-Writer,[1],1,仓库名为 AI-Writer，暗示提供 AI 写作功能，极可能涉及文本生成或对话。
+https://github.com/CjangCjengh/MoeGoe,CjangCjengh/MoeGoe,"[7, 9]",8,仓库名 MoeGoe 疑似语音合成工具，Moe 指萌音，Goe 可能为声码器，故推断涉及语音合成。
+https://github.com/OpenDCAI/DataFlow,OpenDCAI/DataFlow,"[1, 3, 10, 12, 13]",,仅凭URL和名称DataFlow无法推断具体AI功能，可能是通用数据处理框架，不确定是否涉及AI领域。
+https://github.com/microsoft/RD-Agent,microsoft/RD-Agent,"[1, 2, 12]",12,仓库名含'Agent'，推测与自动化、工具调用相关，具体AI功能不确定。

@@ -1,0 +1,12 @@
+\begin{table}[tb]\centering\small
+\caption{Fallback after a negative package-marker screen. The benchmark uses 50 historical positives and 147 historical negatives at reachable December commits. The last column counts detections in a separate set of 22 previously verified Java and C++ integrations outside the package grammar.}\label{tab:fallback}
+\begin{tabular}{lrrrrr}\toprule
+Method & TP & FP & Recall (\%) & F1 (\%) & Found / 22 \\
+\midrule
+Package marker & 27 & 5 & 54.0 & 65.9 & 0 \\
+Generation-call rule & 28 & 5 & 56.0 & 67.5 & 16 \\
+Keyword rule & 48 & 60 & 96.0 & 60.8 & 21 \\
+GPT, README & 45 & 47 & 90.0 & 63.4 & 20 \\
+GPT, README + files & 45 & 48 & 90.0 & 62.9 & 22 \\
+GPT, implementation quote & 33 & 13 & 66.0 & 68.8 & 22 \\
+\bottomrule\end{tabular}\end{table}

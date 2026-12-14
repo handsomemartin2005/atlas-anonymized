@@ -1,0 +1,10 @@
+﻿id,old_repo,observation_utc,state,name,lang,stars,pushed,archived,fork,visibility,explanation
+797553215,mirage-project/mirage,2026-12-03T14:36:10.053488+00:00,present_today,mirage-project/mirage,Cuda,2650,2026-12-01T23:08:23Z,False,False,public,current primary language outside search
+908589694,Zackriya-Solutions/meeting-minutes,2026-12-03T14:36:09.822040+00:00,present_today,Zackriya-Solutions/meetily,Rust,33249,2026-11-14T14:05:41Z,False,False,public,current primary language outside search
+754512120,TyCoding/langchat,2026-12-03T14:36:09.888746+00:00,present_today,LangChat/langchat,Vue,1372,2026-09-27T14:24:07Z,False,False,public,current primary language outside search
+601205363,tenstorrent/tt-metal,2026-12-03T14:36:10.239048+00:00,present_today,tenstorrent/tt-metal,Python,156,2026-12-03T14:35:14Z,False,False,public,current stars below 1000; current push after historical cutoff; cannot establish cutoff status
+575253452,PlexPt/chatgpt-java,2026-12-03T14:36:09.583505+00:00,metadata_unavailable,,,,,,,,No retrievable public repository by stored ID. Cause at cutoff unresolved.
+11276147,cmderdev/cmder,2026-12-03T14:36:10.814666+00:00,present_today,cmderdev/cmder,PowerShell,27017,2026-12-02T13:44:30Z,False,False,public,current primary language outside search; current push after historical cutoff; cannot establish cutoff status
+200004447,qunarcorp/bistoury,2026-12-03T14:36:11.105754+00:00,present_today,qunarcorp/bistoury,Java,4057,2022-12-16T08:45:38Z,False,False,public,last push before window
+267775629,geekxh/hello-algorithm,2026-12-03T14:36:11.209887+00:00,present_today,geekxh/hello-algorithm,Java,36110,2023-06-13T04:13:17Z,False,False,public,last push before window
+56664648,NotFound9/interviewGuide,2026-12-03T14:36:11.670367+00:00,present_today,NotFound9/interviewGuide,Java,4013,2023-08-07T06:26:02Z,False,False,public,last push before window

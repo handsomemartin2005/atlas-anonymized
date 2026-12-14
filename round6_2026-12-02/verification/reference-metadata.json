@@ -1,0 +1,1302 @@
+{
+  "10.1145/3643991.3644907": {
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "DOI": "10.1145/3643991.3644907",
+    "page": "431-443",
+    "title": [
+      "PeaTMOSS: A Dataset and Initial Analysis of Pre-Trained Models in Open-Source Software"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-2608-8576",
+        "authenticated-orcid": false,
+        "given": "Wenxin",
+        "family": "Jiang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, United States"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-9831-714X",
+        "authenticated-orcid": false,
+        "given": "Jerin",
+        "family": "Yasmin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Queen's University, Kingston, Ontario, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-7088-0597",
+        "authenticated-orcid": false,
+        "given": "Jason",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0413-4594",
+        "authenticated-orcid": false,
+        "given": "Nicholas",
+        "family": "Synovic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Loyola University Chicago, Chicago, Illinois, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-1431-2249",
+        "authenticated-orcid": false,
+        "given": "Jiashen",
+        "family": "Kuo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-1453-9168",
+        "authenticated-orcid": false,
+        "given": "Nathaniel",
+        "family": "Bielanski",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2208-3893",
+        "authenticated-orcid": false,
+        "given": "Yuan",
+        "family": "Tian",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Queen's University, Kingston, Ontario, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0452-5571",
+        "authenticated-orcid": false,
+        "given": "George K.",
+        "family": "Thiruvathukal",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Loyola University Chicago, Chicago, Illinois, United States of America"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2495-686X",
+        "authenticated-orcid": false,
+        "given": "James C.",
+        "family": "Davis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Purdue University, West Lafayette, Indiana, United States of America"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          2
+        ]
+      ]
+    },
+    "event": {
+      "name": "MSR '24: 21st International Conference on Mining Software Repositories",
+      "location": "Lisbon Portugal",
+      "acronym": "MSR '24",
+      "sponsor": [
+        "SIGSOFT ACM Special Interest Group on Software Engineering",
+        "IEEE CS"
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 21st International Conference on Mining Software Repositories"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3643991.3644907",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    }
+  },
+  "10.1109/ICSE55347.2025.00006": {
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "DOI": "10.1109/icse55347.2025.00006",
+    "page": "1540-1552",
+    "title": [
+      "The Product Beyond the Model - An Empirical Study of Repositories of Open-Source ML Products"
+    ],
+    "author": [
+      {
+        "given": "Nadia",
+        "family": "Nahar",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haoran",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Grace",
+        "family": "Lewis",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon Software Engineering Institute"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shurui",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Toronto"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian",
+        "family": "Kästner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "event": {
+      "name": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+      "location": "Ottawa, ON, Canada",
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            26
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    "container-title": [
+      "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/icse55347.2025.00006",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    }
+  },
+  "10.1109/ICSE55347.2025.00185": {
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "DOI": "10.1109/icse55347.2025.00185",
+    "page": "1165-1177",
+    "title": [
+      "A Large-Scale Study of Model Integration in ML-Enabled Software Systems"
+    ],
+    "author": [
+      {
+        "given": "Yorick",
+        "family": "Sens",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Henriette",
+        "family": "Knopp",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sven",
+        "family": "Peldszus",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thorsten",
+        "family": "Berger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum,Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "event": {
+      "name": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+      "location": "Ottawa, ON, Canada",
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            26
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    "container-title": [
+      "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/icse55347.2025.00185",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          26
+        ]
+      ]
+    }
+  },
+  "10.1145/3605098.3636056": {
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1145/3605098.3636056",
+    "page": "1272-1281",
+    "title": [
+      "A Large-Scale Study of ML-Related Python Projects"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-4143-322X",
+        "authenticated-orcid": false,
+        "given": "Samuel",
+        "family": "Idowu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Chalmers | University of Gothenburg, Gothenburg, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-5845-5887",
+        "authenticated-orcid": false,
+        "given": "Yorick",
+        "family": "Sens",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum, Bochum, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3870-5167",
+        "authenticated-orcid": false,
+        "given": "Thorsten",
+        "family": "Berger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum and Chalmers | University of Gothenburg, Bochum, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0283-248X",
+        "authenticated-orcid": false,
+        "given": "Jacob",
+        "family": "Krueger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Eindhoven University of Technology, Eindhoven, Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2672-9230",
+        "authenticated-orcid": false,
+        "given": "Michael",
+        "family": "Vierhauser",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ruhr University Bochum, Bochum, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          21
+        ]
+      ]
+    },
+    "event": {
+      "name": "SAC '24: 39th ACM/SIGAPP Symposium on Applied Computing",
+      "location": "Avila Spain",
+      "acronym": "SAC '24",
+      "sponsor": [
+        "SIGAPP ACM Special Interest Group on Applied Computing"
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 39th ACM/SIGAPP Symposium on Applied Computing"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3605098.3636056",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "10.1109/icse-seip52600.2021.00033": {
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          5
+        ]
+      ]
+    },
+    "DOI": "10.1109/icse-seip52600.2021.00033",
+    "page": "238-247",
+    "title": [
+      "Unveiling the Mystery of API Evolution in Deep Learning Frameworks: A Case Study of Tensorflow 2"
+    ],
+    "author": [
+      {
+        "given": "Zejun",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Zhejiang University, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yanming",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Monash University, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xin",
+        "family": "Xia",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Monash University, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Lo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University, Singapore"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiaoxue",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Zhejiang University, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "John",
+        "family": "Grundy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Monash University, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "event": {
+      "name": "2021 IEEE/ACM 43rd International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+      "location": "Madrid, ES",
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            5,
+            25
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2021,
+            5,
+            28
+          ]
+        ]
+      }
+    },
+    "container-title": [
+      "2021 IEEE/ACM 43rd International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/icse-seip52600.2021.00033",
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          5
+        ]
+      ]
+    }
+  },
+  "10.1145/3643916.3644412": {
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "DOI": "10.1145/3643916.3644412",
+    "page": "370-381",
+    "title": [
+      "How do Hugging Face Models Document Datasets, Bias, and Licenses? An Empirical Study"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0008-3038-3977",
+        "authenticated-orcid": false,
+        "given": "Federica",
+        "family": "Pepe",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Sannio, Benevento, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7888-6620",
+        "authenticated-orcid": false,
+        "given": "Vittoria",
+        "family": "Nardone",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Molise, Campobasso, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7965-7712",
+        "authenticated-orcid": false,
+        "given": "Antonio",
+        "family": "Mastropaolo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Software Institute, Universita della Svizzera italiana (USI), Lugano, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2216-3148",
+        "authenticated-orcid": false,
+        "given": "Gabriele",
+        "family": "Bavota",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Software Institute, Universita della Svizzera italiana (USI), Lugano, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0049-1279",
+        "authenticated-orcid": false,
+        "given": "Gerardo",
+        "family": "Canfora",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Sannio, Benevento, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0340-9747",
+        "authenticated-orcid": false,
+        "given": "Massimiliano",
+        "family": "Di Penta",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Sannio, Benevento, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          13
+        ]
+      ]
+    },
+    "event": {
+      "name": "ICPC '24: 32nd IEEE/ACM International Conference on Program Comprehension",
+      "location": "Lisbon Portugal",
+      "acronym": "ICPC '24",
+      "sponsor": [
+        "SIGSOFT ACM Special Interest Group on Software Engineering",
+        "IEEE CS"
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 32nd IEEE/ACM International Conference on Program Comprehension"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3643916.3644412",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          15
+        ]
+      ]
+    }
+  },
+  "10.1007/s10664-017-9589-y": {
+    "issue": "1",
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          2
+        ]
+      ]
+    },
+    "DOI": "10.1007/s10664-017-9589-y",
+    "page": "381-416",
+    "title": [
+      "An empirical comparison of dependency network evolution in seven software packaging ecosystems"
+    ],
+    "volume": "24",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5824-5823",
+        "authenticated-orcid": false,
+        "given": "Alexandre",
+        "family": "Decan",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tom",
+        "family": "Mens",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Philippe",
+        "family": "Grosjean",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Empirical Software Engineering"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s10664-017-9589-y",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          10
+        ]
+      ]
+    }
+  },
+  "10.1145/2597073.2597074": {
+    "published-print": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          31
+        ]
+      ]
+    },
+    "DOI": "10.1145/2597073.2597074",
+    "page": "92-101",
+    "title": [
+      "The promises and perils of mining GitHub"
+    ],
+    "author": [
+      {
+        "given": "Eirini",
+        "family": "Kalliamvakou",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Georgios",
+        "family": "Gousios",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Delft University of Technology, Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kelly",
+        "family": "Blincoe",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leif",
+        "family": "Singer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel M.",
+        "family": "German",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniela",
+        "family": "Damian",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Victoria, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published-online": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          31
+        ]
+      ]
+    },
+    "event": {
+      "name": "ICSE '14: 36th International Conference on Software Engineering",
+      "location": "Hyderabad India",
+      "acronym": "ICSE '14",
+      "sponsor": [
+        "SIGSOFT ACM Special Interest Group on Software Engineering",
+        "TCSE IEEE Computer Society's Tech. Council on Software Engin."
+      ]
+    },
+    "container-title": [
+      "Proceedings of the 11th Working Conference on Mining Software Repositories"
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          31
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/2597073.2597074",
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          31
+        ]
+      ]
+    }
+  },
+  "10.1109/ICSA-C65153.2025.00006": {
+    "DOI": "10.1109/icsa-c65153.2025.00006",
+    "URL": "https://doi.org/10.1109/icsa-c65153.2025.00006",
+    "title": [
+      "A Functional Software Reference Architecture for LLM-Integrated Systems"
+    ],
+    "author": [
+      {
+        "given": "Alessio",
+        "family": "Bucaioni",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "M&#x00E4;lardalen University (Sweden)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Martin",
+        "family": "Weyssow",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Junda",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yunbo",
+        "family": "Lyu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Lo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Singapore Management University (Singapore)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "2025 IEEE 22nd International Conference on Software Architecture Companion (ICSA-C)"
+    ],
+    "page": "1-5",
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          31
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+﻿metric,label,count
+consistency,same(with missing),244
+consistency,partial,546
+consistency,diff,184
+direction_base,cloud_api,427
+direction_miss,cloud_api,110
+cloud_api→*,none,56
+cloud_api→*,local_runtime,53
+cloud_api→*,user_configurable,24
+cloud_api→*,bundled,11
+direction_base,local_runtime,974
+direction_miss,local_runtime,566
+local_runtime→*,none,227
+local_runtime→*,user_configurable,309
+local_runtime→*,cloud_api,336
+local_runtime→*,bundled,2

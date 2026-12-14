@@ -1,0 +1,524 @@
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C",
+	LC_NUMERIC = "C",
+	LC_COLLATE = "C",
+	LC_TIME = (unset),
+	LC_MONETARY = (unset),
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the system default locale ("Chinese (Simplified)_China.936").
+Initial Win CP for (console input, console output, system): (CP936, CP65001, CP936)
+I changed them all to CP936
+Rc files read (in order):
+  NONE
+Latexmk: This is Latexmk, John Collins, 9 March 2026. Version 4.88.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  Tex/methodology_new.tex
+Category 'changed_user':
+  Tex/methodology_new.tex
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder -output-directory="D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build"  "main.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-03-20>
+(./Tex/head.tex (./lipics-v2021.cls
+Document Class: lipics-v2021 2023/05/12 v3.1.3 LIPIcs articles
+(d:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(d:/texlive/2026/texmf-dist/tex/latex/base/fleqn.clo)
+(d:/texlive/2026/texmf-dist/tex/latex/base/size10.clo))
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg))
+(d:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/lmodern.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/fontawesome5/fontawesome5.sty
+(d:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(d:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(d:/texlive/2026/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/fontawesome5/fontawesome5-generic-helper.
+sty (d:/texlive/2026/texmf-dist/tex/latex/fontawesome5/fontawesome5-mapping.def
+))) (d:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+(d:/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd))
+(d:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/eucal.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(d:/texlive/2026/texmf-dist/tex/generic/soul/soul.sty
+(d:/texlive/2026/texmf-dist/tex/generic/soul/soul-ori.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+(d:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/color.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(d:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+(d:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def)
+(d:/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-usenglish.tex)
+(d:/texlive/2026/texmf-dist/tex/generic/babel-english/USenglish.ldf
+(d:/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf)))
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(d:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/multirow/multirow.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/threeparttable/threeparttable.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
+(d:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg))
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(d:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty
+(d:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(d:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(d:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(d:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(d:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(d:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(d:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(d:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(d:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(d:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(d:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/totpages/totpages.sty
+(d:/texlive/2026/texmf-dist/tex/latex/everyshi/everyshi.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+(d:/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/rotating.sty
+(d:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/caption/subcaption.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/xstring/xstring.sty
+(d:/texlive/2026/texmf-dist/tex/generic/xstring/xstring.tex))
+(d:/texlive/2026/texmf-dist/tex/latex/comment/comment.sty
+Excluding comment 'comment') Excluding comment 'CCSXML'
+(d:/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-restate.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thmtools.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-patch.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/parseargs.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-kv.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-autoref.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/aliasctr.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-listof.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-amsthm.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty)
+==> First Aid for cleveref.sty applied!
+(d:/texlive/2026/texmf-dist/tex/latex/aliascnt/aliascnt.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/tools/xspace.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/svg/svg.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrbase.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(d:/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/tools/shellesc.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(d:/texlive/2026/texmf-dist/tex/latex/transparent/transparent.sty
+(d:/texlive/2026/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(d:/texlive/2026/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(d:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.co
+de.tex)) (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def))
+)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+))) (./Tex/screening_numbers.tex) (./Tex/mode_pair_numbers.tex)
+(./Tex/implementation_numbers.tex) (./Tex/runtime.tex)
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.aux)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(d:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (d:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(d:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.out)
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.out)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/t1lmss.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg) (./Tex/abstract.tex
+) (./Tex/introduction.tex) [1.1{d:/texlive/2026/texmf-var/fonts/map/pdftex/updm
+ap/pdftex.map}{d:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{d:/texl
+ive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}] (./Tex/background.tex)
+(./Tex/methodology_new.tex (./Tables/AI_KEYWORDS_TABLE.tex)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd)
+(./Tables/december_screening.tex) [2.2 <./Figures/overview.pdf>]
+(./Tables/december_implementation.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active
+Underfull \vbox (badness 10000) has occurred while \output is active [3.3]
+(./Tables/representative_inf_signal.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--6
+[]|\T1/lmr/m/n/9 (+20) Separate run-
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--7
+[]|\T1/lmr/m/n/9 (+20) Bundled run-
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--9
+[]|\T1/lmr/m/n/9 (+20) Dependency
+)) [4.4{d:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{d:/texlive/202
+6/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc} <./Figures/composition_round2.pd
+f>] (./Tex/empirical.tex (./Tables/rq1_current.tex) [5.5]
+(./Tables/rq1_archived.tex) (./Tables/role_mode_joint.tex) [6.6] [7.7 <./Figure
+s/roles_round2.pdf>] (./Tables/strategy_modes.tex) [8.8 <./Figures/suppliers_ro
+und2.pdf>] (./Tables/rq4_history.tex) [9.9]) [10.10{d:/texlive/2026/texmf-dist/
+fonts/enc/dvips/lm/lm-mathex.enc} <./Figures/RQ4_loadmode_cumulative_repositori
+es.pdf> <./Figures/RQ4_loadmode_quarterly_repository_additions.pdf>]
+(./Tex/discussion.tex) (./Tex/relatedworks.tex [11.11 <./Figures/hhi_round2.pdf
+>]) (./Tex/conclusion.tex) (./Tex/dataavailability.tex)
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl [12.12])
+[13.13] (./Tex/appendix.tex (./Tables/rq2_languages.tex)
+(./Tables/rq5_governance.tex)) [14.14]
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
+(see the transcript file for additional information)<d:/texlive/2026/texmf-dist
+/fonts/type1/public/lm/lmbx10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/publi
+c/lm/lmbx12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx9.pfb><d:
+/texlive/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb><d:/texlive/2026/tex
+mf-dist/fonts/type1/public/lm/lmex10.pfb><d:/texlive/2026/texmf-dist/fonts/type
+1/public/lm/lmmi10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi7.
+pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi9.pfb><d:/texlive/202
+6/texmf-dist/fonts/type1/public/lm/lmr10.pfb><d:/texlive/2026/texmf-dist/fonts/
+type1/public/lm/lmr7.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr9
+.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri9.pfb><d:/texlive/20
+26/texmf-dist/fonts/type1/public/lm/lmss8.pfb><d:/texlive/2026/texmf-dist/fonts
+/type1/public/lm/lmssbx10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm
+/lmsy10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy9.pfb><d:/tex
+live/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb><d:/texlive/2026/texmf-di
+st/fonts/type1/public/lm/lmtt9.pfb>
+Output written on D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/
+main.pdf (14 pages, 2406468 bytes).
+Transcript written on D:/PyCharmPojects/atlas/round2_2026-12-02/verification/bu
+ild/main.log.
+Latexmk: Getting log file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.log'
+Latexmk: Examining 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.fls'
+Latexmk: Examining 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.log'
+Latexmk: Found input bbl file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl'
+Latexmk: Found input bbl file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl'
+Latexmk: References changed.
+Latexmk: Log file says output to 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./reference.bib
+Latexmk: applying rule 'bibtex D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main'...
+Rule 'bibtex D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main':  Reasons for rerun
+Changed files or newly in use/created:
+  D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.aux
+
+------------
+Run number 1 of rule 'bibtex D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main'
+------------
+Latexmk: Change directory to 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/'.
+To assist finding of files in document directory, I set
+  BIBINPUTS='D:/PyCharmPojects/atlas/round2_2026-12-02/full_update/source;D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build;'
+  BSTINPUTS='D:/PyCharmPojects/atlas/round2_2026-12-02/full_update/source;'.
+------------
+Running 'bibtex  "main.aux"'
+------------
+This is BibTeX, Version 0.99e (TeX Live 2026)
+The top-level auxiliary file: main.aux
+The style file: plainurl.bst
+Database file #1: reference.bib
+Latexmk: Change directory back to 'D:/PyCharmPojects/atlas/round2_2026-12-02/full_update/source'
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.aux
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder -output-directory="D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build"  "main.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-03-20>
+(./Tex/head.tex (./lipics-v2021.cls
+Document Class: lipics-v2021 2023/05/12 v3.1.3 LIPIcs articles
+(d:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(d:/texlive/2026/texmf-dist/tex/latex/base/fleqn.clo)
+(d:/texlive/2026/texmf-dist/tex/latex/base/size10.clo))
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg))
+(d:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/lmodern.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/fontawesome5/fontawesome5.sty
+(d:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(d:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def))
+(d:/texlive/2026/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/fontawesome5/fontawesome5-generic-helper.
+sty (d:/texlive/2026/texmf-dist/tex/latex/fontawesome5/fontawesome5-mapping.def
+))) (d:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+(d:/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd))
+(d:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/eucal.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(d:/texlive/2026/texmf-dist/tex/generic/soul/soul.sty
+(d:/texlive/2026/texmf-dist/tex/generic/soul/soul-ori.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+(d:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/color.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(d:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+(d:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def)
+(d:/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-usenglish.tex)
+(d:/texlive/2026/texmf-dist/tex/generic/babel-english/USenglish.ldf
+(d:/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf)))
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(d:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/multirow/multirow.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/threeparttable/threeparttable.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
+(d:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg))
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(d:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty
+(d:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+(d:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(d:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(d:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(d:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty))
+(d:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(d:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(d:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(d:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(d:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(d:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/totpages/totpages.sty
+(d:/texlive/2026/texmf-dist/tex/latex/everyshi/everyshi.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+(d:/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/rotating.sty
+(d:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/caption/subcaption.sty)
+(d:/texlive/2026/texmf-dist/tex/generic/xstring/xstring.sty
+(d:/texlive/2026/texmf-dist/tex/generic/xstring/xstring.tex))
+(d:/texlive/2026/texmf-dist/tex/latex/comment/comment.sty
+Excluding comment 'comment') Excluding comment 'CCSXML'
+(d:/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-restate.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thmtools.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-patch.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/parseargs.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-kv.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-autoref.sty
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/aliasctr.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-listof.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/thmtools/thm-amsthm.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/cleveref/cleveref.sty)
+==> First Aid for cleveref.sty applied!
+(d:/texlive/2026/texmf-dist/tex/latex/aliascnt/aliascnt.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/tools/xspace.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/svg/svg.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrbase.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(d:/texlive/2026/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(d:/texlive/2026/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(d:/texlive/2026/texmf-dist/tex/latex/tools/shellesc.sty))
+(d:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(d:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(d:/texlive/2026/texmf-dist/tex/latex/transparent/transparent.sty
+(d:/texlive/2026/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(d:/texlive/2026/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(d:/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(d:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.co
+de.tex)) (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def))
+)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+)
+(d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+))) (./Tex/screening_numbers.tex) (./Tex/mode_pair_numbers.tex)
+(./Tex/implementation_numbers.tex) (./Tex/runtime.tex)
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.aux)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(d:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (d:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(d:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.out)
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.out)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/t1lmss.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(d:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg) (./Tex/abstract.tex
+) (./Tex/introduction.tex) [1.1{d:/texlive/2026/texmf-var/fonts/map/pdftex/updm
+ap/pdftex.map}{d:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{d:/texl
+ive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}] (./Tex/background.tex)
+(./Tex/methodology_new.tex (./Tables/AI_KEYWORDS_TABLE.tex)
+(d:/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd)
+(./Tables/december_screening.tex) [2.2 <./Figures/overview.pdf>]
+(./Tables/december_implementation.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active
+Underfull \vbox (badness 10000) has occurred while \output is active [3.3]
+(./Tables/representative_inf_signal.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--6
+[]|\T1/lmr/m/n/9 (+20) Separate run-
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--7
+[]|\T1/lmr/m/n/9 (+20) Bundled run-
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--9
+[]|\T1/lmr/m/n/9 (+20) Dependency
+)) [4.4{d:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{d:/texlive/202
+6/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc} <./Figures/composition_round2.pd
+f>] (./Tex/empirical.tex (./Tables/rq1_current.tex) [5.5]
+(./Tables/rq1_archived.tex) (./Tables/role_mode_joint.tex) [6.6] [7.7 <./Figure
+s/roles_round2.pdf>] (./Tables/strategy_modes.tex) [8.8 <./Figures/suppliers_ro
+und2.pdf>] (./Tables/rq4_history.tex) [9.9]) [10.10{d:/texlive/2026/texmf-dist/
+fonts/enc/dvips/lm/lm-mathex.enc} <./Figures/RQ4_loadmode_cumulative_repositori
+es.pdf> <./Figures/RQ4_loadmode_quarterly_repository_additions.pdf>]
+(./Tex/discussion.tex) (./Tex/relatedworks.tex [11.11 <./Figures/hhi_round2.pdf
+>]) (./Tex/conclusion.tex) (./Tex/dataavailability.tex)
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl [12.12])
+[13.13] (./Tex/appendix.tex (./Tables/rq2_languages.tex)
+(./Tables/rq5_governance.tex)) [14.14]
+(D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.aux) )
+(see the transcript file for additional information)<d:/texlive/2026/texmf-dist
+/fonts/type1/public/lm/lmbx10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/publi
+c/lm/lmbx12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx9.pfb><d:
+/texlive/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb><d:/texlive/2026/tex
+mf-dist/fonts/type1/public/lm/lmex10.pfb><d:/texlive/2026/texmf-dist/fonts/type
+1/public/lm/lmmi10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi7.
+pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi9.pfb><d:/texlive/202
+6/texmf-dist/fonts/type1/public/lm/lmr10.pfb><d:/texlive/2026/texmf-dist/fonts/
+type1/public/lm/lmr7.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr9
+.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri9.pfb><d:/texlive/20
+26/texmf-dist/fonts/type1/public/lm/lmss8.pfb><d:/texlive/2026/texmf-dist/fonts
+/type1/public/lm/lmssbx10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm
+/lmsy10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy9.pfb><d:/tex
+live/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb><d:/texlive/2026/texmf-di
+st/fonts/type1/public/lm/lmtt9.pfb>
+Output written on D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/
+main.pdf (14 pages, 2406468 bytes).
+Transcript written on D:/PyCharmPojects/atlas/round2_2026-12-02/verification/bu
+ild/main.log.
+Latexmk: Getting log file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.log'
+Latexmk: Examining 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.fls'
+Latexmk: Examining 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.log'
+Latexmk: Found input bbl file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl'
+Latexmk: Found input bbl file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl'
+Latexmk: Log file says output to 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file 'D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./reference.bib
+Latexmk: All targets (D:/PyCharmPojects/atlas/round2_2026-12-02/verification/build/main.pdf) are up-to-date
+
+Reverting Windows console CPs to (in,out) = (936,65001)

@@ -1,0 +1,52 @@
+﻿language,function,repositories,language_repository_denominator,share
+C++,"Agent, Automation & Tool Use",13,37,0.35135135135135137
+C++,Document Parsing / OCR / Table Extraction,0,37,0.0
+C++,Image Generation / Editing,5,37,0.13513513513513514
+C++,Image Recognition / Detection,18,37,0.4864864864864865
+C++,Inference Service & Acceleration,25,37,0.6756756756756757
+C++,Network Traffic Analysis / Logs,11,37,0.2972972972972973
+C++,Recommendation / Search / Ranking,5,37,0.13513513513513514
+C++,Retrieval & Vector Embedding,19,37,0.5135135135135135
+C++,Speech Recognition (ASR) & Speaker,3,37,0.08108108108108109
+C++,Speech Synthesis / Generation (TTS),1,37,0.02702702702702703
+C++,Text Generation,32,37,0.8648648648648649
+C++,"Training, Fine-tuning & Distillation",30,37,0.8108108108108109
+C++,"Translation, Summarization & Information Extraction",25,37,0.6756756756756757
+C++,Web Crawling / Cleaning,0,37,0.0
+C++,安全/审核/过滤,0,37,0.0
+C++,视频分析/增强,0,37,0.0
+C++,语音降噪/音频处理,0,37,0.0
+Java,"Agent, Automation & Tool Use",24,41,0.5853658536585366
+Java,Document Parsing / OCR / Table Extraction,2,41,0.04878048780487805
+Java,Image Generation / Editing,3,41,0.07317073170731707
+Java,Image Recognition / Detection,15,41,0.36585365853658536
+Java,Inference Service & Acceleration,23,41,0.5609756097560976
+Java,Network Traffic Analysis / Logs,8,41,0.1951219512195122
+Java,Recommendation / Search / Ranking,10,41,0.24390243902439024
+Java,Retrieval & Vector Embedding,23,41,0.5609756097560976
+Java,Speech Recognition (ASR) & Speaker,5,41,0.12195121951219512
+Java,Speech Synthesis / Generation (TTS),2,41,0.04878048780487805
+Java,Text Generation,38,41,0.926829268292683
+Java,"Training, Fine-tuning & Distillation",29,41,0.7073170731707317
+Java,"Translation, Summarization & Information Extraction",26,41,0.6341463414634146
+Java,Web Crawling / Cleaning,1,41,0.024390243902439025
+Java,安全/审核/过滤,0,41,0.0
+Java,视频分析/增强,0,41,0.0
+Java,语音降噪/音频处理,0,41,0.0
+Python,"Agent, Automation & Tool Use",517,896,0.5770089285714286
+Python,Document Parsing / OCR / Table Extraction,116,896,0.12946428571428573
+Python,Image Generation / Editing,186,896,0.20758928571428573
+Python,Image Recognition / Detection,301,896,0.3359375
+Python,Inference Service & Acceleration,510,896,0.5691964285714286
+Python,Network Traffic Analysis / Logs,167,896,0.18638392857142858
+Python,Recommendation / Search / Ranking,144,896,0.16071428571428573
+Python,Retrieval & Vector Embedding,463,896,0.5167410714285714
+Python,Speech Recognition (ASR) & Speaker,77,896,0.0859375
+Python,Speech Synthesis / Generation (TTS),73,896,0.08147321428571429
+Python,Text Generation,845,896,0.9430803571428571
+Python,"Training, Fine-tuning & Distillation",714,896,0.796875
+Python,"Translation, Summarization & Information Extraction",726,896,0.8102678571428571
+Python,Web Crawling / Cleaning,60,896,0.06696428571428571
+Python,安全/审核/过滤,15,896,0.016741071428571428
+Python,视频分析/增强,11,896,0.012276785714285714
+Python,语音降噪/音频处理,4,896,0.004464285714285714

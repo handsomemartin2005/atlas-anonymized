@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Results of LLM-enabled repository identification on the benchmark dataset.}
+\label{tab:rq1_repo_binary}
+\begin{tabular}{l c c c c c}
+\toprule[1.5pt]
+Method & \#Detected & \#Confirmed & Precision & Recall & F1 Score \\
+\midrule[1.5pt]
+\tool{RuleRegEx} & 59 & 46 & 77.97\% & 92.00\% & 84.40\%\\
+\tool{VanillaLLM} & 71 & 44 & 61.97\% & 88.00\% & 72.73\%\\
+\sysname & 51 & 45 & 88.24\% & 90.00\% & 89.11\%\\
+\bottomrule[1.5pt]
+\end{tabular}
+\end{table}

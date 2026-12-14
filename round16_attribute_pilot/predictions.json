@@ -1,0 +1,1118 @@
+[
+  {
+    "key": "cvs-health/uqlm",
+    "task": "attributes",
+    "sha": "f54f0c26fd6f5ec88039670c28e4692bae0b8c1d",
+    "ref": {
+      "function": [
+        "11"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1"
+      ],
+      "load": [],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "11"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "3"
+      ]
+    },
+    "input_hash": "c4a48bb963a56f88bd203910375b92f490314eb8349d092e3ba91d2fdfe34cde",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 19780,
+      "completion_tokens": 324,
+      "total_tokens": 20104,
+      "completion_tokens_details": {
+        "reasoning_tokens": 297
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "landing-ai/vision-agent",
+    "task": "attributes",
+    "sha": "545651c8899a81f49fbfa2fac797111e5f0a6be3",
+    "ref": {
+      "function": [
+        "1",
+        "4",
+        "12"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "2",
+        "12"
+      ],
+      "load": [],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "12"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "2",
+        "3"
+      ]
+    },
+    "input_hash": "4355a4107f38ab17d10f412e5d1eaba5845a18772e174e735e1f3d93bc4cf63b",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 5668,
+      "completion_tokens": 260,
+      "total_tokens": 5928,
+      "completion_tokens_details": {
+        "reasoning_tokens": 235
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "openbmb/agentcpm-gui",
+    "task": "attributes",
+    "sha": "2168ae21b1bed1cdb88736d422934825795a9fd7",
+    "ref": {
+      "function": [
+        "1",
+        "2",
+        "12",
+        "13",
+        "14"
+      ],
+      "load": [
+        "2",
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "4",
+        "12",
+        "13",
+        "14"
+      ],
+      "load": [
+        "2"
+      ],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "4",
+        "12",
+        "13",
+        "14"
+      ],
+      "load": [
+        "2"
+      ],
+      "supplier": []
+    },
+    "input_hash": "c2e9f25b070647ba9cf19ad12eeff9d40336f4623b30bd6316c1e82d6f56f9c5",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 5720,
+      "completion_tokens": 157,
+      "total_tokens": 5877,
+      "completion_tokens_details": {
+        "reasoning_tokens": 131
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "dmayboroda/minima",
+    "task": "attributes",
+    "sha": "e6cc03f38be4c1019987aeb9ef8b6cf3ab5634a5",
+    "ref": {
+      "function": [
+        "1",
+        "2",
+        "3",
+        "12",
+        "17"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "2",
+        "14",
+        "17"
+      ],
+      "load": [
+        "2",
+        "4"
+      ],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "2",
+        "14",
+        "17"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "input_hash": "bb74788e9070a181adc8d74d9bdff3bc1d20d9ff0bff6f08f01c6ae4f3553cdd",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 19472,
+      "completion_tokens": 139,
+      "total_tokens": 19611,
+      "completion_tokens_details": {
+        "reasoning_tokens": 110
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "deepsense-ai/ragbits",
+    "task": "attributes",
+    "sha": "32074a71324239ba677234a67737ed65fb678eeb",
+    "ref": {
+      "function": [
+        "2",
+        "3",
+        "4"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "3",
+        "6"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "2",
+        "3",
+        "12"
+      ],
+      "load": [],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "2",
+        "3",
+        "12"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "input_hash": "41c2ee1875183cf300cb63425a35da43278e949c77d30f9acf1d2cd793c6c247",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 6056,
+      "completion_tokens": 177,
+      "total_tokens": 6233,
+      "prompt_tokens_details": {
+        "cached_tokens": 4608
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 148
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "binary-husky/gpt_academic",
+    "task": "attributes",
+    "sha": "d6bde0fa54373309bd05823a49bda8da019d2c77",
+    "ref": {
+      "function": [
+        "1",
+        "10",
+        "12"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "7"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "2",
+        "8",
+        "12"
+      ],
+      "load": [
+        "3"
+      ],
+      "supplier": [
+        "7"
+      ]
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "2",
+        "8",
+        "10",
+        "12"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "7"
+      ]
+    },
+    "input_hash": "1eb26229874ea824580b48592a366077fb82a6dfc7d12311b7b8585fa14ecd9f",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 6567,
+      "completion_tokens": 249,
+      "total_tokens": 6816,
+      "completion_tokens_details": {
+        "reasoning_tokens": 216
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "opendcai/dataflow",
+    "task": "attributes",
+    "sha": "bd91976d78dd088c27efa1cc9ceab0674e7bf13f",
+    "ref": {
+      "function": [
+        "1",
+        "3",
+        "10",
+        "12",
+        "13"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "2",
+        "10",
+        "13",
+        "14"
+      ],
+      "load": [
+        "2",
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "2",
+        "3",
+        "10",
+        "13",
+        "14"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "input_hash": "7960d6575f268456cbf6b1ecfb44b5d00902529ea667c6360215dc679b881e59",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 20237,
+      "completion_tokens": 403,
+      "total_tokens": 20640,
+      "completion_tokens_details": {
+        "reasoning_tokens": 370
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "andrewyng/translation-agent",
+    "task": "attributes",
+    "sha": "e0fc605acbb5d78cb7a58a98bc8bd8f0056df49c",
+    "ref": {
+      "function": [
+        "10",
+        "12"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "10",
+        "12"
+      ],
+      "load": [],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "10",
+        "12"
+      ],
+      "load": [
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "input_hash": "950d5515c9b59916d38bdd8abeb2497ccc3ebe8704cfa4f3c28d367ce7035754",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 19658,
+      "completion_tokens": 240,
+      "total_tokens": 19898,
+      "completion_tokens_details": {
+        "reasoning_tokens": 219
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "deepseek-ai/deepseek-v3",
+    "task": "attributes",
+    "sha": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
+    "ref": {
+      "function": [
+        "1",
+        "10",
+        "13",
+        "14"
+      ],
+      "load": [
+        "2",
+        "3"
+      ],
+      "supplier": [
+        "7"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "14"
+      ],
+      "load": [
+        "2"
+      ],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "14"
+      ],
+      "load": [
+        "2"
+      ],
+      "supplier": []
+    },
+    "input_hash": "02a4a1f9984043ef345e2efa53e8acfafbc73f911ffc19209925ba6708fbe7a3",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 19525,
+      "completion_tokens": 134,
+      "total_tokens": 19659,
+      "completion_tokens_details": {
+        "reasoning_tokens": 114
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "getzep/graphiti",
+    "task": "attributes",
+    "sha": "700953e0850d582763017d51e2ed674ff10fbc8a",
+    "ref": {
+      "function": [
+        "2",
+        "12"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "2",
+        "14",
+        "17"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "2",
+        "10",
+        "17"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "input_hash": "2c44ae0b031f199f99335274056f97d859d7c26ad40d9f7d883ce85da95b24d2",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 20211,
+      "completion_tokens": 264,
+      "total_tokens": 20475,
+      "completion_tokens_details": {
+        "reasoning_tokens": 231
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "qhjqhj00/memorag",
+    "task": "attributes",
+    "sha": "7c23dfa855289a2a99fe72c98e024105196ce01e",
+    "ref": {
+      "function": [
+        "1",
+        "2",
+        "12"
+      ],
+      "load": [
+        "2",
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "rules": {
+      "function": [
+        "2",
+        "12"
+      ],
+      "load": [],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "2",
+        "14"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "7"
+      ]
+    },
+    "input_hash": "395f175ae37f442de2ae06165c58387fd11ccffd867a429def9ef7442303f0ce",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 5670,
+      "completion_tokens": 188,
+      "total_tokens": 5858,
+      "completion_tokens_details": {
+        "reasoning_tokens": 159
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "plasma-umass/chatdbg",
+    "task": "attributes",
+    "sha": "8ca3cd61c000548596095c721faed8269c93cc39",
+    "ref": {
+      "function": [
+        "1",
+        "12",
+        "14"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1"
+      ],
+      "load": [
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "12"
+      ],
+      "load": [
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "input_hash": "b5e5599a630e7ccf03223e3be46aee28812e4a9693ac83102c80ffbb5c7aa837",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 20136,
+      "completion_tokens": 103,
+      "total_tokens": 20239,
+      "completion_tokens_details": {
+        "reasoning_tokens": 82
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "hitsz-tmg/filmagent",
+    "task": "attributes",
+    "sha": "16c1ce0b553e30eff90ff1274e8a8a63c1d548a3",
+    "ref": {
+      "function": [
+        "1",
+        "5",
+        "8",
+        "12"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "7"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1"
+      ],
+      "load": [
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "5"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "3",
+        "7"
+      ]
+    },
+    "input_hash": "d4e0a7877eb7a48878368a798a8c2230c0555f8fa5f4193f5b932fd5eb18446d",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 19589,
+      "completion_tokens": 184,
+      "total_tokens": 19773,
+      "completion_tokens_details": {
+        "reasoning_tokens": 157
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "significant-gravitas/autogpt",
+    "task": "attributes",
+    "sha": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
+    "ref": {
+      "function": [
+        "1",
+        "2",
+        "12"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "rules": {
+      "function": [],
+      "load": [],
+      "supplier": []
+    },
+    "prediction": {
+      "function": [
+        "12"
+      ],
+      "load": [],
+      "supplier": []
+    },
+    "input_hash": "c2f37beb14234a6acedb5c0c979ac0986411d8048e045d965e0ea89b6ece2dd5",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 19535,
+      "completion_tokens": 126,
+      "total_tokens": 19661,
+      "completion_tokens_details": {
+        "reasoning_tokens": 109
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "doriandarko/make-it-heavy",
+    "task": "attributes",
+    "sha": "d293cce8b8546cc082fb94b21af5b7626521d810",
+    "ref": {
+      "function": [
+        "1",
+        "10",
+        "12",
+        "14"
+      ],
+      "load": [
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "12"
+      ],
+      "load": [
+        "3"
+      ],
+      "supplier": [
+        "1"
+      ]
+    },
+    "prediction": {
+      "function": [
+        "1",
+        "12"
+      ],
+      "load": [
+        "3"
+      ],
+      "supplier": []
+    },
+    "input_hash": "a027f0cad9337453b05e6e7cd349d106714dc5343bca9f275f4304773152af0c",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 19820,
+      "completion_tokens": 440,
+      "total_tokens": 20260,
+      "completion_tokens_details": {
+        "reasoning_tokens": 420
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "darrenburns/elia",
+    "task": "attributes",
+    "sha": "3236532d20370317819d7023b832e9064c0e6eb0",
+    "ref": {
+      "function": [
+        "1"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    "rules": {
+      "function": [
+        "1",
+        "14"
+      ],
+      "load": [
+        "2",
+        "3"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "prediction": {
+      "function": [
+        "1"
+      ],
+      "load": [
+        "2",
+        "3",
+        "4"
+      ],
+      "supplier": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "input_hash": "821576ebb10b0cc5fec103b7385ed31412230846f967d03cb15c83cf2c61e32b",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 5741,
+      "completion_tokens": 82,
+      "total_tokens": 5823,
+      "completion_tokens_details": {
+        "reasoning_tokens": 55
+      }
+    },
+    "blob": null
+  },
+  {
+    "key": "762416453:global_methods.py:68",
+    "task": "site",
+    "sha": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+    "ref": {
+      "interface": "Anthropic",
+      "method": "messages.create",
+      "base_url_form": "absent"
+    },
+    "rules": null,
+    "prediction": {
+      "interface": "Anthropic",
+      "method": "messages.create",
+      "base_url_form": "absent"
+    },
+    "input_hash": "0a382d4278fde20859bf4de009e075db7ccdbe0a6683272b1c18601c722b8ec0",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 4761,
+      "completion_tokens": 38,
+      "total_tokens": 4799,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14
+      }
+    },
+    "blob": "7ada78d1b8f542a63ee67453017973d5af29dea4"
+  },
+  {
+    "key": "689858385:function-calling.py:165",
+    "task": "site",
+    "sha": "ee9e0ad5b55142959e6fd78ccbb273b993a2ade0",
+    "ref": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "literal_loopback"
+    },
+    "rules": null,
+    "prediction": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "literal_loopback"
+    },
+    "input_hash": "21a9b09283a598c9858251a68b2902b4466ed62464bc89cd02d56872da424cb5",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 4710,
+      "completion_tokens": 47,
+      "total_tokens": 4757,
+      "completion_tokens_details": {
+        "reasoning_tokens": 19
+      }
+    },
+    "blob": "32ef3175255b8fb67ad72c55fda2e9ba52b63c6e"
+  },
+  {
+    "key": "1119542383:burned_subtitles.py:129",
+    "task": "site",
+    "sha": "28be61e92f478393bf387108ba88b9c491bb66f2",
+    "ref": {
+      "interface": "Gemini",
+      "method": "models.generate_content",
+      "base_url_form": "absent"
+    },
+    "rules": null,
+    "prediction": {
+      "interface": "Gemini",
+      "method": "models.generate_content",
+      "base_url_form": "absent"
+    },
+    "input_hash": "fb80ca4c752b60b395aa26ca8f4cfd5bad1dd4fa4e86d2cd43012c668e38b6a1",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 4740,
+      "completion_tokens": 41,
+      "total_tokens": 4781,
+      "prompt_tokens_details": {
+        "cached_tokens": 4352
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 16
+      }
+    },
+    "blob": "bb0e2c234efad61b8041ccf3b1a8e4b4d70eed05"
+  },
+  {
+    "key": "1183867489:generate_adversarial_buyers_qwen.py:88",
+    "task": "site",
+    "sha": "7d04a0eb231c2d9b30b674dba853fec286347a68",
+    "ref": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "literal_other"
+    },
+    "rules": null,
+    "prediction": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "literal_other"
+    },
+    "input_hash": "a9a64b7f9100922cc48e89aea43b5dc9c49bf1c75ed5f7ea76da2f8847c87472",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 4838,
+      "completion_tokens": 25,
+      "total_tokens": 4863,
+      "prompt_tokens_details": {
+        "cached_tokens": 4352
+      }
+    },
+    "blob": "f62b9ad1b25fce38799ed3e26b4cdd02725255fb"
+  },
+  {
+    "key": "1124491910:benchmark_tps.py:127",
+    "task": "site",
+    "sha": "00db3b477f33be1de91400483ae7d210c4d61868",
+    "ref": {
+      "interface": "vLLM",
+      "method": "generate",
+      "base_url_form": "absent"
+    },
+    "rules": null,
+    "prediction": {
+      "interface": "vLLM",
+      "method": "generate",
+      "base_url_form": "absent"
+    },
+    "input_hash": "ae1daa4bdee5f127168630d785dbf1a447b0875ecbe85e7cafd7b3581424203d",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 4791,
+      "completion_tokens": 36,
+      "total_tokens": 4827,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12
+      }
+    },
+    "blob": "ff7a606baf5fd8765b7c06e317df57ba85961de3"
+  },
+  {
+    "key": "1098369401:caveman_compress.py:164",
+    "task": "site",
+    "sha": "2a11efbf74863449e3392322ea0bf8d7ebe55357",
+    "ref": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "absent"
+    },
+    "rules": null,
+    "prediction": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "absent"
+    },
+    "input_hash": "1da0a3ab75a461d50262207912897d5b2c7893caac4ebf286564a3cd6ddd87f9",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 4824,
+      "completion_tokens": 74,
+      "total_tokens": 4898,
+      "completion_tokens_details": {
+        "reasoning_tokens": 47
+      }
+    },
+    "blob": "afb1f247a1c025cae838fce06e5bee677ff8d9a4"
+  },
+  {
+    "key": "724868655:querylocal.py:31",
+    "task": "site",
+    "sha": "2939bd32fa6b54a134d759176c66ad2036e034f8",
+    "ref": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "expression"
+    },
+    "rules": null,
+    "prediction": {
+      "interface": "OpenAI",
+      "method": "chat.completions.create",
+      "base_url_form": "expression"
+    },
+    "input_hash": "b44ed0dacb6fb2635ea5594128b590b14adfc5ba3180204b47bcfcf7c322ea08",
+    "model": "gpt-6-sol",
+    "usage": {
+      "prompt_tokens": 18754,
+      "completion_tokens": 50,
+      "total_tokens": 18804,
+      "completion_tokens_details": {
+        "reasoning_tokens": 24
+      }
+    },
+    "blob": "a4adc9cc50108dd7015c716248e12585686e53c3"
+  }
+]

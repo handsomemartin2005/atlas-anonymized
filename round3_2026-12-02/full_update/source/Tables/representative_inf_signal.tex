@@ -1,0 +1,10 @@
+\begin{table}[tb]\centering\small\caption{Evidence required for interpreting common integration signals. Deployment categories are multilabel.}\label{tab:constructs}
+\begin{tabular}{@{}p{.16\linewidth}p{.25\linewidth}p{.49\linewidth}@{}}\toprule
+Construct & Candidate signal & Interpretation and stronger evidence \\\midrule
+Function & Retrieval, agent, server & Vocabulary suggests a role. A feature-specific path to an operation establishes an implementation example.\\
+API access & Provider domain or named credential variable & An SDK call identifies an interface. Identifying hosted service support requires a traced hosted endpoint or provider-specific configuration.\\
+Runtime or loading & Runtime name, loading operation or CUDA & A runtime constructor and generation call establish a library-level invocation. A separate service requires evidence of process launch or an endpoint bound to that service.\\
+Bundling signal & Weight filename or suffix & Distribution requires a model artifact in a versioned package or release. A string mentioning the suffix yields a rule signal.\\
+Configuration signal & Multiple names, adapters & Separate install extras identify packaging choices. Configuration-driven dispatch to implementations establishes selectable behavior.\\
+Dependency purpose & Package or import & The manifest group or source path can identify development, test or example use. A bare requirement leaves purpose unresolved.\\\bottomrule
+\end{tabular}\end{table}

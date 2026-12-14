@@ -1,0 +1,34 @@
+\begin{table}[t]
+\centering
+\caption{Representative results of LLM-assisted review for low-hit function labels.}
+\label{tab:llm_review_full}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\textwidth}{p{0.17\textwidth} X p{0.08\textwidth} p{0.13\textwidth} p{0.16\textwidth} p{0.18\textwidth}}
+\toprule
+\textbf{Repository} & \textbf{LLM rationale (summary)} & \textbf{Support} & \textbf{Added} & \textbf{Removed} & \textbf{Low-hit checked} \\
+\midrule
+
+dottxt-ai/outlines & Structured LLM outputs; Transformers and literal typing; Pydantic-based structured generation; consistent with retrieval-augmented generation workflows. & FALSE & Retrieval/Vector Embedding & Agent/Automation/Tool Use; Image Recognition/Detection & Agent/Automation/Tool Use; Image Recognition/Detection \\
+
+mem0ai/mem0 & Defines memory layers using models such as gpt-4o-mini for assistants and agents. & FALSE & --- & Inference/Acceleration & Inference/Acceleration \\
+
+BerriAI/litellm & Supports completion, embedding, and image-generation APIs and is compatible with major LLM providers. & FALSE & Image Generation/Editing & Agent/Automation/Tool Use; Summarization/Extraction & Agent/Automation/Tool Use; Retrieval/Vector Embedding; Summarization/Extraction \\
+
+microsoft/Magma & Multimodal agent framework for UI navigation and robotics manipulation; learns from videos and exhibits strong visual reasoning. & FALSE & Image Recognition/Detection & --- & Video Analysis/Enhancement \\
+
+AI-Hypercomputer/maxtext & Supports pretraining, SFT, and GRPO; uses JAX/XLA for high-performance inference. & FALSE & --- & Image Generation/Editing; Image Recognition/Detection; Retrieval/Vector Embedding; Network Traffic/Logs; Summarization/Extraction & Image Generation/Editing; Image Recognition/Detection; Retrieval/Vector Embedding; Network Traffic/Logs; Summarization/Extraction \\
+
+hitsz-ids/airda & Multi-agent collaboration indicates agent behavior; uses stella-large-zh-v2 for embedding and generates SQL/Python code through dialogue. & TRUE & --- & --- & Agent/Automation/Tool Use; Dialog/Text Generation; Retrieval/Vector Embedding \\
+
+zhayujie/chatgpt-on-wechat & Supports OpenAI/Claude dialogue, Whisper/TTS for speech, Stable Diffusion for image generation, AgentMesh for multi-agent cooperation, and LinkAI for vector retrieval. & TRUE & --- & --- & Image Generation/Editing; Retrieval/Vector Embedding; Speech Synthesis; Speech Recognition \\
+
+MediaBrain-SJTU/MING & README describes medical QA and intelligent consultation; Qwen1.5 is fine-tuned and related materials describe medical agents. & TRUE & --- & --- & Agent/Automation/Tool Use; Dialog/Text Generation \\
+
+harry0703/AudioNotes & Uses FunASR for speech recognition, qwen2 for structured notes, and chainlit for interactive dialogue. & TRUE & --- & --- & Agent/Automation/Tool Use; Dialog/Text Generation; Speech Recognition \\
+
+wwbin2017/bailing & Uses DeepSeek for dialogue, FunASR for ASR, edge-tts for synthesis, and supports tool calling and agent capabilities. & TRUE & --- & --- & Agent/Automation/Tool Use \\
+
+\bottomrule
+\end{tabularx}
+\end{table}

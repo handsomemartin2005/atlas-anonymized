@@ -1,0 +1,32 @@
+% \begin{table}[h]
+% \centering
+% \caption{Performance comparison of different methods for function recognition on the benchmark dataset.}
+% \label{tab:rq1-function}
+% \resizebox{\linewidth}{!}{
+% \begin{tabular}{lcccc}
+% \toprule
+% \textbf{Method} & \textbf{Match} & \textbf{Micro-P} & \textbf{Micro-R} & \textbf{Micro-F1} \\
+% \midrule
+% M1 Regex          & 0.65 & 0.517 & \textbf{0.684} & 0.589 \\
+% M2 LLM-URL        & 0.53 & 0.780 & 0.484 & 0.615 \\
+% \textbf{M3 Atlas} & \textbf{0.69} & \textbf{0.843} & 0.639 & \textbf{0.704} \\
+% \bottomrule
+% \end{tabular}
+% }
+% \end{table}
+
+
+\begin{table}[t]
+\centering
+\caption{Role recognition results on the benchmark dataset.}
+\label{tab:rq1_role_binary}
+\begin{tabular}{l c c c c c}
+\toprule[1.5pt]
+Method & \#Detected & \#Confirmed & Precision & Recall & F1 Score \\
+\midrule[1.5pt]
+\tool{RuleRegEx} &  &  &  &  & \\
+\tool{VanillaLLM} &  &  &  &  & \\
+\sysname &  &  &  &  & \\
+\bottomrule[1.5pt]
+\end{tabular}
+\end{table}

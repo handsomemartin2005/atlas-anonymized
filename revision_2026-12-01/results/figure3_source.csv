@@ -1,0 +1,25 @@
+﻿language,role,figure_label,repositories,denominator
+Python,Text Generation,Text,845,896
+Python,"Translation, Summarization & Information Extraction",Trans.,726,896
+Python,"Training, Fine-tuning & Distillation",Train,714,896
+Python,Inference Service & Acceleration,Infer.,510,896
+Python,"Agent, Automation & Tool Use",Agent,517,896
+Python,Retrieval & Vector Embedding,Retr.,463,896
+Python,Image Recognition / Detection,ImgRec,301,896
+Python,Image Generation / Editing,ImgGen,186,896
+Java,Text Generation,Text,38,41
+Java,"Translation, Summarization & Information Extraction",Trans.,26,41
+Java,"Training, Fine-tuning & Distillation",Train,29,41
+Java,Inference Service & Acceleration,Infer.,23,41
+Java,"Agent, Automation & Tool Use",Agent,24,41
+Java,Retrieval & Vector Embedding,Retr.,23,41
+Java,Image Recognition / Detection,ImgRec,15,41
+Java,Image Generation / Editing,ImgGen,3,41
+C++,Text Generation,Text,32,37
+C++,"Translation, Summarization & Information Extraction",Trans.,25,37
+C++,"Training, Fine-tuning & Distillation",Train,30,37
+C++,Inference Service & Acceleration,Infer.,25,37
+C++,"Agent, Automation & Tool Use",Agent,13,37
+C++,Retrieval & Vector Embedding,Retr.,19,37
+C++,Image Recognition / Detection,ImgRec,18,37
+C++,Image Generation / Editing,ImgGen,5,37

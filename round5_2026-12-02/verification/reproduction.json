@@ -1,0 +1,20 @@
+{
+  "archive": "ATLAS_Round5_replication.zip",
+  "command": "python reproduce.py",
+  "environment": {
+    "python": "3.11.9",
+    "system": "Windows",
+    "matplotlib": "3.10.9",
+    "numpy": "2.4.4",
+    "latex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)"
+  },
+  "exit_code": 0,
+  "all_pages_pixel_equal": true,
+  "pages": 15,
+  "tables": 12,
+  "figures": 6,
+  "references": 11,
+  "compared_files": 92,
+  "protected_files": 53,
+  "pdf_sha256": "ffe6d97eae14467aa45507407ace37443c4f4861d4105082a217d29172f26a64"
+}

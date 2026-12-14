@@ -1,0 +1,4 @@
+task,supported_labels,macro_f1
+function,15,0.47821839035949154
+load,4,0.49896731175800946
+supplier,8,0.22859162895927604

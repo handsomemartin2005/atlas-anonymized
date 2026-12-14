@@ -1,0 +1,240 @@
+{
+  "pdf": "D:\\PyCharmPojects\\atlas\\revision_2026-12-01\\full_update\\source\\Figures\\RQ3_vendors_top.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 28,
+  "text_trace_count": 28,
+  "stroke_path_count": 42,
+  "filled_region_count": 37,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 1,
+    "warn": 8,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "486",
+      "text_bbox": [
+        789.5794067382812,
+        21.75494384765625,
+        825.2194213867188,
+        45.51494598388672
+      ],
+      "other_text": null,
+      "other_bbox": [
+        800.7870483398438,
+        6.96002197265625,
+        800.7870483398438,
+        348.7200012207031
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        22
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "3",
+      "text_bbox": [
+        126.83868408203125,
+        307.2346496582031,
+        138.71868896484375,
+        330.9946594238281
+      ],
+      "other_text": null,
+      "other_bbox": [
+        126.83869171142578,
+        309.6736145019531,
+        138.71368408203125,
+        331.4861145019531
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        51000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "11",
+      "text_bbox": [
+        137.81576538085938,
+        266.45184326171875,
+        160.70077514648438,
+        290.21185302734375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        137.81576538085938,
+        268.89080810546875,
+        160.69076538085938,
+        290.70330810546875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        50000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "17",
+      "text_bbox": [
+        146.04856872558594,
+        225.6690216064453,
+        169.80857849121094,
+        249.42901611328125
+      ],
+      "other_text": null,
+      "other_bbox": [
+        146.04856872558594,
+        228.1079864501953,
+        169.79856872558594,
+        249.9204864501953
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        49000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "69",
+      "text_bbox": [
+        217.3995361328125,
+        184.88619995117188,
+        241.1595458984375,
+        208.6461944580078
+      ],
+      "other_text": null,
+      "other_bbox": [
+        217.3995361328125,
+        187.32516479492188,
+        241.1495361328125,
+        209.13766479492188
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        48000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "102",
+      "text_bbox": [
+        262.6799621582031,
+        144.10337829589844,
+        298.3199768066406,
+        167.86337280273438
+      ],
+      "other_text": null,
+      "other_bbox": [
+        262.6799621582031,
+        146.5423583984375,
+        298.3049621582031,
+        168.35484313964844
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        47000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "145",
+      "text_bbox": [
+        321.6817321777344,
+        103.320556640625,
+        357.3217468261719,
+        127.08055877685547
+      ],
+      "other_text": null,
+      "other_bbox": [
+        321.6817321777344,
+        105.759521484375,
+        357.3067321777344,
+        127.572021484375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        46000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "168",
+      "text_bbox": [
+        353.2408142089844,
+        62.537750244140625,
+        388.8808288574219,
+        86.2977523803711
+      ],
+      "other_text": null,
+      "other_bbox": [
+        353.2408142089844,
+        64.97671508789062,
+        388.8658142089844,
+        86.78921508789062
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        45000
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "486",
+      "text_bbox": [
+        789.5794067382812,
+        21.75494384765625,
+        825.2194213867188,
+        45.51494598388672
+      ],
+      "other_text": null,
+      "other_bbox": [
+        789.5794067382812,
+        24.19390869140625,
+        825.2044067382812,
+        46.00640869140625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        44000
+      ]
+    }
+  ]
+}

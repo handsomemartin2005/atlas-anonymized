@@ -1,0 +1,151 @@
+﻿full_name,html_url,language,stars,confidence,score_llm,score_dl,topics
+whai362/PSENet,https://github.com/whai362/PSENet,Python,1188,Low,0.0,0.0,"['ctw1500', 'icdar2015', 'psenet', 'total-text']"
+ThilinaRajapakse/simpletransformers,https://github.com/ThilinaRajapakse/simpletransformers,Python,4227,Low,0.0,0.0,"['conversational-ai', 'information-retrival', 'named-entity-recognition', 'question-answering', 'text-classification', 'transformers']"
+data-infra/cube-studio,https://github.com/data-infra/cube-studio,Python,1869,Low,0.0,0.0,[]
+swz30/MPRNet,https://github.com/swz30/MPRNet,Python,1359,Low,0.0,0.0,"['computer-vision', 'cvpr-2021', 'cvpr2021', 'cvpr21', 'image-deblurring', 'image-denoising', 'image-deraining', 'image-restoration', 'low-level-vision', 'multistage-network', 'progressive-restoration', 'pytorch']"
+alibaba/Tora,https://github.com/alibaba/Tora,Python,1224,Low,0.0,0.0,[]
+swz30/Restormer,https://github.com/swz30/Restormer,Python,2365,Low,0.0,0.0,"['cvpr2022', 'defocus-deblurring', 'efficient-transformers', 'high-resolution', 'image-deblurring', 'image-deraining', 'image-restoration', 'low-level-vision', 'motion-deblurring', 'pytorch', 'transformer']"
+yihong0618/GitHubPoster,https://github.com/yihong0618/GitHubPoster,Python,1829,Low,0.0,0.0,"['bilibili', 'dota2', 'duolingo', 'github-svg-poster', 'gitlab', 'gpx', 'kindle', 'leetcode', 'shanbay', 'skyline', 'strava', 'twitter', 'wakatime', 'xhr', 'youtube']"
+yuqinie98/PatchTST,https://github.com/yuqinie98/PatchTST,Python,2357,Low,0.0,0.0,[]
+mind-protocol/terminal-velocity,https://github.com/mind-protocol/terminal-velocity,Python,1067,Low,0.0,0.0,"['book', 'writing']"
+civitai/sd_civitai_extension,https://github.com/civitai/sd_civitai_extension,Python,2379,Low,0.0,0.0,[]
+justadudewhohacks/face-api.js,https://github.com/justadudewhohacks/face-api.js,TypeScript,17706,Low,0.0,0.0,"['age-estimation', 'emotion-recognition', 'face-detection', 'face-landmarks', 'face-recognition', 'gender-recognition', 'javascript', 'js', 'nodejs', 'tensorflow', 'tensorflowjs', 'tfjs']"
+BoCloud/folib,https://github.com/BoCloud/folib,Java,4047,Low,0.0,0.0,"['aimodels', 'artifactory', 'docker-registry', 'harbor', 'huggingface', 'maven', 'nexus', 'npm', 'ohpm', 'repository', 'software-supply-chain']"
+apache/seatunnel,https://github.com/apache/seatunnel,Java,9013,Low,0.0,0.0,"['apache', 'batch', 'cdc', 'change-data-capture', 'data-ingestion', 'data-integration', 'elt', 'embeddings', 'high-performance', 'llm', 'multimodal', 'offline', 'real-time', 'streaming']"
+johannakarras/DreamPose,https://github.com/johannakarras/DreamPose,Python,1009,Low,0.0,0.0,[]
+metorial/metorial,https://github.com/metorial/metorial,TypeScript,3195,Low,0.0,0.0,"['agent', 'agentic-ai', 'agentic-workflow', 'container', 'docker', 'mcp', 'modelcontextprotocol', 'security']"
+mapillary/OpenSfM,https://github.com/mapillary/OpenSfM,Python,3680,Low,0.0,0.0,"['3d-reconstruction', 'opencv', 'python', 'sfm']"
+LetheSec/HuggingFace-Download-Accelerator,https://github.com/LetheSec/HuggingFace-Download-Accelerator,Python,1277,Low,0.0,0.0,[]
+graphite-project/whisper,https://github.com/graphite-project/whisper,Python,1264,Low,0.0,0.0,"['graphite', 'graphite-components', 'library', 'metrics', 'python', 'time-series', 'whisper']"
+RamiAwar/dataline,https://github.com/RamiAwar/dataline,TypeScript,1507,Low,0.0,0.0,"['ai', 'chart', 'data-science', 'data-visualization', 'llm', 'sql']"
+AUTOMATIC1111/stable-diffusion-webui-rembg,https://github.com/AUTOMATIC1111/stable-diffusion-webui-rembg,Python,1346,Low,0.0,0.0,[]
+mg-chao/snow-shot,https://github.com/mg-chao/snow-shot,TypeScript,3066,Low,0.0,0.0,"['chatbot', 'ocr', 'screen-capture', 'screenshot', 'snowshot', 'translate']"
+SHI-Labs/Neighborhood-Attention-Transformer,https://github.com/SHI-Labs/Neighborhood-Attention-Transformer,Python,1163,Low,0.0,0.0,"['neighborhood-attention', 'pytorch']"
+opencv/opencv_contrib,https://github.com/opencv/opencv_contrib,C++,9953,Low,0.0,0.0,['opencv']
+javascriptdata/danfojs,https://github.com/javascriptdata/danfojs,TypeScript,5037,Low,0.0,0.0,"['danfojs', 'data-analysis', 'data-analytics', 'data-manipulation', 'data-science', 'dataframe', 'javascript', 'pandas', 'plotting-charts', 'stream-data', 'stream-processing', 'table', 'tensorflow', 'tensors']"
+xiaolai-sqlai/mobilenetv3,https://github.com/xiaolai-sqlai/mobilenetv3,Python,1805,Low,0.0,0.0,[]
+jfzhang95/pytorch-deeplab-xception,https://github.com/jfzhang95/pytorch-deeplab-xception,Python,2998,Low,0.0,0.0,"['deeplab-v3-plus', 'drn', 'mobilenetv2', 'pytorch', 'resnet', 'xception']"
+zoubohao/DenoisingDiffusionProbabilityModel-ddpm-,https://github.com/zoubohao/DenoisingDiffusionProbabilityModel-ddpm-,Python,2119,Low,0.0,0.0,['ddpm']
+53AI/53AIHub,https://github.com/53AI/53AIHub,Go,6503,Low,0.0,0.0,"['coze', 'dify', 'fastgpt', 'go', 'maxkb', 'mcp', 'openai', 'prompt', 'ragflow']"
+airaria/TextBrewer,https://github.com/airaria/TextBrewer,Python,1692,Low,0.0,0.0,"['bert', 'distillation', 'knowledge', 'nlp', 'pytorch']"
+Po-Hsun-Su/pytorch-ssim,https://github.com/Po-Hsun-Su/pytorch-ssim,Python,1949,Low,0.0,0.0,"['image-analysis', 'image-processing', 'pytorch']"
+QingyongHu/RandLA-Net,https://github.com/QingyongHu/RandLA-Net,Python,1501,Low,0.0,0.0,"['3d-vision', 'computer-vision', 's3dis', 'semantic-segmentation', 'semantic3d', 'semantickitti']"
+bincooo/chatgpt-adapter,https://github.com/bincooo/chatgpt-adapter,Go,1110,Low,0.0,0.0,"['ai', 'bing', 'claude', 'coze', 'cursor', 'deepseek', 'gpt', 'grok', 'qodo', 'windsurf', 'you']"
+steel-dev/steel-browser,https://github.com/steel-dev/steel-browser,TypeScript,6153,Low,0.0,0.0,"['ai', 'ai-agents', 'ai-tools', 'browser-automation', 'llm']"
+felixrieseberg/clippy,https://github.com/felixrieseberg/clippy,TypeScript,1144,Low,0.0,0.0,"['ai', 'clippy', 'electron', 'llama', 'llm', 'retro']"
+myscale/MyScaleDB,https://github.com/myscale/MyScaleDB,C++,1019,Low,0.0,0.0,"['ann', 'big-data', 'embedding', 'image-search', 'llm', 'myscaledb', 'rag', 'search-engine', 'similarity-search', 'sql', 'sql-vector', 'unstructured-analytics', 'vector-search', 'vectordb']"
+supermemoryai/markdowner,https://github.com/supermemoryai/markdowner,TypeScript,1774,Low,0.0,0.0,[]
+Octoberfest7/TeamsPhisher,https://github.com/Octoberfest7/TeamsPhisher,Python,1087,Low,0.0,0.0,[]
+supermemoryai/supermemory-mcp,https://github.com/supermemoryai/supermemory-mcp,TypeScript,1577,Low,0.0,0.0,"['cloudflare', 'mcp']"
+opendatalab/LabelLLM,https://github.com/opendatalab/LabelLLM,TypeScript,1146,Low,0.0,0.0,[]
+errbotio/errbot,https://github.com/errbotio/errbot,Python,3263,Low,0.0,0.0,"['automation', 'chat', 'chatbot', 'chatbots', 'chatops', 'devops', 'hacktoberfest', 'hacktoberfest2020', 'python', 'python3']"
+tencentmusic/cube-studio,https://github.com/tencentmusic/cube-studio,Python,4773,Low,0.0,0.0,"['ai', 'aihub', 'argo', 'automl', 'deepseek', 'gpt', 'inference', 'kubeflow', 'kubernetes', 'llmops', 'mlops', 'notebook', 'pipeline', 'pytorch', 'spark', 'vgpu', 'workflow']"
+hoochanlon/hamulete,https://github.com/hoochanlon/hamulete,Python,9216,Low,0.0,0.0,"['chatgpt', 'cnki', 'it', 'mirrors', 'social', 'university']"
+fossasia/phimpme-android,https://github.com/fossasia/phimpme-android,Java,2597,Low,0.0,0.0,[]
+crossbario/autobahn-testsuite,https://github.com/crossbario/autobahn-testsuite,Python,1529,Low,0.0,0.0,"['autobahn', 'autobahn-testsuite', 'test-coverage', 'testsuite', 'websocket', 'websocket-client', 'websocket-server']"
+wyhuai/DDNM,https://github.com/wyhuai/DDNM,Python,1322,Low,0.0,0.0,"['diffusion-models', 'iclr', 'iclr2023', 'image-restoration', 'zero-shot']"
+sooftware/conformer,https://github.com/sooftware/conformer,Python,1093,Low,0.0,0.0,"['asr', 'augmented', 'cnn', 'conformer', 'conv', 'convolution', 'pytorch', 'recognition', 'speech', 'speech-recognition', 'transformer', 'transformer-xl']"
+omerbt/TokenFlow,https://github.com/omerbt/TokenFlow,Python,1697,Low,0.0,0.0,"['iclr2024', 'stable-diffusion', 'text-to-image', 'text-to-video', 'tokenflow', 'video-editing']"
+ohmplatform/FreedomGPT,https://github.com/ohmplatform/FreedomGPT,TypeScript,2678,Low,0.0,0.0,"['electron', 'gpt', 'llm', 'react']"
+meiqua/shape_based_matching,https://github.com/meiqua/shape_based_matching,C++,1403,Low,0.0,0.0,"['based', 'halcon', 'linemod', 'matching', 'opencv', 'shape', 'shape-based']"
+yagop/node-telegram-bot-api,https://github.com/yagop/node-telegram-bot-api,JavaScript,9078,Low,0.0,0.0,"['api', 'bot', 'bot-framework', 'chatbot', 'nodejs', 'telegram']"
+ehForwarderBot/ehForwarderBot,https://github.com/ehForwarderBot/ehForwarderBot,Python,2954,Low,0.0,0.0,"['chat-bot', 'chat-tunneling', 'chatbot', 'eh-forwarder-bot', 'framework', 'hacktoberfest', 'python-3', 'tunnel-bot']"
+1943time/inkdown,https://github.com/1943time/inkdown,TypeScript,1184,Low,0.0,0.0,"['chatbot', 'docs-generator', 'electron', 'llm', 'mardown-editor', 'markdown', 'notes-app', 'slatejs', 'wysiwyg']"
+lonePatient/BERT-NER-Pytorch,https://github.com/lonePatient/BERT-NER-Pytorch,Python,2230,Low,0.0,0.0,"['adversarial-training', 'albert', 'bert', 'chinese', 'crf', 'focal-loss', 'labelsmoothing', 'ner', 'nlp', 'pytorch', 'softmax', 'span']"
+edvardHua/PoseEstimationForMobile,https://github.com/edvardHua/PoseEstimationForMobile,C++,1020,Low,0.0,0.0,"['android', 'convolutional-neural-networks', 'cpm', 'deep-neural-networks', 'human-pose-estimation', 'ios', 'pose-estimation', 'tensorflow']"
+omrilotan/isbot,https://github.com/omrilotan/isbot,TypeScript,1110,Low,0.0,0.0,"['crawlers', 'user-agent', 'user-agent-analysis', 'user-agent-parser', 'web-crawlers']"
+slackapi/bolt-python,https://github.com/slackapi/bolt-python,Python,1266,Low,0.0,0.0,"['aiohttp', 'aiohttp-client', 'asyncio', 'bolt', 'chatbot', 'chatops', 'django', 'docker', 'fastapi', 'flask', 'pypi-url', 'python', 'slack', 'slack-api', 'socket-mode', 'web-api', 'websocket', 'websocket-client', 'websockets']"
+houseofsecrets/SdPaint,https://github.com/houseofsecrets/SdPaint,Python,1625,Low,0.0,0.0,[]
+replicate/scribble-diffusion,https://github.com/replicate/scribble-diffusion,JavaScript,2981,Low,0.0,0.0,[]
+geekxh/hello-algorithm,https://github.com/geekxh/hello-algorithm,Java,35770,Low,0.0,0.0,"['algorithms', 'dynamic-programming', 'interview-questions', 'leetcode', 'leetcode-solutions']"
+X-PLUG/mPLUG-Owl,https://github.com/X-PLUG/mPLUG-Owl,Python,2541,Low,0.0,0.0,"['alpaca', 'chatbot', 'chatgpt', 'damo', 'dialogue', 'gpt', 'gpt4', 'gpt4-api', 'huggingface', 'instruction-tuning', 'large-language-models', 'llama', 'mplug', 'mplug-owl', 'multimodal', 'pretraining', 'pytorch', 'transformer', 'video', 'visual-recognition']"
+Ocyss/boos-helper,https://github.com/Ocyss/boos-helper,TypeScript,1102,Low,0.0,0.0,[]
+control-theory/gonzo,https://github.com/control-theory/gonzo,Go,2314,Low,0.0,0.0,"['ai', 'golang', 'logs', 'ollama', 'openai', 'opentelemetry', 'otel', 'otlp', 'terminal', 'tui']"
+cszn/BSRGAN,https://github.com/cszn/BSRGAN,Python,1335,Low,0.0,0.0,"['blind-image-super-resolution', 'real-image-super-resolution', 'realsr', 'super-resolution']"
+QwenLM/Qwen-Image-Layered,https://github.com/QwenLM/Qwen-Image-Layered,Python,1176,Low,0.0,0.0,[]
+opencv/opencv-python,https://github.com/opencv/opencv-python,Python,5130,Low,0.0,0.0,"['manylinux', 'opencv', 'opencv-contrib-python', 'opencv-python', 'precompiled', 'pypi', 'python', 'python-3', 'wheel']"
+deepseek-ai/DeepSeek-Math-V2,https://github.com/deepseek-ai/DeepSeek-Math-V2,Python,1503,Low,0.0,0.0,[]
+everythingishacked/Semaphore,https://github.com/everythingishacked/Semaphore,Python,1946,Low,0.0,0.0,"['mediapipe', 'opencv', 'python']"
+pymupdf/pymupdf4llm,https://github.com/pymupdf/pymupdf4llm,Python,1205,Low,0.0,0.0,[]
+RICHQAQ/PasteMD,https://github.com/RICHQAQ/PasteMD,Python,2605,Low,0.0,0.0,"['ai', 'chatgpt', 'clipboard', 'converter', 'deepseek', 'excel', 'latex', 'markdown', 'pandoc', 'productivity', 'python', 'word', 'wps']"
+mcmonkeyprojects/sd-dynamic-thresholding,https://github.com/mcmonkeyprojects/sd-dynamic-thresholding,Python,1229,Low,0.0,0.0,[]
+thewh1teagle/vibe,https://github.com/thewh1teagle/vibe,TypeScript,4891,Low,0.0,0.0,"['ai', 'cross-platform', 'desktop', 'openai', 'rust', 'transcribe', 'whisper']"
+qdrant/mcp-server-qdrant,https://github.com/qdrant/mcp-server-qdrant,Python,1150,Low,0.0,0.0,"['claude', 'cursor', 'llm', 'mcp', 'mcp-server', 'semantic-search', 'windsurf']"
+joelibaceta/video-to-ascii,https://github.com/joelibaceta/video-to-ascii,Python,1797,Low,0.0,0.0,"['ansi-colors', 'ascii', 'ascii-art', 'bash', 'cli', 'console', 'ffmpeg', 'opencv', 'opensource', 'pip', 'pixel', 'play-videos', 'portaudio', 'python', 'python3', 'terminal', 'video', 'wav']"
+wppconnect-team/wppconnect,https://github.com/wppconnect-team/wppconnect,TypeScript,2920,Low,0.0,0.0,"['ai', 'api', 'automate', 'bot', 'chat', 'chatbot', 'framework', 'message', 'nodejs', 'open-source', 'puppeteer', 'sulla', 'typescript', 'wa', 'whatsapp', 'whatsapp-api', 'whatsapp-bot', 'wpp', 'wppconnect', 'zap-api']"
+fictionco/fiction,https://github.com/fictionco/fiction,TypeScript,1456,Low,0.0,0.0,"['agentic', 'agents', 'ai', 'digital', 'digital-self', 'digital-twin']"
+initialcommit-com/git-sim,https://github.com/initialcommit-com/git-sim,Python,4617,Low,0.0,0.0,"['git', 'gitpython', 'manim', 'opencv', 'python', 'python3', 'visualization']"
+deepseek-ai/DeepSeek-V3.2-Exp,https://github.com/deepseek-ai/DeepSeek-V3.2-Exp,Python,1399,Low,0.0,0.0,[]
+rachelos/we-mp-rss,https://github.com/rachelos/we-mp-rss,Python,1167,Low,0.0,0.0,"['folo', 'mysql', 'rss-feed', 'rss-hub', 'rsshub', 'we-mp-rss', 'weichat', 'weixin', 'weread', 'werss', 'wexinrss', 'wx', 'wxsprider']"
+paralleldrive/sudolang,https://github.com/paralleldrive/sudolang,TypeScript,1289,Low,0.0,0.0,[]
+nerfstudio-project/nerfacc,https://github.com/nerfstudio-project/nerfacc,Python,1453,Low,0.0,0.0,"['instant-ngp', 'nerf', 'pytorch', 'rendering']"
+yincongcyincong/MuseBot,https://github.com/yincongcyincong/MuseBot,Go,1435,Low,0.0,0.0,"['ai-bot', 'deepseek', 'discord', 'feishu', 'gemini', 'openai', 'openrouter', 'slack', 'telegram', 'wechat']"
+PennyroyalTea/gibberlink,https://github.com/PennyroyalTea/gibberlink,TypeScript,4755,Low,0.0,0.0,[]
+mini-sora/minisora,https://github.com/mini-sora/minisora,Python,1274,Low,0.0,0.0,"['diffusion', 'sora', 'video-generation']"
+OpenCoder-llm/OpenCoder-llm,https://github.com/OpenCoder-llm/OpenCoder-llm,Python,1970,Low,0.0,0.0,[]
+thepersonalaicompany/amurex,https://github.com/thepersonalaicompany/amurex,JavaScript,2781,Low,0.0,0.0,"['ai', 'chrome-extension', 'copilot', 'meetings', 'transcriptions']"
+dromara/RuoYi-Vue-Plus,https://github.com/dromara/RuoYi-Vue-Plus,Java,1686,Low,0.0,0.0,"['docker', 'mybatis', 'oss', 'springboot', 'vue']"
+loggie-io/loggie,https://github.com/loggie-io/loggie,Go,1320,Low,0.0,0.0,"['agent', 'cloudnative', 'kubernetes', 'log', 'opentelemetry']"
+NotFound9/interviewGuide,https://github.com/NotFound9/interviewGuide,Java,3958,Low,0.0,0.0,"['algorithms', 'backend', 'code-interview', 'data-structures', 'guide', 'interview', 'interview-practice', 'interview-preparation', 'interview-questions', 'interviews', 'java', 'java-interview', 'jvm', 'leetcode', 'leetcode-java', 'mysql', 'redis', 'spring', 'star', 'system-design']"
+genalhuang/genal-chat,https://github.com/genalhuang/genal-chat,TypeScript,2002,Low,0.0,0.0,"['chatbot', 'chatroom', 'javascript', 'nestjs', 'nodejs', 'socket-io', 'typeorm', 'typescript', 'vue', 'vuex']"
+xyproto/algernon,https://github.com/xyproto/algernon,Go,2970,Low,0.0,0.0,"['algernon', 'buildless', 'cross-platform', 'fasthttp', 'go', 'http2', 'http3', 'live-reload', 'llm', 'lua', 'mysql', 'ollama', 'pongo2', 'postgresql', 'quic', 'redis', 'server-sent-events', 'sqlite', 'tls13']"
+THUDM/LongBench,https://github.com/THUDM/LongBench,Python,1053,Low,0.0,0.0,"['benchmark', 'llm', 'long-context', 'longtext']"
+CBIhalsen/PolyglotPDF,https://github.com/CBIhalsen/PolyglotPDF,Python,2097,Low,0.0,0.0,"['deepseek', 'ebook', 'formulas', 'latex', 'math', 'openai-api', 'pdf', 'pymupdf', 'translation']"
+SoraWebui/SoraWebui,https://github.com/SoraWebui/SoraWebui,TypeScript,2414,Low,0.0,0.0,"['openai', 'sora', 'webui']"
+krillinai/KrillinAI,https://github.com/krillinai/KrillinAI,Go,9160,Low,0.0,0.0,"['dubbing', 'localization', 'tts', 'video-transcription', 'video-translation']"
+muesli/beehive,https://github.com/muesli/beehive,Go,6466,Low,0.0,0.0,"['automation', 'event-driven', 'hacktoberfest', 'ifttt', 'workflow']"
+RahulSChand/gpu_poor,https://github.com/RahulSChand/gpu_poor,JavaScript,1383,Low,0.0,0.0,"['ggml', 'gpu', 'huggingface', 'language-model', 'llama', 'llama2', 'llamacpp', 'llm', 'pytorch', 'quantization']"
+jfzhang95/pytorch-video-recognition,https://github.com/jfzhang95/pytorch-video-recognition,Python,1234,Low,0.0,0.0,"['c3d', 'r2plus1d', 'r3d', 'video-activity-recognition']"
+alibaba/ChatUI,https://github.com/alibaba/ChatUI,TypeScript,4200,Low,0.0,0.0,"['chat', 'chatbot', 'react', 'ui']"
+clovaai/stargan-v2,https://github.com/clovaai/stargan-v2,Python,3606,Low,0.0,0.0,"['cvpr2020', 'generative-models', 'image-to-image-translation', 'pytorch', 'stargan-v2']"
+pig-mesh/pig,https://github.com/pig-mesh/pig,Java,6416,Low,0.0,0.0,"['docker', 'oauth2', 'openai', 'rbac-management', 'sa-token', 'spring-ai', 'spring-authorization-server', 'spring-boot', 'spring-cloud', 'spring-cloud-alibaba', 'spring-security', 'vue3']"
+Kyubyong/dc_tts,https://github.com/Kyubyong/dc_tts,Python,1162,Low,0.0,0.0,"['speech', 'speech-to-text', 'tts']"
+CodePhiliaX/Chat2DB,https://github.com/CodePhiliaX/Chat2DB,Java,24225,Low,0.0,0.0,"['ai', 'bi', 'chatgpt', 'clickhouse', 'clickhouse-client', 'database', 'datagrip', 'db2', 'dbeaver', 'gpt', 'hive', 'mysql', 'navicat', 'oracle', 'postgresql', 'redis', 'redis-client', 'sqlserver', 'text2sql']"
+Mjrovai/OpenCV-Face-Recognition,https://github.com/Mjrovai/OpenCV-Face-Recognition,Python,1326,Low,0.0,0.0,[]
+TencentARC/BrushNet,https://github.com/TencentARC/BrushNet,Python,1700,Low,0.0,0.0,"['diffusion', 'diffusion-models', 'eccv', 'eccv2024', 'image-inpainting', 'text-to-image']"
+mobile-next/mobile-mcp,https://github.com/mobile-next/mobile-mcp,TypeScript,2812,Low,0.0,0.0,"['agent', 'android', 'emulator', 'ios', 'mcp', 'mobile', 'physical', 'real', 'simulator']"
+nsfw-filter/nsfw-filter,https://github.com/nsfw-filter/nsfw-filter,TypeScript,1757,Low,0.0,0.0,"['chrome-extension', 'google-chrome-extension', 'hacktoberfest', 'nsfw-classifier', 'nsfw-detection', 'nsfw-filter', 'nsfw-recognition', 'tensorflow', 'tensorflowjs', 'typescript']"
+hyunwoongko/transformer,https://github.com/hyunwoongko/transformer,Python,4356,Low,0.0,0.0,"['attention', 'dataset', 'pytorch', 'transformer']"
+nomacs/nomacs,https://github.com/nomacs/nomacs,C++,2672,Low,0.0,0.0,"['avif', 'image-viewer', 'jpeg-xl', 'jpegxl', 'nomacs', 'opencv', 'photo-editor', 'picture-viewer']"
+DreamLM/Dream,https://github.com/DreamLM/Dream,Python,1132,Low,0.0,0.0,"['diffusion-language-models', 'scalability']"
+tinode/chat,https://github.com/tinode/chat,Go,13007,Low,0.0,0.0,"['chat', 'chat-application', 'chatapp', 'chatbots', 'chatserver', 'collaboration', 'go', 'golang', 'instant-messaging', 'messaging', 'messaging-api', 'messenger', 'telegram', 'video-call', 'video-chat', 'video-conferencing', 'webchat-server', 'webrtc', 'whatsapp', 'xmpp']"
+qfgaohao/pytorch-ssd,https://github.com/qfgaohao/pytorch-ssd,Python,1431,Low,0.0,0.0,"['object-detection', 'open-images', 'pytorch', 'ssd']"
+torinmb/mediapipe-touchdesigner,https://github.com/torinmb/mediapipe-touchdesigner,JavaScript,1907,Low,0.0,0.0,"['mediapipe', 'td-olib-project', 'touchdesigner']"
+NPC-Worldwide/npcpy,https://github.com/NPC-Worldwide/npcpy,Python,1149,Low,0.0,0.0,"['agents', 'ai', 'anthropic', 'deepseek', 'gemini', 'llm', 'mcp', 'mcp-client', 'mcp-server', 'ollama', 'perplexity', 'python', 'sql', 'yaml']"
+bytedeco/javacv,https://github.com/bytedeco/javacv,Java,8254,Low,0.0,0.0,"['computer-vision', 'ffmpeg', 'java', 'javacv', 'maven', 'multimedia', 'opencv', 'opencv-java']"
+caoscott/SReC,https://github.com/caoscott/SReC,Python,1053,Low,0.0,0.0,"['compression', 'lossless', 'neural-network', 'pytorch']"
+hakavlad/nohang,https://github.com/hakavlad/nohang,Python,1157,Low,0.0,0.0,"['cgroups', 'oom', 'oom-killer', 'out-of-memory', 'psi', 'sigterm', 'zram']"
+adrianhajdin/project_ai_mern_image_generation,https://github.com/adrianhajdin/project_ai_mern_image_generation,JavaScript,1187,Low,0.0,0.0,"['mern-stack', 'openai', 'reactjs']"
+NATSpeech/NATSpeech,https://github.com/NATSpeech/NATSpeech,Python,1001,Low,0.0,0.0,"['diffsinger', 'diffspeech', 'huggingface', 'portaspeech', 'pytorch', 'speech', 'speech-synthesis', 'tts']"
+niedev/RTranslator,https://github.com/niedev/RTranslator,C++,9502,Low,0.0,0.0,"['android', 'android-app', 'bluetooth-le', 'mobile-app', 'nllb', 'offline', 'onnx', 'onnxruntime', 'realtime-translator', 'sentencepiece', 'transformers', 'translation', 'translator', 'whisper']"
+GuDaStudio/codexmcp,https://github.com/GuDaStudio/codexmcp,Python,1304,Low,0.0,0.0,"['codex', 'codex-mcp', 'codexmcp']"
+apple/ml-aim,https://github.com/apple/ml-aim,Python,1394,Low,0.0,0.0,"['jax', 'large-scale-vision-models', 'mlx', 'pytorch']"
+Dicklesworthstone/swiss_army_llama,https://github.com/Dicklesworthstone/swiss_army_llama,Python,1028,Low,0.0,0.0,"['embedding-similarity', 'embedding-vectors', 'embeddings', 'llama2', 'llamacpp', 'semantic-search']"
+CoinCheung/pytorch-loss,https://github.com/CoinCheung/pytorch-loss,Python,2259,Low,0.0,0.0,"['amsoftmax', 'cuda', 'dice-loss', 'ema', 'focal-loss', 'label-smoothing', 'lovasz-softmax', 'mish', 'partial-fc', 'pytorch', 'triplet-loss']"
+TheLastBen/fast-stable-diffusion,https://github.com/TheLastBen/fast-stable-diffusion,Python,7877,Low,0.0,0.0,"['a1111', 'ai', 'colab', 'comfyui', 'dreambooth', 'flux', 'notebook', 'sd', 'sd15', 'sdxl', 'stable-diffusion']"
+langgraph4j/langgraph4j,https://github.com/langgraph4j/langgraph4j,Java,1193,Low,0.0,0.0,"['agents', 'ai', 'langchain4j', 'langgraph4j', 'spring-ai', 'workflow']"
+n00mkrad/flowframes,https://github.com/n00mkrad/flowframes,Python,1829,Low,0.0,0.0,"['dain', 'gui', 'ncnn', 'pytorch', 'rife', 'video-interpolation']"
+AI-Yash/st-chat,https://github.com/AI-Yash/st-chat,JavaScript,1091,Low,0.0,0.0,"['chatbot', 'hacktoberfest', 'streamlit-component']"
+rsmusllp/king-phisher,https://github.com/rsmusllp/king-phisher,Python,2441,Low,0.0,0.0,"['king-phisher', 'phishing', 'python', 'security']"
+dataelement/bisheng,https://github.com/dataelement/bisheng,TypeScript,10834,Low,0.0,0.0,"['agent', 'ai', 'chatbot', 'enterprise', 'finetune', 'genai', 'gpt', 'langchian', 'llama', 'llm', 'llmdevops', 'llmops', 'ocr', 'openai', 'orchestration', 'python', 'rag', 'react', 'sft', 'workflow']"
+MoonshotAI/Kimi-Dev,https://github.com/MoonshotAI/Kimi-Dev,Python,1085,Low,0.0,0.0,[]
+emalderson/ThePhish,https://github.com/emalderson/ThePhish,Python,1266,Low,0.0,0.0,"['attack', 'cyberdefense', 'cybersecurity', 'detection', 'digital-forensics', 'email', 'free', 'incident-response', 'indicators-of-compromise', 'malware', 'misp', 'phishing', 'phishing-detection', 'python', 'script', 'thehive', 'thehive4', 'thehive4py', 'threat-intelligence', 'webapp']"
+Mintplex-Labs/vector-admin,https://github.com/Mintplex-Labs/vector-admin,TypeScript,2128,Low,0.0,0.0,"['ai', 'ai-agents', 'aitools', 'chroma', 'database-management', 'document-retrieval', 'embeddings', 'flowise', 'langchain', 'langchain-js', 'llms', 'pinecone', 'qdrant', 'vector-data-management', 'vector-database', 'vector-database-embedding', 'vector-search', 'vectordatabase', 'vectorspace', 'weaviate']"
+Breakthrough/PySceneDetect,https://github.com/Breakthrough/PySceneDetect,Python,4437,Low,0.0,0.0,"['analysis', 'image-processing', 'opencv', 'python', 'python-opencv', 'scene-detection', 'scene-recognition', 'video', 'video-processing']"
+Dooy/chatgpt-web-midjourney-proxy,https://github.com/Dooy/chatgpt-web-midjourney-proxy,JavaScript,6573,Low,0.0,0.0,"['chatgpt-ui', 'fal-ai', 'flux', 'gpts', 'ideogram', 'kling', 'luma', 'midjourney-ui', 'pika', 'realtime', 'riffusion', 'runway', 'sora-video', 'suno', 'veo3', 'viggle']"
+GLips/Figma-Context-MCP,https://github.com/GLips/Figma-Context-MCP,TypeScript,12372,Low,0.0,0.0,"['ai', 'cursor', 'figma', 'mcp', 'typescript']"
+mpezeshki/pytorch_forward_forward,https://github.com/mpezeshki/pytorch_forward_forward,Python,1490,Low,0.0,0.0,[]
+go-opencv/go-opencv,https://github.com/go-opencv/go-opencv,Go,1324,Low,0.0,0.0,[]
+dice2o/BingGPT,https://github.com/dice2o/BingGPT,JavaScript,9073,Low,0.0,0.0,"['ai', 'app', 'bing', 'binggpt', 'chatgpt', 'copilot', 'desktop-app', 'edge', 'electron', 'gpt', 'gpt-4', 'linux', 'macos', 'microsoft', 'new-bing', 'windows']"
+JDAI-CV/FaceX-Zoo,https://github.com/JDAI-CV/FaceX-Zoo,Python,1989,Low,0.0,0.0,"['adam-softmax', 'circleloss', 'face-recognition', 'face-sdk', 'lfw', 'magface', 'masked-face-recognition', 'megaface', 'mv-softmax', 'semi-siamese-training']"
+MatthewKuKanich/FindMyFlipper,https://github.com/MatthewKuKanich/FindMyFlipper,Python,1932,Low,0.0,0.0,[]
+futantan/OpenGpt,https://github.com/futantan/OpenGpt,TypeScript,3933,Low,0.0,0.0,"['application', 'chatgpt', 'openai']"
+cumulo-autumn/StreamDiffusion,https://github.com/cumulo-autumn/StreamDiffusion,Python,10566,Low,0.0,0.0,[]
+RaiMan/SikuliX1,https://github.com/RaiMan/SikuliX1,Java,3106,Low,0.0,0.0,"['java', 'java-aware-languages', 'jython-support', 'linux', 'macos', 'macosm1', 'opencv', 'tesseract-ocr', 'visual-automation', 'visual-testing', 'windows-10', 'windows11']"
+cskefu/cskefu,https://github.com/cskefu/cskefu,JavaScript,2862,Low,0.0,0.0,"['chatbot', 'contact-center', 'customer-support', 'java', 'multi-channel', 'omni-channel', 'osgi', 'springboot']"
+marcoslucianops/DeepStream-Yolo,https://github.com/marcoslucianops/DeepStream-Yolo,Python,1895,Low,0.0,0.0,"['cuda', 'darknet', 'deepstream', 'mmyolo', 'nvidia', 'nvidia-deepstream-sdk', 'object-detection', 'paddle', 'ppyoloe', 'pytorch', 'rtdetr', 'rtmdet', 'tensorrt', 'ultralytics', 'yolo']"
+dome272/Diffusion-Models-pytorch,https://github.com/dome272/Diffusion-Models-pytorch,Python,1407,Low,0.0,0.0,[]
+xenova/whisper-web,https://github.com/xenova/whisper-web,TypeScript,3197,Low,0.0,0.0,"['javascript', 'transformers', 'whisper']"
+sail-sg/poolformer,https://github.com/sail-sg/poolformer,Python,1359,Low,0.0,0.0,"['image-classification', 'mlp', 'pooling', 'pytorch', 'transformer']"
+oramasearch/orama,https://github.com/oramasearch/orama,TypeScript,10047,Low,0.0,0.0,"['algiorithm', 'data-structures', 'full-text', 'javascript', 'node', 'search', 'search-algorithm', 'search-engine', 'typescript', 'typo-tolerance', 'vector', 'vector-database', 'vector-database-embedding', 'vector-search', 'vector-search-engine']"
+duixcom/Duix-Mobile,https://github.com/duixcom/Duix-Mobile,C++,7446,Low,0.0,0.0,"['ai-boyfriend', 'ai-companion', 'ai-girlfriend', 'avatar', 'chat-ui', 'digital-human', 'edge-ai', 'llm-inference', 'mobile-ai', 'realtime-avatar', 'tts']"
